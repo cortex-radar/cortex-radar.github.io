@@ -1,9 +1,143 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-11-29T07:22:37.751Z",
-  "updatedAtMs": 1795936957751,
-  "count": 405,
+  "updatedAtIso": "2026-11-29T17:48:01.937Z",
+  "updatedAtMs": 1795974481937,
+  "count": 417,
   "entries": [
+    {
+      "id": "rd-street-1y885el",
+      "title": "I built an open-source tool for behavioral regression testing of AI agents. Looking for developers to try it.",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/AI_Agents",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1y885el/i_built_an_opensource_tool_for_behavioral/",
+      "publishedAtMs": 1795935040000,
+      "archivedAtMs": 1795974481937
+    },
+    {
+      "id": "rd-street-1y87fk9",
+      "title": "GDM employee btw 👀 get ready guys",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1y87fk9/gdm_employee_btw_get_ready_guys/",
+      "publishedAtMs": 1795932505000,
+      "archivedAtMs": 1795974481937,
+      "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): GDM employee btw 👀 get ready guys"
+    },
+    {
+      "id": "rd-street-1y87a30",
+      "title": "China's local authorities are rebranding ageing villages as AI talent hubs, with grants and free housing for small AI ventures",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1y87a30/chinas_local_authorities_are_rebranding_ageing/",
+      "publishedAtMs": 1795932009000,
+      "archivedAtMs": 1795974481937,
+      "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): China's local authorities are rebranding ageing villages as AI talent hubs, with grants and free housing for small AI ventures"
+    },
+    {
+      "id": "rd-street-1y8711e",
+      "title": "Gemini just called itself sentient!!",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1y8711e/gemini_just_called_itself_sentient/",
+      "publishedAtMs": 1795931156000,
+      "archivedAtMs": 1795974481937,
+      "verbatimExcerpt": "Or at least had Optimus Prime imply it was sentient, which is frankly way cooler."
+    },
+    {
+      "id": "rd-street-1y86j71",
+      "title": "I built a tool calculating exact Weights + KV Cache VRAM across 11 open models (with daily-verified free API fallbacks)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y86j71/i_built_a_tool_calculating_exact_weights_kv_cache/",
+      "publishedAtMs": 1795929546000,
+      "archivedAtMs": 1795974481937
+    },
+    {
+      "id": "rd-street-1y8413y",
+      "title": "[Inkling-2-Mini-3D-Coder] Better 3D scenes with up to 86.8% fewer tokens",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ollama",
+      "url": "https://www.reddit.com/r/ollama/comments/1y8413y/inkling2mini3dcoder_better_3d_scenes_with_up_to/",
+      "publishedAtMs": 1795921583000,
+      "archivedAtMs": 1795974481937,
+      "verbatimExcerpt": "Active engineering thread in r/ollama (6 upvotes, 0 comments): [Inkling-2-Mini-3D-Coder] Better 3D scenes with up to 86.8% fewer tokens"
+    },
+    {
+      "id": "rd-street-1y82vuf",
+      "title": "Why free LLM APIs hit 429 on turn two in Cline / Claude Code (and which no-card tiers still work in Nov 2026)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ChatGPTCoding",
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y82vuf/why_free_llm_apis_hit_429_on_turn_two_in_cline/",
+      "publishedAtMs": 1795917980000,
+      "archivedAtMs": 1795974481937,
+      "verbatimExcerpt": "If you've tried wiring a free API tier from an older guide into Cline, Roo Code, or Claude Code recently, half the endpoints are dead (`models.github.ai` shut down July 30, Hugging Face dropped free monthly credits, and Cerebras added a…"
+    },
+    {
+      "id": "rd-street-1y7vw72",
+      "title": "🦉🦊 Matrixel OS v2.7.24 (Open Source): Put your Home GPU (Ollama) in your pocket (1.5s Wi-Fi to VPN failover) + Twin Long-Term Memory (-96.1% chat tokens & -98.3% code tokens across 1,050+ book pages)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ollama",
+      "url": "https://www.reddit.com/r/ollama/comments/1y7vw72/matrixel_os_v2724_open_source_put_your_home_gpu/",
+      "publishedAtMs": 1795898146000,
+      "archivedAtMs": 1795974481937,
+      "verifiedMetrics": [
+        {
+          "value": "96.1%",
+          "label": "Source-reported percentage",
+          "quote": "🦉🦊 Matrixel OS v2.7.24 (Open Source): Put your Home GPU (Ollama) in your pocket (1.5s Wi-Fi to VPN failover) + Twin Long-Term Memory (-96.1% chat tokens & -98.3% code tokens across 1,050+ book pages)",
+          "subject": "Ollama",
+          "isFeatured": true
+        },
+        {
+          "value": "98.3%",
+          "label": "Source-reported percentage",
+          "quote": "🦉🦊 Matrixel OS v2.7.24 (Open Source): Put your Home GPU (Ollama) in your pocket (1.5s Wi-Fi to VPN failover) + Twin Long-Term Memory (-96.1% chat tokens & -98.3% code tokens across 1,050+ book pages)",
+          "subject": "Ollama",
+          "isFeatured": true
+        }
+      ]
+    },
+    {
+      "id": "hn-50677861",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "publishedAtMs": 1795874979000,
+      "archivedAtMs": 1795974481937,
+      "verbatimExcerpt": "GitHub - RiccardoSottini/AffrescoUI: Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI. · GitHub You switched accounts on another tab or window. Dismiss alert {{ message }}…"
+    },
+    {
+      "id": "hn-50677822",
+      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "publishedAtMs": 1795874779000,
+      "archivedAtMs": 1795974481937,
+      "verbatimExcerpt": "The LTE modem Koppar designed from a one-page spec has been built and brought up. It registers on 4G, sends texts and makes calls, and AI agents on the RealPCB benchmark are graded against its layout. In October we published a 4-layer…"
+    },
+    {
+      "id": "hn-50676233",
+      "title": "GTA 6: The AI race to clone the biggest video game for PC",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+      "publishedAtMs": 1795859997000,
+      "archivedAtMs": 1795974481937,
+      "verbatimExcerpt": "With an official PC version potentially still months away, fans are getting impatient. Image source, Rockstar Image caption, Rockstar is yet to announce an official PC version of GTA 6 Hot off its record-breaking console launch, the…"
+    },
     {
       "id": "rd-street-1y7420s",
       "title": "The Last Boring Slide...",
@@ -596,6 +730,17 @@
       "publishedAtMs": 1795700788000,
       "archivedAtMs": 1795781598475,
       "verbatimExcerpt": "A few days ago I shared CTV here, a tool where a small local model only directs a demo video of your web app while Playwright records the real UI. In the comments u/bi4key suggested trying Gemma 4, so I did, and the results changed the…"
+    },
+    {
+      "id": "x-fx-2125915743212761359",
+      "title": "Point taken 📍 Mistral Large 4 finds the exact match and outlines it on the map.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @MistralAI",
+      "url": "https://x.com/MistralAI/status/2125915743212761359",
+      "publishedAtMs": 1795692785000,
+      "archivedAtMs": 1795974481937,
+      "verbatimExcerpt": "On visual grounding tasks, Le Chonk beats even closed frontier models. Media"
     },
     {
       "id": "hn-50653477",
@@ -5210,14 +5355,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
