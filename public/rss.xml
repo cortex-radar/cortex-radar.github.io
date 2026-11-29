@@ -6,23 +6,55 @@
     <atom:link href="https://cortex-radar.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <description>Top 25 momentum-ranked AI breakthroughs synthesized across Analogy, Plain, Builder, R&amp;D, and Dev lenses every 3 hours.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 21:16:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:22:37 GMT</lastBuildDate>
     <ttl>180</ttl>
     <item>
-      <title>US Air Force&apos;s cloud computing platform hacked</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50666375&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50666375&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 12:54:11 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Published on news.sky.com (discussed on Hacker News) published &quot;US Air Force&apos;s cloud computing platform hacked&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around US Air Force&apos;s cloud computing platform hacked. — Upstream (Hacker News): https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163</description>
+      <title>Code-driven AI illustrations are more useful than images from dedicated image models…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n3fb6fqfrk2y&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n3fb6fqfrk2y&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 17:48:27 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>Code-driven AI illustrations are more useful than images from dedicated image models: simonwillison.net/2026/Nov/28/. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Bluesky · @simonwillison): https://bsky.app/profile/simonwillison.net/post/3n3fb6fqfrk2y</description>
     </item>
     <item>
-      <title>I built a free, open-source Claude Code alternative for macOS using Ollama + DeepSeek (with…</title>
-      <link>https://cortex-radar.github.io/?orb=rd-street-1y73h2r&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1y73h2r&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 20:39:09 GMT</pubDate>
+      <title>I built a tool calculating exact Weights + short-term working notes Cache computer memory…</title>
+      <link>https://cortex-radar.github.io/?orb=rd-street-1y86j71&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1y86j71&amp;lens=2</guid>
+      <pubDate>Sun, 29 Nov 2026 05:19:06 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>r/LocalLLaMA Engineering Community published I built a tool calculating exact Weights + short-term working notes Cache computer memory across 11 open models (with daily-verified free software connections fallbacks). Open the linked third-party source above for the full upstream breakdown. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (r/LocalLLaMA): https://www.reddit.com/r/LocalLLaMA/comments/1y86j71/i_built_a_tool_calculating_exact_weights_kv_cache/</description>
+    </item>
+    <item>
+      <title>To be clearer, I was more responding to this related post: the idea being a &apos;prefect&apos; AI would…</title>
+      <link>https://cortex-radar.github.io/?orb=x-fx-2126813758601175132&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2126813758601175132&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 23:01:28 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>Active engineering thread in r/ollama (1 upvotes, 0 comments): I built a free, open-source Claude Code alternative for macOS using Ollama + DeepSeek (with stdio universal app connector support and 0 lines of AI-written code). Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (r/ollama): https://www.reddit.com/r/ollama/comments/1y73h2r/i_built_a_free_opensource_claude_code_alternative/</description>
+      <description>To be clearer, I was more responding to this related post: the idea being a &apos;prefect&apos; AI would help to monitor and keep the other AI/SI agents in a swarm (not the user) safely on track. https://x.com/elonmusk/status/2126776926606131382?a=DA9bpJkcbS1hmg_A9Lw&amp;s=20 Quoted context: @demishassabis The idea you told me about of having a &quot;Karen&quot; AI that tells on any AI/SI doing naughty things makes a lot of sense. — Upstream (X · @demishassabis): https://x.com/demishassabis/status/2126813758601175132</description>
+    </item>
+    <item>
+      <title>Ollama v0.40.20-rc0 · Release candidate</title>
+      <link>https://cortex-radar.github.io/?orb=ghrel-ollama-com2008Repository658928958v04020-rc0&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-ollama-com2008Repository658928958v04020-rc0&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 23:06:39 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>What&apos;s Changed * bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19953 Full Changelog: https://github.com/ollama/ollama/compare/v0.40.19.v0.40.20-rc0. Addresses practical workflow friction around Ollama v0.40.20-rc0. — Upstream (ollama Release): https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0</description>
+    </item>
+    <item>
+      <title>Show HN: I made a tiny live replica of SFO</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50681616&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50681616&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 20:19:37 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>For the past few weeks, I&apos;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! Addresses practical workflow friction around Show HN: I made a tiny live replica of SFO. — Upstream (Hacker News): https://tinysfo.com/</description>
+    </item>
+    <item>
+      <title>Inside the exploding Coding Data Market</title>
+      <link>https://cortex-radar.github.io/?orb=vip-swyx-e91b280a-b9b3-42b4-b3dc-8a8e7577f764&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-swyx-e91b280a-b9b3-42b4-b3dc-8a8e7577f764&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 03:45:59 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>There’s a lot of online drama around potential Claude sabotage and general trust in Anthropic, but we’re hesitant to give it more full title story treatment at this point barring further evidence (see below). In it’s place we’re choosing to highlight the coding data market, which has multiple ~1 year old statups all making $~100m/year in data contracts for frontier labs: View post on X ↗ Fortunately we have just the right episode today - with G2i as a co-organizer and sponsor of AIE. — Upstream (Swyx · Latent Space): https://latent.space/p/ainews-inside-the-exploding-coding-data-market/</description>
     </item>
     <item>
       <title>OpenAI Codex v0.174.0-alpha.9 · Alpha</title>
@@ -33,180 +65,148 @@
       <description>OpenAI Codex v0.174.0-alpha.9 · Alpha was published on GitHub (openai/codex). No release notes extracted — see linked release. No release notes extracted — see linked release — Upstream (openai/codex Release): https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9</description>
     </item>
     <item>
-      <title>I&apos;m Scared of AI</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50669561&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50669561&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 17:45:31 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>A stranger writes to the whole list every morning. Nobody picks them for being interesting. Addresses practical workflow friction around I&apos;m Scared of AI. — Upstream (Hacker News): https://thesoapbox.email/archive/3</description>
-    </item>
-    <item>
-      <title>Show HN: bouncemarket – a live prediction market game for a bouncing ball</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50667726&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50667726&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 15:01:50 GMT</pubDate>
+      <title>Character.ai Bankruptcy Auctions 21M Users&apos; Private Conversations</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50681538&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50681538&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 20:10:36 GMT</pubDate>
       <category>Governance &amp; Security</category>
-      <description>Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Show HN: bouncemarket – a live prediction market game for a bouncing ball&quot; rather than shipping a software tool. — Upstream (Hacker News): https://bouncemarket.minhanhday.com/</description>
+      <description>Character.AI Bankruptcy Auctions 21M Users Private Conversations South Korean AI chatbots face privacy risks during sales, experts warn U.S. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Character.ai Bankruptcy Auctions 21M Users&apos; Private Conversations&quot; rather than shipping a software tool. — Upstream (Hacker News): https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/</description>
     </item>
     <item>
-      <title>Ollama v0.40.19</title>
-      <link>https://cortex-radar.github.io/?orb=ghrel-ollama-thubcom2008Repository658928958v04019&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-ollama-thubcom2008Repository658928958v04019&amp;lens=2</guid>
-      <pubDate>Thu, 26 Nov 2026 17:52:02 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>What&apos;s Changed * inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in https://github.com/ollama/ollama/pull/19881 * mlxrunner: compact Engram history buffers by @pdevine in https://github.com/ollama/ollama/pull/19913 * bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19917 Full. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (ollama Release): https://github.com/ollama/ollama/releases/tag/v0.40.19</description>
-    </item>
-    <item>
-      <title>langchain-core==1.8.5</title>
-      <link>https://cortex-radar.github.io/?orb=ghrel-langchain-Repository552661142langchain-core185&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-langchain-Repository552661142langchain-core185&amp;lens=2</guid>
-      <pubDate>Wed, 25 Nov 2026 21:52:39 GMT</pubDate>
+      <title>I used Astra 6.2 to look at whether anti-distillation efforts are slowing open models from…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n3gfjqsx322b&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n3gfjqsx322b&amp;lens=2</guid>
+      <pubDate>Sun, 29 Nov 2026 04:39:03 GMT</pubDate>
       <category>Releases &amp; Frontier</category>
-      <description>Changes since langchain-core==1.8.4 release(core): 1.8.5 ( #42103 ) fix(core): reuse provider message id on later stream chunks ( #42050 ) docs(core): clarify v3 runtime warning behavior ( #42040 ) docs(core): clarify supported streaming event software connections ( #42038 ) release(standard-tests): 1.2.0 ( #41996 ) release(text-splitters): 1.2.0 (. Addresses practical workflow friction around langchain-core==1.8.5. — Upstream (LangChain Release): https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5</description>
+      <description>I used Astra 6.2 to look at whether anti-distillation efforts are slowing open models from Chinese labs. It may be making a difference, but China’s best open-weight models kept improving this fall. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n3gfjqsx322b</description>
     </item>
     <item>
-      <title>Kimi for Science: More scientific ideas, made possible</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50665920&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50665920&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 12:03:11 GMT</pubDate>
+      <title>Physics Breakthrough Simulator</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50678273&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50678273&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 14:52:45 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>A satirical clicker: tell your AI assistant &quot;yes, keep going&quot; 2,000 times to overturn physics, while managing your sleep and your grip on reality. Your AI assistant is ready to help. Addresses practical workflow friction around Physics Breakthrough Simulator. — Upstream (Hacker News): https://pages.ethanmdavidson.com/ai-physics-breakthrough</description>
+    </item>
+    <item>
+      <title>Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50677861&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50677861&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 14:09:39 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>GitHub - RiccardoSottini/AffrescoUI: Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI. Addresses practical workflow friction around Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run. — Upstream (Hacker News): https://github.com/RiccardoSottini/AffrescoUI</description>
+    </item>
+    <item>
+      <title>AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50684534&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50684534&amp;lens=2</guid>
+      <pubDate>Sun, 29 Nov 2026 02:49:46 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>Is your OS getting in the way of your computing? Rebalance your resource use. Addresses practical workflow friction around AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms. — Upstream (Hacker News): https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster</description>
+    </item>
+    <item>
+      <title>I&apos;m so happy to not feel stuck to Claude now that Neon is good. Were lots of creative workflows that GPT kind of didn&apos;t get, but now I&apos;m…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-natolambert.bsky.social-3n3ez5vpzvd25&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-natolambert.bsky.social-3n3ez5vpzvd25&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 15:25:01 GMT</pubDate>
+      <category>Innovation &amp; ROI</category>
+      <description>I&apos;m so happy to not feel stuck to Claude now that Neon is good. Were lots of creative workflows that GPT kind of didn&apos;t get, but now I&apos;m not locked into Claude jail and feel emotionally freer. Addresses practical workflow friction around I&apos;m so happy to not feel stuck to Claude now that Neon is good. — Upstream (Bluesky · @natolambert): https://bsky.app/profile/natolambert.bsky.social/post/3n3ez5vpzvd25</description>
+    </item>
+    <item>
+      <title>Connect to a livestream and make a robot toss balls</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50682041&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50682041&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 21:07:14 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>Published on balltoss.comma.ai (discussed on Hacker News) published &quot;Connect to a livestream and make a robot toss balls&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around Connect to a livestream and make a robot toss balls. — Upstream (Hacker News): https://balltoss.comma.ai/</description>
+    </item>
+    <item>
+      <title>If AI takes every job who will buy things?</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50679023&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50679023&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 16:09:11 GMT</pubDate>
       <category>Governance &amp; Security</category>
-      <description>Published on kimi.ai (discussed on Hacker News) published &quot;Kimi for Science: More scientific ideas, made possible&quot;. Open the linked third-party source above for the full upstream breakdown. More cohorts will open soon. — Upstream (Hacker News): https://www.kimi.ai/news/kimi-for-science-program</description>
+      <description>AI job loss won&apos;t come all at once, and UBI isn&apos;t coming to save us. In this scenario, AI will automate almost all execution, like building websites, running ads, sending cold emails, etc while humans still make judgment decisions like what products to sell and how to position them. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;If AI takes every job who will buy things?&quot; rather than shipping a software tool. — Upstream (Hacker News): https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things</description>
     </item>
     <item>
-      <title>Claude Code v2.1.332</title>
-      <link>https://cortex-radar.github.io/?orb=ghrel-claude-code-thubcom2008Repository937253475v21332&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-claude-code-thubcom2008Repository937253475v21332&amp;lens=2</guid>
-      <pubDate>Wed, 25 Nov 2026 01:32:14 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>What&apos;s changed - Added skills from universal app connector servers (beta). Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (claude-code Release): https://github.com/anthropics/claude-code/releases/tag/v2.1.332</description>
-    </item>
-    <item>
-      <title>AI on brink of making online security useless, mathematicians fear</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50665488&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50665488&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 11:09:04 GMT</pubDate>
+      <title>AI Isn&apos;t That Dangerous</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50678186&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50678186&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 14:42:41 GMT</pubDate>
       <category>Governance &amp; Security</category>
-      <description>Published on thetimes.com (discussed on Hacker News) published &quot;AI on brink of making online security useless, mathematicians fear&quot;. Open the linked third-party source above for the full upstream breakdown. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;AI on brink of making online security useless, mathematicians fear&quot; rather than shipping a software tool. — Upstream (Hacker News): https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8</description>
+      <description>AI companies, on the other hand, are reasonably dangerous. What do exist are AI that someone forgot to turn off or wasn’t paying attention to, even though it costs millions of dollars to keep them on. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;AI Isn&apos;t That Dangerous&quot; rather than shipping a software tool. — Upstream (Hacker News): https://www.verysane.ai/p/ai-isnt-that-dangerous</description>
     </item>
     <item>
-      <title>Black Friday / holiday gift ideas for ai nerds in your life: - Mac Studio with ultra chip…</title>
-      <link>https://cortex-radar.github.io/?orb=bsky-natolambert.bsky.social-3n3cmxi5tru2o&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-natolambert.bsky.social-3n3cmxi5tru2o&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 16:41:21 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Black Friday / holiday gift ideas for ai nerds in your life: - Mac Studio with ultra chip - Apple Vision Pro so their honeypot girlfriend can’t steal trade secrets - guided training book to look like they know math - cute puppy to make them touch grass - interconnects subscription &amp; merch - bunker in Wyoming. Addresses practical workflow friction around Black Friday / holiday gift ideas for ai nerds in your life: - Mac Studio with ultra chip. — Upstream (Bluesky · @natolambert): https://bsky.app/profile/natolambert.bsky.social/post/3n3cmxi5tru2o</description>
-    </item>
-    <item>
-      <title>Stanford Physicist Uses AI to Tackle Quantum Gravity Problem</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50667664&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50667664&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 14:55:57 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>A Stanford physicist proposed a quantum theory of gravity that uses the paths of light to calculate how spacetime can fluctuate. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (Hacker News): https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/</description>
-    </item>
-    <item>
-      <title>The NFL Player Who Left Football for Math</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50669963&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50669963&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 18:17:20 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Published on nytimes.com (discussed on Hacker News) published &quot;The NFL Player Who Left Football for Math&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around The NFL Player Who Left Football for Math. — Upstream (Hacker News): https://www.nytimes.com/2026/11/26/science/john-urschel-ai-nfl-math.html</description>
-    </item>
-    <item>
-      <title>Pizza history: digital helpers&apos;s cardless purchase is a first for UK</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50665732&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50665732&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 11:41:11 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Published on theguardian.com (discussed on Hacker News) published Pizza history: digital helpers&apos;s cardless purchase is a first for UK. Open the linked third-party source above for the full upstream breakdown. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Hacker News): https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer</description>
-    </item>
-    <item>
-      <title>Dungeons and Dragons maker will pass AI settlement money to authors</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50669073&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50669073&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 17:05:45 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Published on seattletimes.com (discussed on Hacker News) published &quot;Dungeons and Dragons maker will pass AI settlement money to authors&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around Dungeons and Dragons maker will pass AI settlement money to authors. — Upstream (Hacker News): https://www.seattletimes.com/business/dungeons-dragons-maker-will-pass-ai-settlement-money-to-authors/</description>
-    </item>
-    <item>
-      <title>Build a voice agent with GPT-Live-1.1</title>
-      <link>https://cortex-radar.github.io/?orb=x-fx-2126372241201848462&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2126372241201848462&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 17:47:03 GMT</pubDate>
-      <category>Releases &amp; Frontier</category>
-      <description>Build a voice agent with GPT-Live-1.1: https://developers.openai.com/software connections/docs/models/gpt-live-1.1 Reference: https://developers.openai.com/software connections/docs/models/gpt-live-1.1. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (X · @OpenAIDevs): https://x.com/OpenAIDevs/status/2126372241201848462</description>
-    </item>
-    <item>
-      <title>&quot;Can we get those 40 welcome kits to San Francisco any sooner?&quot; Here’s how we built a merch store you can talk to: • GPT-Live-1.1…</title>
-      <link>https://cortex-radar.github.io/?orb=x-fx-2126372238853112227&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2126372238853112227&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 17:47:02 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>&quot;Can we get those 40 welcome kits to San Francisco any sooner?&quot; Here’s how we built a merch store you can talk to: • GPT-Live-1.1 reads out the rush fee and delivery estimate. • The Decisions software connections scores damage to a returned mug. Addresses practical workflow friction around &quot;Can we get those 40 welcome kits to San Francisco any sooner?&quot; Here’s how we built a merch. — Upstream (X · @OpenAIDevs): https://x.com/OpenAIDevs/status/2126372238853112227</description>
-    </item>
-    <item>
-      <title>Excited to join White Circle&apos;s post-training competition with two Hugging Face tracks!</title>
-      <link>https://cortex-radar.github.io/?orb=x-fx-2126319136766611630&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2126319136766611630&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 14:16:01 GMT</pubDate>
+      <title>New video on how post-training became the center of AI progress, the most important research…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-natolambert.bsky.social-3n3fan7a3is2a&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-natolambert.bsky.social-3n3fan7a3is2a&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 17:38:50 GMT</pubDate>
       <category>Certifications &amp; Labs</category>
-      <description>🤗 Bring us your best post-trained models or help level up Halo&apos;s Hugging Face integrations. $1.5M in compute, $200k+ in prizes, Dec 1–10. Addresses practical workflow friction around Excited to join White Circle&apos;s post-training competition with two Hugging Face tracks!. — Upstream (X · @huggingface): https://x.com/huggingface/status/2126319136766611630</description>
+      <description>New video on how post-training became the center of AI progress, the most important research questions for the future of post-training, and how RSI-style dynamics are changing how I approach research. YouTube: www.youtube.com/watch?v=Ud4s. Addresses practical workflow friction around New video on how post-training became the center of AI progress, the most important research. — Upstream (Bluesky · @natolambert): https://bsky.app/profile/natolambert.bsky.social/post/3n3fan7a3is2a</description>
     </item>
     <item>
-      <title>Model names and numbers have never been less useful in determining ability levels. In part…</title>
-      <link>https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n36uicn6lc2z&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n36uicn6lc2z&amp;lens=2</guid>
-      <pubDate>Thu, 26 Nov 2026 04:45:23 GMT</pubDate>
-      <category>Releases &amp; Frontier</category>
-      <description>Model names and numbers have never been less useful in determining ability levels. Addresses practical workflow friction around Model names and numbers have never been less useful in determining ability levels. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n36uicn6lc2z</description>
+      <title>The AI-designed USB-C LTE Modem is built, and it makes calls</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50677822&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50677822&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 14:06:19 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>The LTE modem Koppar designed from a one-page spec has been built and brought up. It registers on 4G, sends texts and makes calls, and digital helpers on the RealPCB benchmark are graded against its layout. Addresses practical workflow friction around The AI-designed USB-C LTE Modem is built, and it makes calls. — Upstream (Hacker News): https://koppar.ai/blog/lte-modem-bring-up/</description>
     </item>
     <item>
-      <title>EU-built coding models as a software connections, beyond Mistral?</title>
-      <link>https://cortex-radar.github.io/?orb=rd-street-1y6vdnr&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1y6vdnr&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 15:02:54 GMT</pubDate>
-      <category>Releases &amp; Frontier</category>
-      <description>So, I&apos;m hunting for European-built AI assistants that actually hold up in a coding agent (opencode, Cline…), served as a software connections. Devstral is the obvious one. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (r/ChatGPTCoding): https://www.reddit.com/r/ChatGPTCoding/comments/1y6vdnr/eubuilt_coding_models_as_an_api_beyond_mistral/</description>
+      <title>It feels almost inevitable to me that there are a few more big steps in AI progress as to…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-natolambert.bsky.social-3n3eurgzd4y2r&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-natolambert.bsky.social-3n3eurgzd4y2r&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 14:06:28 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>It feels almost inevitable to me that there are a few more big steps in AI progress as to reasoning or to agents and that’ll obliterate some areas people thought were safe to ai being weird and jagged in a specific way. I don’t think this’ll solve all generalization, though. Addresses practical workflow friction around It feels almost inevitable to me that there are a few more big steps in AI progress as to. — Upstream (Bluesky · @natolambert): https://bsky.app/profile/natolambert.bsky.social/post/3n3eurgzd4y2r</description>
     </item>
     <item>
-      <title>The Last Boring Slide.</title>
-      <link>https://cortex-radar.github.io/?orb=rd-street-1y7420s&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1y7420s&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 21:04:29 GMT</pubDate>
+      <title>🦉🦊 Matrixel OS v2.7.24 (Open Source): Put your Home high-speed computer chips (Ollama) in…</title>
+      <link>https://cortex-radar.github.io/?orb=rd-street-1y7vw72&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1y7vw72&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 20:35:46 GMT</pubDate>
+      <category>Economics &amp; FinOps</category>
+      <description>r/ollama Engineering Community published 🦉🦊 Matrixel OS v2.7.24 (Open Source): Put your Home high-speed computer chips (Ollama) in your pocket (1.5s Wi-Fi to VPN failover) + Twin Long-Term Memory. Open the linked third-party source above for the full upstream breakdown. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (r/ollama): https://www.reddit.com/r/ollama/comments/1y7vw72/matrixel_os_v2724_open_source_put_your_home_gpu/</description>
+    </item>
+    <item>
+      <title>Outside of whatever is happening in cryptography, I suspect we are going to see more cases…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n3dqyr6nnc2b&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n3dqyr6nnc2b&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 03:26:19 GMT</pubDate>
       <category>Governance &amp; Security</category>
-      <description>Absolute Cinema.Man I found this gem and i am unable to figure out how many itterations might be needed to get this done dude. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;The Last Boring Slide.&quot; rather than shipping a software tool. — Upstream (r/ClaudeAI): https://www.reddit.com/r/ClaudeAI/comments/1y7420s/the_last_boring_slide/</description>
+      <description>Outside of whatever is happening in cryptography, I suspect we are going to see more cases where AI progress in seemingly abstract fields has implications for vital technologies that most people did not realize are related. Shapes vendor governance, funding expectations, or enterprise buying decisions around Outside of whatever is happening in cryptography, I suspect we are going to see more cases where AI. rather than shipping a software tool. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n3dqyr6nnc2b</description>
     </item>
     <item>
-      <title>AMD-specific llama.cpp patch nearly doubles prefill/decode</title>
-      <link>https://cortex-radar.github.io/?orb=rd-street-1y73gcc&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1y73gcc&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 20:38:17 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>I know we&apos;re all a bit faded on the vibe-coded live answering work engines (as incredible as Strata/Splash/Basalt/Halogen/Gufo/etc. are for their specific models/hardware), but this is different enough that I thought it was worth sharing the write-up I stumbled across about llama-cpp-rdna-boosts. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (r/LocalLLaMA): https://www.reddit.com/r/LocalLLaMA/comments/1y73gcc/amdspecific_llamacpp_patch_nearly_doubles/</description>
+      <title>GTA 6: The AI race to clone the biggest video game for PC</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50676233&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50676233&amp;lens=2</guid>
+      <pubDate>Sat, 28 Nov 2026 09:59:57 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>With an official PC version potentially still months away, fans are getting impatient. Image source, Rockstar Image caption, Rockstar is yet to announce an official PC version of GTA 6 Hot off its record-breaking console launch, the developer of Grand Theft Auto 6 is facing a problem – and it&apos;s one that is increasingly affecting the wider games industry. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Hacker News): https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo</description>
     </item>
     <item>
-      <title>Map of LOTR Middle Earth as AI Frontier Labs.</title>
-      <link>https://cortex-radar.github.io/?orb=rd-street-1y73ekm&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1y73ekm&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 20:36:11 GMT</pubDate>
+      <title>[Inkling-2-Mini-3D-Coder] Better 3D scenes with up to 86.8% fewer tokens</title>
+      <link>https://cortex-radar.github.io/?orb=rd-street-1y8413y&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1y8413y&amp;lens=2</guid>
+      <pubDate>Sun, 29 Nov 2026 03:06:23 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>r/singularity Engineering Community published &quot;Map of LOTR Middle Earth as AI Frontier Labs.&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around Map of LOTR Middle Earth as AI Frontier Labs. — Upstream (r/singularity): https://www.reddit.com/r/singularity/comments/1y73ekm/map_of_lotr_middle_earth_as_ai_frontier_labs/</description>
+      <description>Active engineering thread in r/ollama (6 upvotes, 0 comments): [Inkling-2-Mini-3D-Coder] Better 3D scenes with up to 86.8% fewer tokens. Addresses practical workflow friction around Better 3D scenes with up to 86.8% fewer tokens. — Upstream (r/ollama): https://www.reddit.com/r/ollama/comments/1y8413y/inkling2mini3dcoder_better_3d_scenes_with_up_to/</description>
     </item>
     <item>
-      <title>Anyone interested in serious home AGI collaboration?</title>
-      <link>https://cortex-radar.github.io/?orb=rd-street-1y72sdi&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1y72sdi&amp;lens=2</guid>
-      <pubDate>Fri, 27 Nov 2026 20:10:00 GMT</pubDate>
+      <title>I built an open-source tool for behavioral regression testing of digital helpers. Looking for…</title>
+      <link>https://cortex-radar.github.io/?orb=rd-street-1y885el&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1y885el&amp;lens=2</guid>
+      <pubDate>Sun, 29 Nov 2026 06:50:40 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>What I mean by AGI is practical enrichment of many areas of one&apos;s live rather than just talking to roleplay chatbots and writing code. But the projects I am currently focused on are: * Run a REALLY beefy/smart model like GLM 5.3 Flash on my 128GB unified memory box with good speed. I have a game that uses an embedding model to evaluate my pronunciation of lesson phrases and a chatbot that can talk to me in Japanese despite my accent. — Upstream (r/LocalLLaMA): https://www.reddit.com/r/LocalLLaMA/comments/1y72sdi/anyone_interested_in_serious_home_agi/</description>
+      <description>r/AI_Agents Engineering Community published I built an open-source tool for behavioral regression testing of digital helpers. Looking for developers to try it. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around I built an open-source tool for behavioral regression testing of digital helpers. — Upstream (r/AI_Agents): https://www.reddit.com/r/AI_Agents/comments/1y885el/i_built_an_opensource_tool_for_behavioral/</description>
     </item>
     <item>
-      <title>How Clay Builds GTM Agents — Jeff Barg, Head of AI</title>
-      <link>https://cortex-radar.github.io/?orb=vip-swyx-da868ce2-6565-4f67-8686-e33c78bee319&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-swyx-da868ce2-6565-4f67-8686-e33c78bee319&amp;lens=2</guid>
-      <pubDate>Thu, 26 Nov 2026 23:02:48 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Open video on YouTube ↗ Clay wants you to get about the same results whether you use its own agent or point Claude Code at Clay. Since then, the business has grown roughly 10x, and the team is up to around 600 people. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;How Clay Builds GTM Agents — Jeff Barg, Head of AI&quot; rather than shipping a software tool. — Upstream (Swyx · Latent Space): https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/</description>
+      <title>GDM employee btw 👀 get ready guys</title>
+      <link>https://cortex-radar.github.io/?orb=rd-street-1y87fk9&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1y87fk9&amp;lens=2</guid>
+      <pubDate>Sun, 29 Nov 2026 06:08:25 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>Active engineering thread in r/singularity (1 upvotes, 0 comments): GDM employee btw 👀 get ready guys. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;GDM employee btw 👀 get ready guys&quot; rather than shipping a software tool. — Upstream (r/singularity): https://www.reddit.com/r/singularity/comments/1y87fk9/gdm_employee_btw_get_ready_guys/</description>
     </item>
   </channel>
 </rss>
