@@ -1,9 +1,278 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-04T09:39:56.051Z",
-  "updatedAtMs": 1796377196051,
-  "count": 475,
+  "updatedAtIso": "2026-12-04T20:47:39.193Z",
+  "updatedAtMs": 1796417259193,
+  "count": 500,
   "entries": [
+    {
+      "id": "rd-street-1yck5xq",
+      "title": "I got tired of AI agents saying \"done\" on broken PDFs, so I built an open-source skill that typesets, merges, OCRs and checks them",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ClaudeAI",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yck5xq/i_got_tired_of_ai_agents_saying_done_on_broken/",
+      "publishedAtMs": 1796377124000,
+      "archivedAtMs": 1796417259193
+    },
+    {
+      "id": "rd-street-1ycjpmj",
+      "title": "Mistral says its new model can predict a full car crash in seconds instead of 24 hours",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1ycjpmj/mistral_says_its_new_model_can_predict_a_full_car/",
+      "publishedAtMs": 1796375382000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "The model is called Crash Dynamics, nicknamed \"Crashtral\". It's a 1.5B physics model trained on more than 40k crash simulations, and Mistral says it's accurate to the millimeter on crashes it never saw in training. It's meant to work…"
+    },
+    {
+      "id": "rd-street-1ycjjth",
+      "title": "I'm a music producer, not a game dev. I built a multiplayer 3D world with Claude.",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ClaudeAI",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ycjjth/im_a_music_producer_not_a_game_dev_i_built_a/",
+      "publishedAtMs": 1796374761000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "I make electronic music and teach production. A few months ago I started building Muselands with Claude: a shared world in the browser where musicians plant their songs in a garden, show their art, make music and learn production. It also…"
+    },
+    {
+      "id": "ghrel-codex-epository965415649rust-v01760-alpha5",
+      "title": "OpenAI Codex v0.176.0-alpha.5",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "openai/codex Release",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.5",
+      "publishedAtMs": 1796374328000,
+      "updatedAtMs": 1796373340000,
+      "archivedAtMs": 1796417259193
+    },
+    {
+      "id": "vip-swyx-fcc20518-eac9-4dc4-adce-9fbb651c1af9",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Swyx · Latent Space",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "publishedAtMs": 1796359630000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "Our general title story policy is to cover decacorn rounds as approximate milestones of the most important companies in our space, but it is increasingly hard to do when 1) multiple companies report these monster rounds on the same day…"
+    },
+    {
+      "id": "vip-swyx-01a23f3d-c179-7886-a294-334b61bfce00",
+      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Swyx · Latent Space",
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "publishedAtMs": 1796357767000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and started…"
+    },
+    {
+      "id": "x-fx-2128694591499210952",
+      "title": "Big thanks to @huggingface for the partnership!",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @Alibaba_Qwen",
+      "url": "https://x.com/Alibaba_Qwen/status/2128694591499210952",
+      "publishedAtMs": 1796355314000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "The integration ensures developers build with Qwen4-35B-A3B smoothly. Dive into the blog to learn more.👇 Quoted: We are proud to partner with @Alibaba_Qwen team to ship Qwen 4 in transformers, llama.cpp, Llama and oMLX, along with…"
+    },
+    {
+      "id": "hn-50754860",
+      "title": "I quit big tech to build with AI",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "publishedAtMs": 1796345748000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate…"
+    },
+    {
+      "id": "hn-50752383",
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "publishedAtMs": 1796331527000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "Secretive implementation of the AXON FUSUS real time surveillance center. Redmond Washington Police have implemented artificial intelligence (AI) mass surveillance in secret, without properly informing the public and against their own…"
+    },
+    {
+      "id": "ghrel-claude-code-thubcom2008Repository937253475v21336",
+      "title": "Claude Code v2.1.336",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "claude-code Release",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "publishedAtMs": 1796328971000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "## What's changed - Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console - Added support for a base URL…"
+    },
+    {
+      "id": "hn-50750600",
+      "title": "Frontier AI has found a classical attack on elliptic curve discrete log",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://twitter.com/drakefjustin/status/2128545577956782355",
+      "publishedAtMs": 1796323851000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "Dear blockchain industry, we are in cryptographic war mode. We shall survive. We shall thrive. Do not panic. Do not rush. A small percentage of us must act. And we will, with focus and urgency. The following message is for sophisticated…"
+    },
+    {
+      "id": "hn-50750293",
+      "title": "Flux 3.1 Image",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "publishedAtMs": 1796322620000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "FLUX 3.1 Image is the fastest frontier image model in the world. We’re introducing FLUX 3.1 Image. Generate and edit images in 3 seconds. Designed for speed that feels real-time, at a quality ahead of Nano Banana 2.1. Built for generation…"
+    },
+    {
+      "id": "hn-50749819",
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "publishedAtMs": 1796320790000,
+      "archivedAtMs": 1796417259193
+    },
+    {
+      "id": "x-fx-2128536778009108496",
+      "title": "MedGemma 2 is our most advanced multimodal open model for health AI developers.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @GoogleDeepMind",
+      "url": "https://x.com/GoogleDeepMind/status/2128536778009108496",
+      "publishedAtMs": 1796317688000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "Built on Gemma 4, it helps teams create apps with clinical oversight that allow providers to pull from authorized patient records and cite care guidelines they can verify."
+    },
+    {
+      "id": "lab-openai-combusinesscustomer-storiespillsbury",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "publishedAtMs": 1796284800000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands. How did Pillsbury word a particular provision in comparable M&A deals over the past five years? For…"
+    },
+    {
+      "id": "x-fx-2128365340526833894",
+      "title": "GLM-5.4 is live on Ollama's cloud!",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @ollama",
+      "url": "https://x.com/ollama/status/2128365340526833894",
+      "publishedAtMs": 1796276814000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "Same price as 5.3 and we are currently rolling out more capacity in Europe. Try the model: ollama run glm-5.4:cloud Claude Code: ollama launch claude --model glm-5.4:cloud Hermes Agent: ollama launch hermes --model glm-5.4:cloud Works…"
+    },
+    {
+      "id": "vip-willison-monwillisonnet2026Dec3matthew-prince",
+      "title": "Quoting Matthew Prince",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "publishedAtMs": 1796274401000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "A quote from Matthew Prince Simon Willison’s Weblog Newsletter Sponsored by: Greptile — Review code faster with Greptile’s new PR inbox. It puts everything you need to understand a change and merge it on one screen. Try it for free 3rd…"
+    },
+    {
+      "id": "hf-2612.06090",
+      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.06090",
+      "publishedAtMs": 1796256000000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vision-language backbone, \\ours models…"
+    },
+    {
+      "id": "hf-2612.06254",
+      "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.06254",
+      "publishedAtMs": 1796256000000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, reading levels, or edit quality. We instead…"
+    },
+    {
+      "id": "x-fx-2128176062198661539",
+      "title": "Both bring over 2,000 expressive voices to @GoogleAIStudio and the Gemini Live API.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @GoogleDeepMind",
+      "url": "https://x.com/GoogleDeepMind/status/2128176062198661539",
+      "publishedAtMs": 1796231687000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "With proactive video, Gemini 4 Live can watch a camera or screen and chime in only when helpful. @Airaio is piloting it alongside human interpreters to assist blind and low-vision users. Gemini 4 Live Translate starts translating in under…"
+    },
+    {
+      "id": "x-fx-2128172448981885077",
+      "title": "GLM-5.4 is available on Mistral Cloud.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @MistralAI",
+      "url": "https://x.com/MistralAI/status/2128172448981885077",
+      "publishedAtMs": 1796230826000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "Day 0. Congrats to the team at on the launch! This is the first model built on Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM-5.4 also takes images, so your agents can work from UI screenshots and…"
+    },
+    {
+      "id": "hf-2612.03276",
+      "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.03276",
+      "publishedAtMs": 1796169600000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "As environments and task demands change, previously useful experience may become less effective, requiring embodied agents to continually evolve their stored experience. Experiences are inherently interdependent: revising one can alter…",
+      "verifiedMetrics": [
+        {
+          "value": "9.0%",
+          "label": "Source-reported percentage",
+          "quote": "Extensive experiments demonstrate that EmbodiEvo continually improves held-out task success, outperforming the strongest baselines by 9.0%, 5.7%, and 10.0% on EB-Habitat, EB-ALFRED, and EmbodiedCLBench benchmarks, respectively."
+        }
+      ]
+    },
+    {
+      "id": "ghrel-vllm-ubcom2008Repository599547518v0350rc0",
+      "title": "vLLM v0.35.0rc0",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "vLLM Release",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0",
+      "publishedAtMs": 1796149640000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "[KV Offload] Support the LHBNC KV cache layout in OffloadingConnector…"
+    },
+    {
+      "id": "hf-2612.02323",
+      "title": "A transductive framework for boosting zero-shot out-of-distribution detection",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.02323",
+      "publishedAtMs": 1796083200000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "Zero-shot image classification approaches based on vision-language models (VLMs) typically follow the inductive inference paradigm, treating test samples independently. To compensate for the lack of labeled data, a growing body of work…"
+    },
     {
       "id": "rd-street-1y8knwx",
       "title": "We just released Nexus SmallDecision 26B-A4B: calibrated answer probabilities in one forward pass, 56 ms on one 5090, zero benchmark training data (Apache-2.0)",
@@ -591,6 +860,17 @@
       "publishedAtMs": 1795836379026,
       "archivedAtMs": 1796377196051,
       "verbatimExcerpt": "has implications for vital technologies that most people did not realize are related."
+    },
+    {
+      "id": "hf-2611.38866",
+      "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2611.38866",
+      "publishedAtMs": 1795824000000,
+      "archivedAtMs": 1796417259193,
+      "verbatimExcerpt": "Robots, drones and web agents act by pointing, yet vision-language models (VLMs) point by generating coordinate tokens one at a time: each point costs a chain of dependent forward passes, and its token probabilities are only a rough guide…"
     },
     {
       "id": "rd-street-1y7420s",
@@ -6080,14 +6360,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
