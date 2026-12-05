@@ -1,9 +1,119 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-04T20:47:39.193Z",
-  "updatedAtMs": 1796417259193,
-  "count": 500,
+  "updatedAtIso": "2026-12-05T02:53:59.345Z",
+  "updatedAtMs": 1796439239345,
+  "count": 523,
   "entries": [
+    {
+      "id": "x-fx-2128949248779833491",
+      "title": "Heading to #NeurIPS2026? 🇦🇺 We’ll see you there.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @GoogleDeepMind",
+      "url": "https://x.com/GoogleDeepMind/status/2128949248779833491",
+      "publishedAtMs": 1796416029000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "👋 Our teams are hosting a range of sessions at the @Google booth, including an overview of the DeepMind Institute with @ShaneLegg, and presentations with our genomics, weather and robotics teams. See our full schedule →"
+    },
+    {
+      "id": "rd-street-1ycyg7m",
+      "title": "Running Inkling 2 Mini for Half an Hour on an iPhone",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycyg7m/running_inkling_2_mini_for_half_an_hour_on_an/",
+      "publishedAtMs": 1796415948000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "Since App Store reviewer asks me to make a demo video. I thought it is probably fine to also posted here. This shows Inkling 2 Mini (our good 2-bit version, not the sloppy ones, read about the quality here: running for close to half an…"
+    },
+    {
+      "id": "rd-street-1ycyehp",
+      "title": "Tesla teases Optimus hand \"Getting ready for tomorrow\"",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1ycyehp/tesla_teases_optimus_hand_getting_ready_for/",
+      "publishedAtMs": 1796415833000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): Tesla teases Optimus hand \"Getting ready for tomorrow\""
+    },
+    {
+      "id": "ghrel-codex-pository965415649rust-v01760-alpha11",
+      "title": "OpenAI Codex v0.176.0-alpha.11",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "openai/codex Release",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.11",
+      "publishedAtMs": 1796415320000,
+      "updatedAtMs": 1796414178000,
+      "archivedAtMs": 1796439239345
+    },
+    {
+      "id": "rd-street-1ycxopk",
+      "title": "An OpenAI model broke a 50-year barrier in computer science just to finish a different prompt, and they didn't even notice",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1ycxopk/an_openai_model_broke_a_50year_barrier_in/",
+      "publishedAtMs": 1796414120000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "Last week OpenAI dropped an AI-generated preprint \"The matrix multiplication exponent is nine fourths\". Now independent researchers (including Ryan Williams at MIT) have realized that on its way to solving matrix multiplication, the model…"
+    },
+    {
+      "id": "rd-street-1ycxn9d",
+      "title": "Nanobot agent ported to Android with local home LLM",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ollama",
+      "url": "https://www.reddit.com/r/ollama/comments/1ycxn9d/nanobot_agent_ported_to_android_with_local_home/",
+      "publishedAtMs": 1796414020000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "Active engineering thread in r/ollama (1 upvotes, 0 comments): Nanobot agent ported to Android with local home LLM"
+    },
+    {
+      "id": "rd-street-1ycxhze",
+      "title": "ANTHROPIC WARNS RECURSIVE AI SELF-IMPROVEMENT COULD TRIGGER DANGEROUS CAPABILITY LEAP",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1ycxhze/anthropic_warns_recursive_ai_selfimprovement/",
+      "publishedAtMs": 1796413661000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): ANTHROPIC WARNS RECURSIVE AI SELF-IMPROVEMENT COULD TRIGGER DANGEROUS CAPABILITY LEAP"
+    },
+    {
+      "id": "x-fx-2128932614069444731",
+      "title": "OpenAI’s @merettm recently shared the pretraining loss trend for their models.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @AnthropicAI",
+      "url": "https://x.com/AnthropicAI/status/2128932614069444731",
+      "publishedAtMs": 1796412063000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "Now our Chief Science Officer, Jared Kaplan, is sharing ours. Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier:"
+    },
+    {
+      "id": "x-fx-2128925705765605485",
+      "title": "For his CS107E final at Stanford, @tttorynnn built an LED cube that turns sound into waves of light.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @OpenAIDevs",
+      "url": "https://x.com/OpenAIDevs/status/2128925705765605485",
+      "publishedAtMs": 1796410416000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "Toryn used Astra to design a custom PCB, soldered all 512 LEDs by hand, and wrote a program in C that runs a fast Fourier transform to visualize eight audio frequency bands. Media"
+    },
+    {
+      "id": "hn-50760079",
+      "title": "Ask HN: What non-AI products are you working on?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50760079",
+      "publishedAtMs": 1796388747000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "Many products don't need AI feature at all."
+    },
     {
       "id": "rd-street-1yck5xq",
       "title": "I got tired of AI agents saying \"done\" on broken PDFs, so I built an open-source skill that typesets, merges, OCRs and checks them",
@@ -48,6 +158,17 @@
       "archivedAtMs": 1796417259193
     },
     {
+      "id": "hn-50757517",
+      "title": "Intellectual Debt After Generative AI",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "publishedAtMs": 1796369084000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "Who bears the cost when people and institutions stop cultivating real expertise? James O’Sullivan lectures in the School of English and Digital Humanities at University College Cork, where his work explores the intersection of technology…"
+    },
+    {
       "id": "vip-swyx-fcc20518-eac9-4dc4-adce-9fbb651c1af9",
       "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
       "source": "VIPBlog",
@@ -57,6 +178,17 @@
       "publishedAtMs": 1796359630000,
       "archivedAtMs": 1796417259193,
       "verbatimExcerpt": "Our general title story policy is to cover decacorn rounds as approximate milestones of the most important companies in our space, but it is increasingly hard to do when 1) multiple companies report these monster rounds on the same day…"
+    },
+    {
+      "id": "hn-50756441",
+      "title": "Silicon Valley, is this your king?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "publishedAtMs": 1796358440000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "Maybe his leather jacket was doing the thinking all along. You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia — no, the entire AI industry — couldn’t possibly do without him, that he…"
     },
     {
       "id": "vip-swyx-01a23f3d-c179-7886-a294-334b61bfce00",
@@ -70,15 +202,27 @@
       "verbatimExcerpt": "When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and started…"
     },
     {
-      "id": "x-fx-2128694591499210952",
-      "title": "Big thanks to @huggingface for the partnership!",
-      "source": "XBridge",
-      "sourceCategory": "X_BRIDGE",
-      "originFeedName": "X · @Alibaba_Qwen",
-      "url": "https://x.com/Alibaba_Qwen/status/2128694591499210952",
-      "publishedAtMs": 1796355314000,
-      "archivedAtMs": 1796417259193,
-      "verbatimExcerpt": "The integration ensures developers build with Qwen4-35B-A3B smoothly. Dive into the blog to learn more.👇 Quoted: We are proud to partner with @Alibaba_Qwen team to ship Qwen 4 in transformers, llama.cpp, Llama and oMLX, along with…"
+      "id": "hn-50756365",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "publishedAtMs": 1796357652000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "OpenAI is struggling to hit a recent fundraising target even after lowering it, as investors continue to be skeptical about its spending. While Anthropic is raking in investor dough, OpenAI's own backers are starting to feel antsy about…"
+    },
+    {
+      "id": "ghrel-ollama-thubcom2008Repository658928958v04021",
+      "title": "Ollama v0.40.21",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "ollama Release",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+      "publishedAtMs": 1796354431000,
+      "updatedAtMs": 1796361745000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "## Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. ## What's Changed * build: add sm120 to cuda woa preset by @sarahwu185 in * llama.cpp: version bump b12973 by @dhiltgen in * docs: document licenses field in show api by…"
     },
     {
       "id": "hn-50754860",
@@ -90,6 +234,17 @@
       "publishedAtMs": 1796345748000,
       "archivedAtMs": 1796417259193,
       "verbatimExcerpt": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate…"
+    },
+    {
+      "id": "vip-willison-26Dec3creating-tables-and-data-entry",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "publishedAtMs": 1796342361000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via MCP. Build yours 3rd December 2026 - Link Blog Creating tables and data entry in Datasette (Datasette Advent Day 3). Today's…"
     },
     {
       "id": "hn-50752383",
@@ -112,6 +267,17 @@
       "publishedAtMs": 1796328971000,
       "archivedAtMs": 1796417259193,
       "verbatimExcerpt": "## What's changed - Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console - Added support for a base URL…"
+    },
+    {
+      "id": "vip-willison-willisonnet2026Dec3datasette-graphql",
+      "title": "datasette-graphql 3.1a0",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "publishedAtMs": 1796324697000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "Datasette plugin providing an automatic GraphQL API for your SQLite databases Release: datasette-graphql 3.1a0 Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via MCP. Build yours…"
     },
     {
       "id": "hn-50750600",
@@ -157,6 +323,29 @@
       "verbatimExcerpt": "Built on Gemma 4, it helps teams create apps with clinical oversight that allow providers to pull from authorized patient records and cite care guidelines they can verify."
     },
     {
+      "id": "ghrel-langchain-pository552661142langchain-openai186",
+      "title": "langchain-openai==1.8.6",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "LangChain Release",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6",
+      "publishedAtMs": 1796317179000,
+      "updatedAtMs": 1796416037000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "Changes since langchain-openai==1.8.5 release(openai): 1.8.6 ( #42244 ) fix(openai): keep structured output refusal check in the parser step ( #42224 ) chore(model-profiles): refresh model profile data ( #42230 ) chore(model-profiles)…"
+    },
+    {
+      "id": "lab-openai-naicombusinesscustomer-storiesintuit",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "publishedAtMs": 1796306400000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation. of NightFalcon findings were confirmed vulnerabilities that were fixed, with the remainder assessed as…"
+    },
+    {
       "id": "lab-openai-combusinesscustomer-storiespillsbury",
       "title": "Pillsbury is rethinking access to its collective legal knowledge",
       "source": "LabRelease",
@@ -166,17 +355,6 @@
       "publishedAtMs": 1796284800000,
       "archivedAtMs": 1796417259193,
       "verbatimExcerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands. How did Pillsbury word a particular provision in comparable M&A deals over the past five years? For…"
-    },
-    {
-      "id": "x-fx-2128365340526833894",
-      "title": "GLM-5.4 is live on Ollama's cloud!",
-      "source": "XBridge",
-      "sourceCategory": "X_BRIDGE",
-      "originFeedName": "X · @ollama",
-      "url": "https://x.com/ollama/status/2128365340526833894",
-      "publishedAtMs": 1796276814000,
-      "archivedAtMs": 1796417259193,
-      "verbatimExcerpt": "Same price as 5.3 and we are currently rolling out more capacity in Europe. Try the model: ollama run glm-5.4:cloud Claude Code: ollama launch claude --model glm-5.4:cloud Hermes Agent: ollama launch hermes --model glm-5.4:cloud Works…"
     },
     {
       "id": "vip-willison-monwillisonnet2026Dec3matthew-prince",
@@ -212,6 +390,28 @@
       "verbatimExcerpt": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, reading levels, or edit quality. We instead…"
     },
     {
+      "id": "hf-2612.04874",
+      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.04874",
+      "publishedAtMs": 1796256000000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as…"
+    },
+    {
+      "id": "x-fx-2128191064435802542",
+      "title": "How is AI use connected to people’s wellbeing?",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @AnthropicAI",
+      "url": "https://x.com/AnthropicAI/status/2128191064435802542",
+      "publishedAtMs": 1796235264000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "We ran a paid observational study that surveyed ~2,000 Claude users about their life satisfaction, capabilities, relationships, and self-knowledge. Then we followed up with ~600 of them six months later and compared their answers with…"
+    },
+    {
       "id": "x-fx-2128176062198661539",
       "title": "Both bring over 2,000 expressive voices to @GoogleAIStudio and the Gemini Live API.",
       "source": "XBridge",
@@ -234,6 +434,17 @@
       "verbatimExcerpt": "Day 0. Congrats to the team at on the launch! This is the first model built on Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM-5.4 also takes images, so your agents can work from UI screenshots and…"
     },
     {
+      "id": "x-fx-2127923202923860274",
+      "title": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @OpenAI",
+      "url": "https://x.com/OpenAI/status/2127923202923860274",
+      "publishedAtMs": 1796171401000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "To help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our expanded partnership with @AWS. Our teams will also work directly with…"
+    },
+    {
       "id": "hf-2612.03276",
       "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
       "source": "HuggingFace",
@@ -252,6 +463,28 @@
       ]
     },
     {
+      "id": "lab-anthropic--statement-post-quantum-cryptography",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Anthropic News",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "publishedAtMs": 1796169600000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems. A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle : We…"
+    },
+    {
+      "id": "hf-2603.26738",
+      "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2603.26738",
+      "publishedAtMs": 1796169600000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "Sleep staging is essential for sleep assessment and disorder diagnosis. In recent years, automatic sleep staging systems have achieved accuracy approaching that of human experts, but the black-box nature of their predictions hinders…"
+    },
+    {
       "id": "ghrel-vllm-ubcom2008Repository599547518v0350rc0",
       "title": "vLLM v0.35.0rc0",
       "source": "GHRelease",
@@ -263,6 +496,17 @@
       "verbatimExcerpt": "[KV Offload] Support the LHBNC KV cache layout in OffloadingConnector…"
     },
     {
+      "id": "lab-deepmind-verification-with-google-antigravity",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Google DeepMind",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "publishedAtMs": 1796144309000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "Anoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, and Johannes Welbl To help researchers spend less time combing through documents and more time advancing scientific discovery, we are introducing new Scientific Literature customizations…"
+    },
+    {
       "id": "hf-2612.02323",
       "title": "A transductive framework for boosting zero-shot out-of-distribution detection",
       "source": "HuggingFace",
@@ -272,6 +516,26 @@
       "publishedAtMs": 1796083200000,
       "archivedAtMs": 1796417259193,
       "verbatimExcerpt": "Zero-shot image classification approaches based on vision-language models (VLMs) typically follow the inductive inference paradigm, treating test samples independently. To compensate for the lack of labeled data, a growing body of work…"
+    },
+    {
+      "id": "hf-2612.02295",
+      "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.02295",
+      "publishedAtMs": 1795996800000,
+      "archivedAtMs": 1796439239345,
+      "verbatimExcerpt": "General-purpose LLM agents are increasingly expected to perform complex tasks that necessitate combining multiple specialized capabilities, which may be learned independently. While parameter-efficient adaptation methods such as LoRA…",
+      "verifiedMetrics": [
+        {
+          "value": "70.5%",
+          "label": "Source-reported percentage",
+          "quote": "SkillVec attains an average score of 70.5%, outperforming the strongest evaluated model merging baseline by 9.2 points while retaining approximately 96% of the base models' original performance on general knowledge and reasoning benchmarks.",
+          "subject": "SkillVec",
+          "isFeatured": false
+        }
+      ]
     },
     {
       "id": "rd-street-1y8knwx",
@@ -6360,14 +6624,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]

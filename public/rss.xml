@@ -6,8 +6,40 @@
     <atom:link href="https://cortex-radar.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <description>Top 25 momentum-ranked AI breakthroughs synthesized across Analogy, Plain, Builder, R&amp;D, and Dev lenses every 3 hours.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:47:39 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:53:59 GMT</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt</title>
+      <link>https://cortex-radar.github.io/?orb=vip-swyx-01a2423f-00a7-7042-b956-6713ad184f55&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-swyx-01a2423f-00a7-7042-b956-6713ad184f55&amp;lens=2</guid>
+      <pubDate>Fri, 04 Dec 2026 18:24:42 GMT</pubDate>
+      <category>Economics &amp; FinOps</category>
+      <description>When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops (Measured throughput: 2,000 tokens/s). In the episode Why cheaper tokens can make for a more expensive agent run What a single Intelligence Index score hides How to publish examples while keeping scoring tasks private When more reasoning buys a better answer Why the harness matters when comparing two models How. — Upstream (Swyx · Latent Space): https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/</description>
+    </item>
+    <item>
+      <title>An internal OpenAI model has just disproved the smooth 4D Poincaré conjecture and silently…</title>
+      <link>https://cortex-radar.github.io/?orb=rd-street-1yd6hij&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1yd6hij&amp;lens=2</guid>
+      <pubDate>Sat, 05 Dec 2026 02:33:53 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>Active engineering thread in r/singularity (1 upvotes, 0 comments): An internal OpenAI model has just disproved the smooth 4D Poincaré conjecture and silently pushed the Lean 4 proof to GitHub. It’s the last unsolved case of the Poincaré conjecture, open for over 60 years. Addresses auditability, policy enforcement, and data-boundary risks before automated workflows touch regulated systems. — Upstream (r/singularity): https://www.reddit.com/r/singularity/comments/1yd6hij/an_internal_openai_model_has_just_disproved_the/</description>
+    </item>
+    <item>
+      <title>I built a &quot;Claude Wrapped&quot; skill that turns your year with Claude into a recap</title>
+      <link>https://cortex-radar.github.io/?orb=rd-street-1yd6uef&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1yd6uef&amp;lens=2</guid>
+      <pubDate>Sat, 05 Dec 2026 02:52:33 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>r/ClaudeAI Engineering Community published &quot;I built a &quot;Claude Wrapped&quot; skill that turns your year with Claude into a recap&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around I built a &quot;Claude Wrapped&quot; skill that turns your year with Claude into a recap. — Upstream (r/ClaudeAI): https://www.reddit.com/r/ClaudeAI/comments/1yd6uef/i_built_a_claude_wrapped_skill_that_turns_your/</description>
+    </item>
+    <item>
+      <title>Ollama v0.40.22-rc0 · Release candidate</title>
+      <link>https://cortex-radar.github.io/?orb=ghrel-ollama-com2008Repository658928958v04022-rc0&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-ollama-com2008Repository658928958v04022-rc0&amp;lens=2</guid>
+      <pubDate>Fri, 04 Dec 2026 23:15:13 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>AI assistants: give EmbeddingGemma 2 images the reference 280-token budget ( #20. Addresses practical workflow friction around Ollama v0.40.22-rc0. — Upstream (ollama Release): https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</description>
+    </item>
     <item>
       <title>vLLM v0.35.0rc1</title>
       <link>https://cortex-radar.github.io/?orb=ghrel-vllm-ubcom2008Repository599547518v0350rc1&amp;lens=2</link>
@@ -15,6 +47,14 @@
       <pubDate>Fri, 04 Dec 2026 17:25:36 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
       <description>[Dependency] Bump flashinfer-python to 0.7.6.post1 to restore SM90 AO. Addresses practical workflow friction around vLLM v0.35.0rc1. — Upstream (vLLM Release): https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1</description>
+    </item>
+    <item>
+      <title>langchain-openai==1.8.7</title>
+      <link>https://cortex-radar.github.io/?orb=ghrel-langchain-pository552661142langchain-openai187&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-langchain-pository552661142langchain-openai187&amp;lens=2</guid>
+      <pubDate>Fri, 04 Dec 2026 21:18:43 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>Changes since langchain-openai==1.8.6 release(openai): 1.8.7 ( #42275 ) fix(openai): bound stream open wait with stream_chunk_timeout ( #42252 ) refactor: cleanups after Python 3.10 removal ( #41860 ). Addresses practical workflow friction around langchain-openai==1.8.7. — Upstream (LangChain Release): https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7</description>
     </item>
     <item>
       <title>Claude Code v2.1.337</title>
@@ -25,12 +65,12 @@
       <description>What&apos;s changed - Added overflowY=&quot;scroll&quot; for a mod&apos;s pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod&apos;s Markdown - Added /plugin install in the terminal: type or paste a git@, https:// or owner/repo address to install a plugin and use it right away - Added picture cards for mods: in the. command running twice after pasting it again to expand it - Fixed a freeze when a long diff with tabs or thousands of small hunks was shown with syntax highlighting off - Fixed background sessions being restarted with &quot;Session not responding&quot; when they were only slow to start - Fixed worktree. — Upstream (claude-code Release): https://github.com/anthropics/claude-code/releases/tag/v2.1.337</description>
     </item>
     <item>
-      <title>OpenAI Codex v0.176.0-alpha.11 · Alpha</title>
-      <link>https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01760-alpha11&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01760-alpha11&amp;lens=2</guid>
-      <pubDate>Fri, 04 Dec 2026 20:15:20 GMT</pubDate>
+      <title>OpenAI Codex v0.176.0-alpha.14 · Alpha</title>
+      <link>https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01760-alpha14&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01760-alpha14&amp;lens=2</guid>
+      <pubDate>Sat, 05 Dec 2026 02:30:04 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>OpenAI Codex v0.176.0-alpha.11 · Alpha was published on GitHub (openai/codex). No release notes extracted — see linked release. No release notes extracted — see linked release — Upstream (openai/codex Release): https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.11</description>
+      <description>OpenAI Codex v0.176.0-alpha.14 · Alpha was published on GitHub (openai/codex). No release notes extracted — see linked release. No release notes extracted — see linked release — Upstream (openai/codex Release): https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.14</description>
     </item>
     <item>
       <title>Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks!</title>
@@ -41,22 +81,6 @@
       <description>🎉 ⚡ Qwen4-35B-A3B: - A native multimodal team of specialist helpers model (35B total, 3B activated), 1M-token native context. - Enhanced self-directed capabilities for professional tasks, excelling in practical scenarios like long-document analysis, enterprise knowledge bases, and edge deployment. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (X · @Alibaba_Qwen): https://x.com/Alibaba_Qwen/status/2128672205282435077</description>
     </item>
     <item>
-      <title>Today&apos;s video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin…</title>
-      <link>https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n3pzci2ri22t&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n3pzci2ri22t&amp;lens=2</guid>
-      <pubDate>Thu, 03 Dec 2026 00:26:51 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Today&apos;s video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin for Datasette which suggests charts automatically based on the shape of your data www.youtube.com/watch?v=gRBV. Addresses practical workflow friction around Today&apos;s video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin. — Upstream (Bluesky · @simonwillison): https://bsky.app/profile/simonwillison.net/post/3n3pzci2ri22t</description>
-    </item>
-    <item>
-      <title>Ollama v0.40.21</title>
-      <link>https://cortex-radar.github.io/?orb=ghrel-ollama-thubcom2008Repository658928958v04021&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-ollama-thubcom2008Repository658928958v04021&amp;lens=2</guid>
-      <pubDate>Fri, 04 Dec 2026 03:20:31 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Qwen4-35B-A3B Alibaba&apos;s new Qwen4-35B-A3B is now available. Addresses practical workflow friction around Ollama v0.40.21. — Upstream (ollama Release): https://github.com/ollama/ollama/releases/tag/v0.40.21</description>
-    </item>
-    <item>
       <title>Did AI rediscover a cryptographic attack NSA had known since 2015?</title>
       <link>https://cortex-radar.github.io/?orb=hn-50762585&amp;lens=2</link>
       <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50762585&amp;lens=2</guid>
@@ -65,12 +89,12 @@
       <description>The NSA announced &quot;recent discoveries that impact the security of some cryptographic systems currently in use&quot; 1, namely elliptic curve cryptography (ECC) 2 3. Why would Chrome drop P-256 certificates only 3, instead of making CAs move to RSA if PQC is not possible, when it costs the same to switch from P-256 to P-384 vs RSA-3072? Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Did AI rediscover a cryptographic attack NSA had known since 2015?&quot; rather than shipping a software tool. — Upstream (Hacker News): https://an.dywa.ng/ecc.html</description>
     </item>
     <item>
-      <title>Google sent me to collections: GCP&apos;s 20-min AI alert fired 10h late ($76K bill)</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50760520&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50760520&amp;lens=2</guid>
-      <pubDate>Fri, 04 Dec 2026 13:35:38 GMT</pubDate>
+      <title>Today&apos;s video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n3pzci2ri22t&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n3pzci2ri22t&amp;lens=2</guid>
+      <pubDate>Thu, 03 Dec 2026 00:26:51 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>Published on reddit.com (discussed on Hacker News) published &quot;Google sent me to collections: GCP&apos;s 20-min AI alert fired 10h late ($76K bill)&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around Google sent me to collections: GCP&apos;s 20-min AI alert fired 10h late ($76K bill). — Upstream (Hacker News): https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</description>
+      <description>Today&apos;s video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin for Datasette which suggests charts automatically based on the shape of your data www.youtube.com/watch?v=gRBV. Addresses practical workflow friction around Today&apos;s video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin. — Upstream (Bluesky · @simonwillison): https://bsky.app/profile/simonwillison.net/post/3n3pzci2ri22t</description>
     </item>
     <item>
       <title>Measuring alignment is difficult. We want to know whether models will behave as intended…</title>
@@ -81,14 +105,6 @@
       <description>X · @OpenAI · Cross-surfaced on X · @MistralAI published &quot;Measuring alignment is difficult. We want to know whether models will behave as intended across far more situations than we can ever test.&quot;. Open the linked third-party source above for the full upstream breakdown. At OpenAI, we combine evaluations on fixed tasks, monitoring during training and internal deployment, and adversarial auditing to elicit failures. — Upstream (X · @OpenAI): https://x.com/OpenAI/status/2128551052429635794</description>
     </item>
     <item>
-      <title>langchain-openai==1.8.6</title>
-      <link>https://cortex-radar.github.io/?orb=ghrel-langchain-pository552661142langchain-openai186&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-langchain-pository552661142langchain-openai186&amp;lens=2</guid>
-      <pubDate>Thu, 03 Dec 2026 16:59:39 GMT</pubDate>
-      <category>Releases &amp; Frontier</category>
-      <description>Changes since langchain-openai==1.8.5 release(openai): 1.8.6 ( #42244 ) fix(openai): keep structured output refusal check in the parser step ( #42224 ) chore(model-profiles): refresh model profile data ( #42230 ) chore(model-profiles): refresh model profile data ( #42214 ) feat(core): expose prompt-cache policies in model profiles (. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (LangChain Release): https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6</description>
-    </item>
-    <item>
       <title>Podcast #21: Amazon&apos;s Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027…</title>
       <link>https://cortex-radar.github.io/?orb=vip-lambert-ippodcast-21-amazons-ergo-open-model&amp;lens=2</link>
       <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-lambert-ippodcast-21-amazons-ergo-open-model&amp;lens=2</guid>
@@ -97,20 +113,12 @@
       <description>Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects. We&apos;re doing quick reactions on debates on the most important issues unfolding in the AI world. Addresses practical workflow friction around Podcast #21: Amazon&apos;s Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027. — Upstream (Nathan Lambert): https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model</description>
     </item>
     <item>
-      <title>Intellectual Debt After Generative AI</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50757517&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50757517&amp;lens=2</guid>
-      <pubDate>Fri, 04 Dec 2026 07:24:44 GMT</pubDate>
-      <category>Certifications &amp; Labs</category>
-      <description>Who bears the cost when people and institutions stop cultivating real expertise? But Cunningham recognized the benefits of such debts, too; although rushed code can be sloppy, it also lets developers gather feedback so that later iterations meet users’ needs. Reduces clinical documentation, chart synthesis, and administrative coordination overhead inside governed clinical care workflows. — Upstream (Hacker News): https://www.noemamag.com/intellectual-debt-after-generative-ai/</description>
-    </item>
-    <item>
-      <title>OpenAI Is Struggling to Raise Capital: &quot;Air has come out of the bubble&quot;</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50756365&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50756365&amp;lens=2</guid>
-      <pubDate>Fri, 04 Dec 2026 04:14:12 GMT</pubDate>
-      <category>Market &amp; Strategy</category>
-      <description>OpenAI is struggling to hit a recent fundraising target even after lowering it, as investors continue to be skeptical about its spending. OpenAI, meanwhile, has favored a more generalized, consumer-focused approach that hasn&apos;t proved as cost effective — and almost ironically, it ended up making most of its money now through enterprise sales anyway. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;OpenAI Is Struggling to Raise Capital: &quot;Air has come out of the bubble&quot;&quot; rather than shipping a software tool. — Upstream (Hacker News): https://futurism.com/artificial-intelligence/openai-financial-trouble</description>
+      <title>Google sent me to collections: GCP&apos;s 20-min AI alert fired 10h late ($76K bill)</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50760520&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50760520&amp;lens=2</guid>
+      <pubDate>Fri, 04 Dec 2026 13:35:38 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>Published on reddit.com (discussed on Hacker News) published &quot;Google sent me to collections: GCP&apos;s 20-min AI alert fired 10h late ($76K bill)&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around Google sent me to collections: GCP&apos;s 20-min AI alert fired 10h late ($76K bill). — Upstream (Hacker News): https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</description>
     </item>
     <item>
       <title>The spectrum between coding and vibe coding</title>
@@ -121,20 +129,12 @@
       <description>The spectrum between coding and vibe coding Levels of AI assistants involvement (In this text I&apos;ll be using terms &quot;AI&quot; and AI assistants pretty much interchangeably) It&apos;s interesting how much the engineering community is split right now. Or Coinbase CEO even saying that non-technical teams are now shipping production code. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Hacker News): https://dmitryfrank.com/articles/ai_for_coding_in_2026</description>
     </item>
     <item>
-      <title>Ask HN: What non-AI products are you working on?</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50760079&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50760079&amp;lens=2</guid>
-      <pubDate>Fri, 04 Dec 2026 12:52:27 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Many products don&apos;t need AI feature at all. Addresses practical workflow friction around Ask HN: What non-AI products are you working on?. — Upstream (Hacker News): https://news.ycombinator.com/item?id=50760079</description>
-    </item>
-    <item>
-      <title>AI Victory Conditions</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50763235&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50763235&amp;lens=2</guid>
-      <pubDate>Fri, 04 Dec 2026 16:42:32 GMT</pubDate>
+      <title>Who is accountable for the acts of AI systems?</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50765531&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50765531&amp;lens=2</guid>
+      <pubDate>Fri, 04 Dec 2026 19:20:57 GMT</pubDate>
       <category>Governance &amp; Security</category>
-      <description>Published on cottageindustry.ai (discussed on Hacker News) published &quot;AI Victory Conditions&quot;. Open the linked third-party source above for the full upstream breakdown. Anthropic’s recent IPO may have achieved that for its employees, but for the rest of the tech world it feels as if time is running out; we are automating our jobs away without a clear understanding of what the next phase of tech - or even all white-collar work - could look like. — Upstream (Hacker News): https://cottageindustry.ai/p/victory-conditions</description>
+      <description>Establishing legal responsibility for autonomous agents In 2024, New York City launched an AI-powered chatbot called MyCity, designed to help residents start and run businesses by offering guidance on rules and regulations. As journalists and watchdogs evaluated the episode, they encountered a perplexing question: who was legally responsible for the errors? Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Who is accountable for the acts of AI systems?&quot; rather than shipping a software tool. — Upstream (Hacker News): https://www.harvardmagazine.com/ai/ai-legal-responsibility</description>
     </item>
     <item>
       <title>Bitcoin drops below $50k on fears AI will crack its encryption</title>
@@ -145,36 +145,36 @@
       <description>Bitcoin saw its &quot;largest capitulation day ever,&quot; on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses. Addresses practical workflow friction around Bitcoin drops below $50k on fears AI will crack its encryption. — Upstream (Hacker News): https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html</description>
     </item>
     <item>
-      <title>Show HN: Turaen / Local-first AI coding workspace for Windows</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50760200&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50760200&amp;lens=2</guid>
-      <pubDate>Fri, 04 Dec 2026 13:05:47 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Turaen is a local-first autonomous engineering workspace. Run real terminal commands, edit files, and queue overnight work on your own machine — with zero egress. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Hacker News): https://turaen.com/</description>
+      <title>AI Victory Conditions</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50763235&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50763235&amp;lens=2</guid>
+      <pubDate>Fri, 04 Dec 2026 16:42:32 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>Published on cottageindustry.ai (discussed on Hacker News) published &quot;AI Victory Conditions&quot;. Open the linked third-party source above for the full upstream breakdown. Anthropic’s recent IPO may have achieved that for its employees, but for the rest of the tech world it feels as if time is running out; we are automating our jobs away without a clear understanding of what the next phase of tech - or even all white-collar work - could look like. — Upstream (Hacker News): https://cottageindustry.ai/p/victory-conditions</description>
     </item>
     <item>
-      <title>Heading to #NeurIPS2026? 🇦🇺 We’ll see you there.</title>
-      <link>https://cortex-radar.github.io/?orb=x-fx-2128949248779833491&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2128949248779833491&amp;lens=2</guid>
-      <pubDate>Fri, 04 Dec 2026 20:27:09 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>👋 Our teams are hosting a range of sessions at the @Google booth, including an overview of the DeepMind Institute with @ShaneLegg, and presentations with our genomics, weather and robotics teams. Addresses practical workflow friction around Heading to #NeurIPS2026? 🇦🇺 We’ll see you there. — Upstream (X · @GoogleDeepMind): https://x.com/GoogleDeepMind/status/2128949248779833491</description>
-    </item>
-    <item>
-      <title>OpenAI’s @merettm recently shared the pretraining loss trend for their models.</title>
-      <link>https://cortex-radar.github.io/?orb=x-fx-2128932614069444731&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2128932614069444731&amp;lens=2</guid>
-      <pubDate>Fri, 04 Dec 2026 19:21:03 GMT</pubDate>
+      <title>Show HN: AI tools that run in browser via WebGPU with no uploads</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50766754&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50766754&amp;lens=2</guid>
+      <pubDate>Fri, 04 Dec 2026 20:58:12 GMT</pubDate>
       <category>Certifications &amp; Labs</category>
-      <description>Now our Chief Science Officer, Jared Kaplan, is sharing ours. Addresses practical workflow friction around OpenAI’s @merettm recently shared the pretraining loss trend for their models. — Upstream (X · @AnthropicAI): https://x.com/AnthropicAI/status/2128932614069444731</description>
+      <description>I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expensive servers, everything works in my browser. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Hacker News): https://offlaneai.com/</description>
     </item>
     <item>
-      <title>Mistral Multimodal Embed, aka Clipstral, is our Forged model for visual search, here in action…</title>
-      <link>https://cortex-radar.github.io/?orb=x-fx-2128882023507128820&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2128882023507128820&amp;lens=2</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:01 GMT</pubDate>
+      <title>AI may not be a bubble. But the way we&apos;re financing it might be</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50766296&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50766296&amp;lens=2</guid>
+      <pubDate>Fri, 04 Dec 2026 20:23:20 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>But the way we&apos;re financing it might be. Addresses practical workflow friction around AI may not be a bubble. But the way we&apos;re financing it might be. — Upstream (Hacker News): https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html</description>
+    </item>
+    <item>
+      <title>Starting to think the Brotherhood is just going to run on corporate e-waste</title>
+      <link>https://cortex-radar.github.io/?orb=rd-street-1yd3l57&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1yd3l57&amp;lens=2</guid>
+      <pubDate>Sat, 05 Dec 2026 00:09:07 GMT</pubDate>
       <category>Releases &amp; Frontier</category>
-      <description>With Mistral Forge, observation teams can tune a model to the domains they monitor and the changes they track. That means comparing aerial photos, years apart. Addresses practical workflow friction around Mistral Multimodal Embed, aka Clipstral, is our Forged model for visual search, here in action. — Upstream (X · @MistralAI): https://x.com/MistralAI/status/2128882023507128820</description>
+      <description>Feels like we&apos;re living through a weirdly dumb version of 1984. You can already run compressed open-weight models completely offline on a regular laptop at 40 tokens a second and get coding and reasoning that feels indistinguishable from cloud tools. Right now companies are literally paying recyclers to haul away millions of working Windows 10 machines and retired servers just because a warranty expired or compliance got nervous. — Upstream (r/singularity): https://www.reddit.com/r/singularity/comments/1yd3l57/starting_to_think_the_brotherhood_is_just_going/</description>
     </item>
     <item>
       <title>Today we launch containers 📦 Bring OCI &amp; Docker images right next to your models, datasets…</title>
@@ -185,28 +185,28 @@
       <description>Today we launch containers 📦 Bring OCI &amp; Docker images right next to your models, datasets, and Spaces, same org permissions, tokens, and storage, with no separate registry. ⚡️ Served over the HF CDN with multi-connection pulls, automatic cleanup of untagged images, and full compatibility with Docker, Kubernetes, GitHub Actions OIDC, and standard OCI tools. Addresses practical workflow friction around Today we launch containers 📦 Bring OCI &amp; Docker images right next to your models, datasets. — Upstream (X · @huggingface): https://x.com/huggingface/status/2128879369602867696</description>
     </item>
     <item>
-      <title>For his CS107E final at Stanford, @tttorynnn built an LED cube that turns sound into waves of…</title>
-      <link>https://cortex-radar.github.io/?orb=x-fx-2128925705765605485&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2128925705765605485&amp;lens=2</guid>
-      <pubDate>Fri, 04 Dec 2026 18:53:36 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Toryn used Astra to design a custom PCB, soldered all 512 LEDs by hand, and wrote a program in C that runs a fast Fourier transform to visualize eight audio frequency bands. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (X · @OpenAIDevs): https://x.com/OpenAIDevs/status/2128925705765605485</description>
+      <title>Mistral Multimodal Embed, aka Clipstral, is our Forged model for visual search, here in action…</title>
+      <link>https://cortex-radar.github.io/?orb=x-fx-2128882023507128820&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2128882023507128820&amp;lens=2</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:01 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>With Mistral Forge, observation teams can tune a model to the domains they monitor and the changes they track. That means comparing aerial photos, years apart. Addresses practical workflow friction around Mistral Multimodal Embed, aka Clipstral, is our Forged model for visual search, here in action. — Upstream (X · @MistralAI): https://x.com/MistralAI/status/2128882023507128820</description>
     </item>
     <item>
-      <title>November sponsors-only newsletter</title>
-      <link>https://cortex-radar.github.io/?orb=vip-willison-ttpssimonwillisonnet2026Dec4november&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-willison-ttpssimonwillisonnet2026Dec4november&amp;lens=2</guid>
-      <pubDate>Fri, 04 Dec 2026 18:48:52 GMT</pubDate>
+      <title>Talk Python: Hello Python 3.15, now we can use 3.11</title>
+      <link>https://cortex-radar.github.io/?orb=vip-willison-ssimonwillisonnet2026Dec4talk-python&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-willison-ssimonwillisonnet2026Dec4talk-python&amp;lens=2</guid>
+      <pubDate>Fri, 04 Dec 2026 23:54:46 GMT</pubDate>
       <category>Releases &amp; Frontier</category>
-      <description>November sponsors-only newsletter Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via universal app connector. Build yours 4th December 2026 I just sent the November edition of my sponsors-only monthly newsletter. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Simon Willison): https://simonwillison.net/2026/Dec/4/november/</description>
+      <description>Talk Python: Hello Python 3.15, now we can use 3.11 Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via universal app connector. Build yours 4th December 2026 - Link Blog Talk Python: Hello Python 3.15, now we can use 3.11. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Simon Willison): https://simonwillison.net/2026/Dec/4/talk-python/</description>
     </item>
     <item>
-      <title>Inside Ode with Anthropic&apos;s $1.5B AI Services Bet Eddie Siegel &amp; Hugh Wimberly</title>
-      <link>https://cortex-radar.github.io/?orb=vip-swyx-ae1681b5-5593-48c6-85e5-87ac9e2a20c8&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-swyx-ae1681b5-5593-48c6-85e5-87ac9e2a20c8&amp;lens=2</guid>
-      <pubDate>Fri, 04 Dec 2026 19:48:56 GMT</pubDate>
+      <title>Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</title>
+      <link>https://cortex-radar.github.io/?orb=vip-willison-monwillisonnet2026Dec4datasette-lite&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-willison-monwillisonnet2026Dec4datasette-lite&amp;lens=2</guid>
+      <pubDate>Fri, 04 Dec 2026 23:34:10 GMT</pubDate>
       <category>Releases &amp; Frontier</category>
-      <description>Open video on YouTube ↗ Ode with Anthropic thinks you can build a trillion-dollar services business right now. We also got into why outcome-based pricing gets messy in practice, why firms that bill by the hour are in trouble, whether Ode will start buying companies, and what kind of engineer thrives in forward deployed work. Reduces clinical documentation, chart synthesis, and administrative coordination overhead inside governed clinical care workflows. — Upstream (Swyx · Latent Space): https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/</description>
+      <description>Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via universal app connector. Build yours 4th December 2026 - Link Blog Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4). Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Simon Willison): https://simonwillison.net/2026/Dec/4/datasette-lite/</description>
     </item>
   </channel>
 </rss>
