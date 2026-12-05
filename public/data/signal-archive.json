@@ -1,19 +1,160 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-05T02:53:59.345Z",
-  "updatedAtMs": 1796439239345,
-  "count": 523,
+  "updatedAtIso": "2026-12-05T11:54:01.840Z",
+  "updatedAtMs": 1796471641840,
+  "count": 536,
   "entries": [
     {
-      "id": "x-fx-2128949248779833491",
-      "title": "Heading to #NeurIPS2026? 🇦🇺 We’ll see you there.",
-      "source": "XBridge",
-      "sourceCategory": "X_BRIDGE",
-      "originFeedName": "X · @GoogleDeepMind",
-      "url": "https://x.com/GoogleDeepMind/status/2128949248779833491",
-      "publishedAtMs": 1796416029000,
-      "archivedAtMs": 1796439239345,
-      "verbatimExcerpt": "👋 Our teams are hosting a range of sessions at the @Google booth, including an overview of the DeepMind Institute with @ShaneLegg, and presentations with our genomics, weather and robotics teams. See our full schedule →"
+      "id": "rd-street-1yd6uef",
+      "title": "I built a \"Claude Wrapped\" skill that turns your year with Claude into a recap",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ClaudeAI",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yd6uef/i_built_a_claude_wrapped_skill_that_turns_your/",
+      "publishedAtMs": 1796439153000,
+      "archivedAtMs": 1796471641840
+    },
+    {
+      "id": "rd-street-1yd6n6m",
+      "title": "AnyFlow 2.0 | Large-Scale Diffusion Distillation",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yd6n6m/anyflow_20_largescale_diffusion_distillation/",
+      "publishedAtMs": 1796438525000,
+      "archivedAtMs": 1796471641840,
+      "verbatimExcerpt": "# AnyFlow 2.0 LoRA Collections 🖥️ [Code]( ｜ 📑 [Paper]( ｜ 🌐 [Website]( ｜ 🎬 [Video]( ｜ 🤗 [Models]( **AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression** AnyFlow 2.0 distills large diffusion…"
+    },
+    {
+      "id": "rd-street-1yd6kui",
+      "title": "Local Inference Lab: DeepSeek-V4.1-Flash (Full Vision) on a Single SM120 GPU (RTX PRO 6000 / 5090) — Peaking 200 tok/s & 7.2K Cold Prefill via RAM/SSD Offload",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yd6kui/local_inference_lab_deepseekv41flash_full_vision/",
+      "publishedAtMs": 1796438332000,
+      "archivedAtMs": 1796471641840,
+      "verbatimExcerpt": "We just released the **single-GPU (`TP=1`) RAM/SSD-offload** version of **DeepSeek-V4.1-Flash-1017 Hybrid TrellisMX (2.35 bpw) + Full Vision** at **Local Inference Lab** — production-signed and running on **unmodified upstream NVIDIA…",
+      "verifiedMetrics": [
+        {
+          "value": "341.8 tokens/s",
+          "label": "Measured throughput",
+          "quote": "Our sibling pure-VRAM TP=2 core hits **341.8 tok/s** C=1, **971.6 tok/s** C=16, and **29.2K tok/s** prefill.)* --- ### How We Achieved It (Quantization, QAD-v5 & Learned Offload) 1.",
+          "context": "Source-reported token generation rate",
+          "subject": "core",
+          "isFeatured": true
+        },
+        {
+          "value": "200 tokens/s",
+          "label": "Measured throughput",
+          "quote": "Local Inference Lab: DeepSeek-V4.1-Flash (Full Vision) on a Single SM120 GPU (RTX PRO 6000 / 5090) — Peaking 200 tok/s & 7.2K Cold Prefill via RAM/SSD Offload",
+          "context": "Source-reported token generation rate",
+          "subject": "Local",
+          "isFeatured": true
+        },
+        {
+          "value": "1×",
+          "label": "Measured speedup",
+          "quote": "--- ### Real-World & Benchmark Performance (1× RTX PRO 6000 Blackwell 96 GB, RAM Offload) *(Measured with RAM-resident MoE experts, 2.16M KV cache, `0 B` SSD reads."
+        },
+        {
+          "value": "200 tokens/s",
+          "label": "Measured throughput",
+          "quote": "NVMe/SSD offload speed hasn't been benchmarked yet.)* - **Interactive coding (Tetris):** peaking **200 tok/s**, averaging **~135 tok/s** | Workload (`70400M` VRAM / `160G` RAM, `2.16M` KV) | Throughput | Latency /",
+          "context": "Source-reported token generation rate"
+        },
+        {
+          "value": "135 tokens/s",
+          "label": "Measured throughput",
+          "quote": "speed hasn't been benchmarked yet.)* - **Interactive coding (Tetris):** peaking **200 tok/s**, averaging **~135 tok/s** | Workload (`70400M` VRAM / `160G` RAM, `2.16M` KV) | Throughput | Latency / Telemetry | | :--- | :--- |",
+          "context": "Source-reported token generation rate"
+        }
+      ]
+    },
+    {
+      "id": "rd-street-1yd6hij",
+      "title": "An internal OpenAI model has just disproved the smooth 4D Poincaré conjecture and silently pushed the Lean 4 proof to GitHub. It’s the last unsolved case of the Poincaré conjecture, open for over 60 years.",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yd6hij/an_internal_openai_model_has_just_disproved_the/",
+      "publishedAtMs": 1796438033000,
+      "archivedAtMs": 1796471641840,
+      "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): An internal OpenAI model has just disproved the smooth 4D Poincaré conjecture and silently pushed the Lean 4 proof to GitHub. It’s the last unsolved case of the Poincaré…"
+    },
+    {
+      "id": "rd-street-1yd6gue",
+      "title": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16 · Hugging Face",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yd6gue/nvidianvidianemotron35bolte2bbf16_hugging_face/",
+      "publishedAtMs": 1796437973000,
+      "archivedAtMs": 1796471641840,
+      "verbatimExcerpt": "**NVIDIA-Nemotron-3.5-Bolt-E2B-BF16** is a small language model (SLM) further post-trained from [Gemma-4-E2B-it]( by NVIDIA. This is the full-precision (BF16) release. Nemotron-3.5-Bolt-E2B carries forward Gemma’s strong conversational…"
+    },
+    {
+      "id": "ghrel-codex-pository965415649rust-v01760-alpha14",
+      "title": "OpenAI Codex v0.176.0-alpha.14",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "openai/codex Release",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.14",
+      "publishedAtMs": 1796437804000,
+      "archivedAtMs": 1796471641840
+    },
+    {
+      "id": "rd-street-1yd63s0",
+      "title": "Randomly editing 0.5% of the parameters.",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ollama",
+      "url": "https://www.reddit.com/r/ollama/comments/1yd63s0/randomly_editing_05_of_the_parameters/",
+      "publishedAtMs": 1796436860000,
+      "archivedAtMs": 1796471641840,
+      "verbatimExcerpt": "Hi, so I was curious if editing a 4B parameter model would change much, so I got Claude and Antigravity to change 0.5% of The parameters of a Nvidia Nemotron LLM model. It went from about 2 GB to 13 GB roughly, due to the quantization…"
+    },
+    {
+      "id": "rd-street-1yd4k2z",
+      "title": "How to Install Ollama and Run the Dolphin AI Model in Your Terminal Begi...",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ollama",
+      "url": "https://www.reddit.com/r/ollama/comments/1yd4k2z/how_to_install_ollama_and_run_the_dolphin_ai/",
+      "publishedAtMs": 1796432151000,
+      "archivedAtMs": 1796471641840
+    },
+    {
+      "id": "rd-street-1yd3l57",
+      "title": "Starting to think the Brotherhood is just going to run on corporate e-waste",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yd3l57/starting_to_think_the_brotherhood_is_just_going/",
+      "publishedAtMs": 1796429347000,
+      "archivedAtMs": 1796471641840,
+      "verbatimExcerpt": "Feels like we're living through a weirdly dumb version of 1984. Hyperscalers are out here restarting nuclear plants and pouring half a trillion dollars into datacenter fortresses to meter intelligence back to us by the token, while…"
+    },
+    {
+      "id": "rd-street-1yd10ye",
+      "title": "Thoughts on Plotly's analysis of Qwen4:35B vs Qwen3.8:27B?",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ollama",
+      "url": "https://www.reddit.com/r/ollama/comments/1yd10ye/thoughts_on_plotlys_analysis_of_qwen435b_vs/",
+      "publishedAtMs": 1796422492000,
+      "archivedAtMs": 1796471641840,
+      "verbatimExcerpt": "I just finished reading through the analysis, and while the comparison between other frontier and locally runnable models is interesting, I was more interested in how it fared against 3.8:27B since that's been my local workhorse for a…",
+      "verifiedMetrics": [
+        {
+          "value": "120 tokens/s",
+          "label": "Measured throughput",
+          "quote": "I can run 27B at IQ3_XXS or 35B at Q8 and the Q8 is still faster, 70 vs 120 tok/s I'm sure they're closer when you can fit them at higher quants but thats not the reality for most of us.\"",
+          "context": "vs. 120 tok/s I'm sure they're closer when you can fit them at higher quants but tha",
+          "subject": "I",
+          "isFeatured": false
+        }
+      ]
     },
     {
       "id": "rd-street-1ycyg7m",
@@ -25,6 +166,17 @@
       "publishedAtMs": 1796415948000,
       "archivedAtMs": 1796439239345,
       "verbatimExcerpt": "Since App Store reviewer asks me to make a demo video. I thought it is probably fine to also posted here. This shows Inkling 2 Mini (our good 2-bit version, not the sloppy ones, read about the quality here: running for close to half an…"
+    },
+    {
+      "id": "rd-street-1ycyfpv",
+      "title": "I need your help — trying to stop AI coding agents from generating generic UI slop without bloating context",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ChatGPTCoding",
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ycyfpv/i_need_your_help_trying_to_stop_ai_coding_agents/",
+      "publishedAtMs": 1796415913000,
+      "archivedAtMs": 1796471641840,
+      "verbatimExcerpt": "Every time I let an AI coding agent build a frontend with no design instructions, it outputs the exact same purple-gradient SaaS template. When I paste a huge style guide into system rules instead, it ignores half of it and quality…"
     },
     {
       "id": "rd-street-1ycyehp",
@@ -82,17 +234,6 @@
       "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): ANTHROPIC WARNS RECURSIVE AI SELF-IMPROVEMENT COULD TRIGGER DANGEROUS CAPABILITY LEAP"
     },
     {
-      "id": "x-fx-2128932614069444731",
-      "title": "OpenAI’s @merettm recently shared the pretraining loss trend for their models.",
-      "source": "XBridge",
-      "sourceCategory": "X_BRIDGE",
-      "originFeedName": "X · @AnthropicAI",
-      "url": "https://x.com/AnthropicAI/status/2128932614069444731",
-      "publishedAtMs": 1796412063000,
-      "archivedAtMs": 1796439239345,
-      "verbatimExcerpt": "Now our Chief Science Officer, Jared Kaplan, is sharing ours. Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier:"
-    },
-    {
       "id": "x-fx-2128925705765605485",
       "title": "For his CS107E final at Stanford, @tttorynnn built an LED cube that turns sound into waves of light.",
       "source": "XBridge",
@@ -102,6 +243,48 @@
       "publishedAtMs": 1796410416000,
       "archivedAtMs": 1796439239345,
       "verbatimExcerpt": "Toryn used Astra to design a custom PCB, soldered all 512 LEDs by hand, and wrote a program in C that runs a fast Fourier transform to visualize eight audio frequency bands. Media"
+    },
+    {
+      "id": "vip-willison-ttpssimonwillisonnet2026Dec4november",
+      "title": "November sponsors-only newsletter",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "publishedAtMs": 1796410132000,
+      "archivedAtMs": 1796471641840,
+      "verbatimExcerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via MCP. Build yours 4th December 2026 I just sent the November edition of my sponsors-only monthly newsletter. If you are a…"
+    },
+    {
+      "id": "vip-swyx-01a2423f-00a7-7042-b956-6713ad184f55",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Swyx · Latent Space",
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "publishedAtMs": 1796408682000,
+      "archivedAtMs": 1796471641840,
+      "verbatimExcerpt": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@micahhsmith) and…",
+      "verifiedMetrics": [
+        {
+          "value": "2,000 tokens/s",
+          "label": "Measured throughput",
+          "quote": "its benchmarking business What changes when a physics benchmark lets models run code When you want 20, 200 or 2,000 tokens per second How to benchmark models on your own workload What it takes for a model to write “Hello World” with a real",
+          "context": "Source-reported token generation rate",
+          "isFeatured": false
+        }
+      ]
+    },
+    {
+      "id": "hn-50760200",
+      "title": "Show HN: Turaen / Local-first AI coding workspace for Windows",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://turaen.com/",
+      "publishedAtMs": 1796389547000,
+      "archivedAtMs": 1796471641840,
+      "verbatimExcerpt": "Turaen is a local-first autonomous engineering workspace. Run real terminal commands, edit files, and queue overnight work on your own machine — with zero egress."
     },
     {
       "id": "hn-50760079",
@@ -213,6 +396,17 @@
       "verbatimExcerpt": "OpenAI is struggling to hit a recent fundraising target even after lowering it, as investors continue to be skeptical about its spending. While Anthropic is raking in investor dough, OpenAI's own backers are starting to feel antsy about…"
     },
     {
+      "id": "x-fx-2128694591499210952",
+      "title": "Big thanks to @huggingface for the partnership!",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @Alibaba_Qwen",
+      "url": "https://x.com/Alibaba_Qwen/status/2128694591499210952",
+      "publishedAtMs": 1796355314000,
+      "archivedAtMs": 1796471641840,
+      "verbatimExcerpt": "The integration ensures developers build with Qwen4-35B-A3B smoothly. Dive into the blog to learn more.👇 Quoted: We are proud to partner with @Alibaba_Qwen team to ship Qwen 4 in transformers, llama.cpp, Llama and oMLX, along with…"
+    },
+    {
       "id": "ghrel-ollama-thubcom2008Repository658928958v04021",
       "title": "Ollama v0.40.21",
       "source": "GHRelease",
@@ -223,6 +417,17 @@
       "updatedAtMs": 1796361745000,
       "archivedAtMs": 1796439239345,
       "verbatimExcerpt": "## Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. ## What's Changed * build: add sm120 to cuda woa preset by @sarahwu185 in * llama.cpp: version bump b12973 by @dhiltgen in * docs: document licenses field in show api by…"
+    },
+    {
+      "id": "x-fx-2128672205282435077",
+      "title": "Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks!",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @Alibaba_Qwen",
+      "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+      "publishedAtMs": 1796349977000,
+      "archivedAtMs": 1796471641840,
+      "verbatimExcerpt": "🎉 ⚡ Qwen4-35B-A3B: - A native multimodal MoE model (35B total, 3B activated), 1M-token native context. - Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size. - Enhanced agentic capabilities for professional…"
     },
     {
       "id": "hn-50754860",
@@ -357,6 +562,17 @@
       "verbatimExcerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands. How did Pillsbury word a particular provision in comparable M&A deals over the past five years? For…"
     },
     {
+      "id": "x-fx-2128365340526833894",
+      "title": "GLM-5.4 is live on Ollama's cloud!",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @ollama",
+      "url": "https://x.com/ollama/status/2128365340526833894",
+      "publishedAtMs": 1796276814000,
+      "archivedAtMs": 1796471641840,
+      "verbatimExcerpt": "Same price as 5.3 and we are currently rolling out more capacity in Europe. Try the model: ollama run glm-5.4:cloud Claude Code: ollama launch claude --model glm-5.4:cloud Hermes Agent: ollama launch hermes --model glm-5.4:cloud Works…"
+    },
+    {
       "id": "vip-willison-monwillisonnet2026Dec3matthew-prince",
       "title": "Quoting Matthew Prince",
       "source": "VIPBlog",
@@ -399,28 +615,6 @@
       "publishedAtMs": 1796256000000,
       "archivedAtMs": 1796439239345,
       "verbatimExcerpt": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as…"
-    },
-    {
-      "id": "x-fx-2128191064435802542",
-      "title": "How is AI use connected to people’s wellbeing?",
-      "source": "XBridge",
-      "sourceCategory": "X_BRIDGE",
-      "originFeedName": "X · @AnthropicAI",
-      "url": "https://x.com/AnthropicAI/status/2128191064435802542",
-      "publishedAtMs": 1796235264000,
-      "archivedAtMs": 1796439239345,
-      "verbatimExcerpt": "We ran a paid observational study that surveyed ~2,000 Claude users about their life satisfaction, capabilities, relationships, and self-knowledge. Then we followed up with ~600 of them six months later and compared their answers with…"
-    },
-    {
-      "id": "x-fx-2128176062198661539",
-      "title": "Both bring over 2,000 expressive voices to @GoogleAIStudio and the Gemini Live API.",
-      "source": "XBridge",
-      "sourceCategory": "X_BRIDGE",
-      "originFeedName": "X · @GoogleDeepMind",
-      "url": "https://x.com/GoogleDeepMind/status/2128176062198661539",
-      "publishedAtMs": 1796231687000,
-      "archivedAtMs": 1796417259193,
-      "verbatimExcerpt": "With proactive video, Gemini 4 Live can watch a camera or screen and chime in only when helpful. @Airaio is piloting it alongside human interpreters to assist blind and low-vision users. Gemini 4 Live Translate starts translating in under…"
     },
     {
       "id": "x-fx-2128172448981885077",
@@ -6624,14 +6818,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
