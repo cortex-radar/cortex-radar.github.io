@@ -1,9 +1,106 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-05T11:54:01.840Z",
-  "updatedAtMs": 1796471641840,
-  "count": 536,
+  "updatedAtIso": "2026-12-06T02:19:52.565Z",
+  "updatedAtMs": 1796523592565,
+  "count": 564,
   "entries": [
+    {
+      "id": "rd-street-1ydg0y1",
+      "title": "I gave Claude some design taste: 16 glass themes, editable decks and Word docs (open source)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ClaudeAI",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ydg0y1/i_gave_claude_some_design_taste_16_glass_themes/",
+      "publishedAtMs": 1796471489000,
+      "archivedAtMs": 1796523592565
+    },
+    {
+      "id": "rd-street-1ydfuil",
+      "title": "Improve vision for qwen4: Check image tokens min and max value.",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydfuil/improve_vision_for_qwen4_check_image_tokens_min/",
+      "publishedAtMs": 1796470819000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "If you have issue with vision using qwen4, its easy to fix. Its very likely due to the default token limit per image. From my tests: On **llama.cpp**: the minimum was too low. By default it gave pictures fewer than 1024 tokens.…"
+    },
+    {
+      "id": "rd-street-1ydfjyk",
+      "title": "Qwen 4 cooked!",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydfjyk/qwen_4_cooked/",
+      "publishedAtMs": 1796469711000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "Dude what a shit prompt for an amazing result! share me your results Prompt : make a self contained HTML file of highly spectacular 3D visual of a univers dome. Add fine details. add a special very subtle vfx touch liquid glass effect…"
+    },
+    {
+      "id": "ghrel-codex-pository965415649rust-v01760-alpha17",
+      "title": "OpenAI Codex v0.176.0-alpha.17",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "openai/codex Release",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.17",
+      "publishedAtMs": 1796469344000,
+      "updatedAtMs": 1796451158000,
+      "archivedAtMs": 1796523592565
+    },
+    {
+      "id": "rd-street-1ydey2y",
+      "title": "Medical AI with MedGemma: Attach an X-ray, Ask in Plain Words | Agentic Signal + Ollama",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ollama",
+      "url": "https://www.reddit.com/r/ollama/comments/1ydey2y/medical_ai_with_medgemma_attach_an_xray_ask_in/",
+      "publishedAtMs": 1796467411000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "Active engineering thread in r/ollama (1 upvotes, 0 comments): Medical AI with MedGemma: Attach an X-ray, Ask in Plain Words | Agentic Signal + Ollama"
+    },
+    {
+      "id": "rd-street-1ydeln2",
+      "title": "Anyone seen this \"Gemini 4 Gandon\" eval table? The deepmind methodology url at the bottom 404s",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1ydeln2/anyone_seen_this_gemini_4_gandon_eval_table_the/",
+      "publishedAtMs": 1796466071000,
+      "archivedAtMs": 1796523592565
+    },
+    {
+      "id": "rd-street-1ydeg36",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1ydeg36/freehand_the_bitter_lesson_comes_to_agent/",
+      "publishedAtMs": 1796465479000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): Freehand: The Bitter Lesson Comes to Agent Harnesses"
+    },
+    {
+      "id": "rd-street-1yde86a",
+      "title": "An OpenAI employee shared a chart showing the evolution of model perplexity from GPT-3.5 to GPT-6.2 Astra",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yde86a/an_openai_employee_shared_a_chart_showing_the/",
+      "publishedAtMs": 1796464647000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): An OpenAI employee shared a chart showing the evolution of model perplexity from GPT-3.5 to GPT-6.2 Astra"
+    },
+    {
+      "id": "vip-willison-onwillisonnet2026Dec5lawrence-lessig",
+      "title": "Quoting Lawrence Lessig",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "publishedAtMs": 1796451258000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "A quote from Lawrence Lessig Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via MCP. Build yours 5th December 2026 The point is that we live in a society where all sorts of…"
+    },
     {
       "id": "rd-street-1yd6uef",
       "title": "I built a \"Claude Wrapped\" skill that turns your year with Claude into a recap",
@@ -115,6 +212,17 @@
       "verbatimExcerpt": "Hi, so I was curious if editing a 4B parameter model would change much, so I got Claude and Antigravity to change 0.5% of The parameters of a Nvidia Nemotron LLM model. It went from about 2 GB to 13 GB roughly, due to the quantization…"
     },
     {
+      "id": "hn-50769052",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "publishedAtMs": 1796432570000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "Make Me a Million-Bench | Andon Labs Santa Picked Up 4 sales -$177 Tacky & Bright 0 sales -$95 Translated by Tomorrow 1 sale -$104 Same Day Funeral Programs 2 sales -$503 Rescheck Desk 4 sales -$134 Santa Picked Up 4 sales -$177 Tacky &…"
+    },
+    {
       "id": "rd-street-1yd4k2z",
       "title": "How to Install Ollama and Run the Dolphin AI Model in Your Terminal Begi...",
       "source": "Reddit",
@@ -123,6 +231,17 @@
       "url": "https://www.reddit.com/r/ollama/comments/1yd4k2z/how_to_install_ollama_and_run_the_dolphin_ai/",
       "publishedAtMs": 1796432151000,
       "archivedAtMs": 1796471641840
+    },
+    {
+      "id": "rd-street-1yd4aka",
+      "title": "Racing through an O'Neill cylinder",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ChatGPTCoding",
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yd4aka/racing_through_an_oneill_cylinder/",
+      "publishedAtMs": 1796431347000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "I started this in May with whatever the best GPT model was at the time. These games have been popping up everywhere lately because they're easy to get off the ground, and honestly that's exactly why I made one. The demo took two weeks…"
     },
     {
       "id": "rd-street-1yd3l57",
@@ -134,6 +253,28 @@
       "publishedAtMs": 1796429347000,
       "archivedAtMs": 1796471641840,
       "verbatimExcerpt": "Feels like we're living through a weirdly dumb version of 1984. Hyperscalers are out here restarting nuclear plants and pouring half a trillion dollars into datacenter fortresses to meter intelligence back to us by the token, while…"
+    },
+    {
+      "id": "vip-willison-ssimonwillisonnet2026Dec4talk-python",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "publishedAtMs": 1796428486000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via MCP. Build yours 4th December 2026 - Link Blog Talk Python: Hello Python 3.15, now we can use 3.11. I'm the guest on the latest…"
+    },
+    {
+      "id": "vip-willison-monwillisonnet2026Dec4datasette-lite",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "publishedAtMs": 1796427250000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via MCP. Build yours 4th December 2026 - Link Blog Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4).…"
     },
     {
       "id": "rd-street-1yd10ye",
@@ -155,6 +296,28 @@
           "isFeatured": false
         }
       ]
+    },
+    {
+      "id": "hn-50766754",
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://offlaneai.com/",
+      "publishedAtMs": 1796417892000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do…"
+    },
+    {
+      "id": "hn-50766453",
+      "title": "Minimax M4 Benchmarks on Artificial Analysis",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://artificialanalysis.ai/models/minimax-m4",
+      "publishedAtMs": 1796416527000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "MiniMax-M4 by MiniMax scores 47 on the Intelligence Index. See how it compares with other AI models. MiniMax-M4 - Intelligence, Performance & Price Analysis | Artificial Analysis Artificial Analysis All Releases • MiniMax • Proprietary…"
     },
     {
       "id": "rd-street-1ycyg7m",
@@ -188,6 +351,16 @@
       "publishedAtMs": 1796415833000,
       "archivedAtMs": 1796439239345,
       "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): Tesla teases Optimus hand \"Getting ready for tomorrow\""
+    },
+    {
+      "id": "hn-50766296",
+      "title": "AI may not be a bubble. But the way we're financing it might be",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+      "publishedAtMs": 1796415800000,
+      "archivedAtMs": 1796523592565
     },
     {
       "id": "ghrel-codex-pository965415649rust-v01760-alpha11",
@@ -234,6 +407,17 @@
       "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): ANTHROPIC WARNS RECURSIVE AI SELF-IMPROVEMENT COULD TRIGGER DANGEROUS CAPABILITY LEAP"
     },
     {
+      "id": "hn-50765531",
+      "title": "Who is accountable for the acts of AI systems?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "publishedAtMs": 1796412057000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "Establishing legal responsibility for autonomous agents In 2024, New York City launched an AI-powered chatbot called MyCity, designed to help residents start and run businesses by offering guidance on rules and regulations. Users soon…"
+    },
+    {
       "id": "x-fx-2128925705765605485",
       "title": "For his CS107E final at Stanford, @tttorynnn built an LED cube that turns sound into waves of light.",
       "source": "XBridge",
@@ -256,6 +440,17 @@
       "verbatimExcerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via MCP. Build yours 4th December 2026 I just sent the November edition of my sponsors-only monthly newsletter. If you are a…"
     },
     {
+      "id": "hn-50765013",
+      "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "publishedAtMs": 1796409847000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses."
+    },
+    {
       "id": "vip-swyx-01a2423f-00a7-7042-b956-6713ad184f55",
       "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
       "source": "VIPBlog",
@@ -274,6 +469,49 @@
           "isFeatured": false
         }
       ]
+    },
+    {
+      "id": "hn-50763235",
+      "title": "AI Victory Conditions",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://cottageindustry.ai/p/victory-conditions",
+      "publishedAtMs": 1796402552000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "How will this game of Civilization end? Kevin Mannix Nov 24, 2026 When the apocalypse is over Thanks for reading Cottage Industry! Subscribe for free to receive new posts and support my work. In the turn-based strategy game Civilization…"
+    },
+    {
+      "id": "hn-50763084",
+      "title": "The spectrum between coding and vibe coding",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "publishedAtMs": 1796402033000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "Levels of LLM involvement (In this text I'll be using terms “AI” and “LLM” pretty much interchangeably) It's interesting how much the engineering community is split right now. On one hand, we have very respectable people like Andrej…"
+    },
+    {
+      "id": "hn-50762585",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://an.dywa.ng/ecc.html",
+      "publishedAtMs": 1796400011000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use” 1, namely elliptic curve cryptography (ECC) 2 3. This discovery is separate from the galactic quantum attack 4 on module…"
+    },
+    {
+      "id": "hn-50760520",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "publishedAtMs": 1796391338000,
+      "archivedAtMs": 1796523592565
     },
     {
       "id": "hn-50760200",
@@ -419,17 +657,6 @@
       "verbatimExcerpt": "## Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. ## What's Changed * build: add sm120 to cuda woa preset by @sarahwu185 in * llama.cpp: version bump b12973 by @dhiltgen in * docs: document licenses field in show api by…"
     },
     {
-      "id": "x-fx-2128672205282435077",
-      "title": "Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks!",
-      "source": "XBridge",
-      "sourceCategory": "X_BRIDGE",
-      "originFeedName": "X · @Alibaba_Qwen",
-      "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
-      "publishedAtMs": 1796349977000,
-      "archivedAtMs": 1796471641840,
-      "verbatimExcerpt": "🎉 ⚡ Qwen4-35B-A3B: - A native multimodal MoE model (35B total, 3B activated), 1M-token native context. - Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size. - Enhanced agentic capabilities for professional…"
-    },
-    {
       "id": "hn-50754860",
       "title": "I quit big tech to build with AI",
       "source": "HackerNews",
@@ -507,6 +734,17 @@
       "verbatimExcerpt": "FLUX 3.1 Image is the fastest frontier image model in the world. We’re introducing FLUX 3.1 Image. Generate and edit images in 3 seconds. Designed for speed that feels real-time, at a quality ahead of Nano Banana 2.1. Built for generation…"
     },
     {
+      "id": "x-fx-2128551052429635794",
+      "title": "Measuring alignment is difficult. We want to know whether models will behave as intended across far more situations than we can ever test.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @OpenAI",
+      "url": "https://x.com/OpenAI/status/2128551052429635794",
+      "publishedAtMs": 1796321092000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "At OpenAI, we combine evaluations on fixed tasks, monitoring during training and internal deployment, and adversarial auditing to elicit failures. Each method has limitations, but together they provide stronger evidence for assessing…"
+    },
+    {
       "id": "hn-50749819",
       "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
       "source": "HackerNews",
@@ -526,6 +764,16 @@
       "publishedAtMs": 1796317688000,
       "archivedAtMs": 1796417259193,
       "verbatimExcerpt": "Built on Gemma 4, it helps teams create apps with clinical oversight that allow providers to pull from authorized patient records and cite care guidelines they can verify."
+    },
+    {
+      "id": "bsky-emollick.bsky.social-3n3rquhaaqs25",
+      "title": "We have only had real AI agents for a year or so. Moltbook and Gas Town both happened in 2026.",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3rquhaaqs25",
+      "publishedAtMs": 1796317270710,
+      "archivedAtMs": 1796523592565
     },
     {
       "id": "ghrel-langchain-pository552661142langchain-openai186",
@@ -551,6 +799,17 @@
       "verbatimExcerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation. of NightFalcon findings were confirmed vulnerabilities that were fixed, with the remainder assessed as…"
     },
     {
+      "id": "lab-openai-enaicomindexhow-we-measure-alignment",
+      "title": "How we measure alignment",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "publishedAtMs": 1796299200000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short. We cannot claim progress in alignment without being able to…"
+    },
+    {
       "id": "lab-openai-combusinesscustomer-storiespillsbury",
       "title": "Pillsbury is rethinking access to its collective legal knowledge",
       "source": "LabRelease",
@@ -560,6 +819,17 @@
       "publishedAtMs": 1796284800000,
       "archivedAtMs": 1796417259193,
       "verbatimExcerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands. How did Pillsbury word a particular provision in comparable M&A deals over the past five years? For…"
+    },
+    {
+      "id": "bsky-emollick.bsky.social-3n3qnyvlccs26",
+      "title": "The AI cyber situation has been more orderly than the nightmare scenarios. Anthropic making a big deal of Mythos galvanized government…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3qnyvlccs26",
+      "publishedAtMs": 1796279839007,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "action. Cyber work with closed models seems to have mitigated risk. Now the crypto announcement before any harm done. Muddling through, for now. (Which is good)"
     },
     {
       "id": "x-fx-2128365340526833894",
@@ -582,6 +852,17 @@
       "publishedAtMs": 1796274401000,
       "archivedAtMs": 1796417259193,
       "verbatimExcerpt": "A quote from Matthew Prince Simon Willison’s Weblog Newsletter Sponsored by: Greptile — Review code faster with Greptile’s new PR inbox. It puts everything you need to understand a change and merge it on one screen. Try it for free 3rd…"
+    },
+    {
+      "id": "bsky-simonwillison.net-3n3pzci2ri22t",
+      "title": "Today's video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin for Datasette which suggests charts…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @simonwillison",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n3pzci2ri22t",
+      "publishedAtMs": 1796257611800,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "automatically based on the shape of your data www.youtube.com/watch?v=gRBV..."
     },
     {
       "id": "hf-2612.06090",
@@ -615,6 +896,39 @@
       "publishedAtMs": 1796256000000,
       "archivedAtMs": 1796439239345,
       "verbatimExcerpt": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as…"
+    },
+    {
+      "id": "x-fx-2128235894683648028",
+      "title": "We’re expanding our partnership with @Salesforce.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @OpenAI",
+      "url": "https://x.com/OpenAI/status/2128235894683648028",
+      "publishedAtMs": 1796245952000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "The enhanced Salesforce plugin brings sales, marketing and revenue operations workflows to ChatGPT and dots, our proactive agents. Teams can delegate work to ChatGPT and dots, respond to customers faster and move deals forward—all within…"
+    },
+    {
+      "id": "x-fx-2128191064435802542",
+      "title": "How is AI use connected to people’s wellbeing?",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @AnthropicAI",
+      "url": "https://x.com/AnthropicAI/status/2128191064435802542",
+      "publishedAtMs": 1796235264000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "We ran a paid observational study that surveyed ~2,000 Claude users about their life satisfaction, capabilities, relationships, and self-knowledge. Then we followed up with ~600 of them six months later and compared their answers with…"
+    },
+    {
+      "id": "x-fx-2128176062198661539",
+      "title": "Both bring over 2,000 expressive voices to @GoogleAIStudio and the Gemini Live API.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @GoogleDeepMind",
+      "url": "https://x.com/GoogleDeepMind/status/2128176062198661539",
+      "publishedAtMs": 1796231687000,
+      "archivedAtMs": 1796523592565,
+      "verbatimExcerpt": "With proactive video, Gemini 4 Live can watch a camera or screen and chime in only when helpful. @Airaio is piloting it alongside human interpreters to assist blind and low-vision users. Gemini 4 Live Translate starts translating in under…"
     },
     {
       "id": "x-fx-2128172448981885077",
@@ -688,17 +1002,6 @@
       "publishedAtMs": 1796149640000,
       "archivedAtMs": 1796417259193,
       "verbatimExcerpt": "[KV Offload] Support the LHBNC KV cache layout in OffloadingConnector…"
-    },
-    {
-      "id": "lab-deepmind-verification-with-google-antigravity",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "source": "LabRelease",
-      "sourceCategory": "AI_LAB",
-      "originFeedName": "Google DeepMind",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "publishedAtMs": 1796144309000,
-      "archivedAtMs": 1796439239345,
-      "verbatimExcerpt": "Anoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, and Johannes Welbl To help researchers spend less time combing through documents and more time advancing scientific discovery, we are introducing new Scientific Literature customizations…"
     },
     {
       "id": "hf-2612.02323",
@@ -6818,14 +7121,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
