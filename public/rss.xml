@@ -6,7 +6,7 @@
     <atom:link href="https://cortex-radar.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <description>Top 25 momentum-ranked AI breakthroughs synthesized across Analogy, Plain, Builder, R&amp;D, and Dev lenses every 3 hours.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 02:19:52 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:50:15 GMT</lastBuildDate>
     <ttl>180</ttl>
     <item>
       <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
@@ -17,20 +17,28 @@
       <description>A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent&apos;s integration … Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via universal app connector. — Upstream (Simon Willison): https://simonwillison.net/2026/Dec/5/datasette-agent/</description>
     </item>
     <item>
-      <title>Ollama v0.40.22-rc0 · Release candidate</title>
-      <link>https://cortex-radar.github.io/?orb=ghrel-ollama-com2008Repository658928958v04022-rc0&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-ollama-com2008Repository658928958v04022-rc0&amp;lens=2</guid>
-      <pubDate>Sat, 05 Dec 2026 16:41:42 GMT</pubDate>
+      <title>Built a remote universal app connector server for Claude. Had to add a signed confirm_token so…</title>
+      <link>https://cortex-radar.github.io/?orb=rd-street-1ye83dq&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1ye83dq&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 11:36:08 GMT</pubDate>
       <category>Economics &amp; FinOps</category>
-      <description>What&apos;s Changed * renderers: advertise only Qwen4&apos;s reasoning effort levels by @dhiltgen in https://github.com/ollama/ollama/pull/20178 * inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/20127 * mlxrunner: persist inactive conversation caches by @dhiltgen in. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (ollama Release): https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</description>
+      <description>r/ClaudeAI Engineering Community published Built a remote universal app connector server for Claude. Had to add a signed confirm_token so it stops firing risky writes on its own. Open the linked third-party source above for the full upstream breakdown. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (r/ClaudeAI): https://www.reddit.com/r/ClaudeAI/comments/1ye83dq/built_a_remote_mcp_server_for_claude_had_to_add_a/</description>
     </item>
     <item>
-      <title>OpenAI Codex v0.176.0-alpha.23 · Alpha</title>
-      <link>https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01760-alpha23&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01760-alpha23&amp;lens=2</guid>
-      <pubDate>Sun, 06 Dec 2026 01:28:32 GMT</pubDate>
+      <title>OpenAI Codex v0.176.0-alpha.25 · Alpha</title>
+      <link>https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01760-alpha25&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01760-alpha25&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 07:32:11 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>OpenAI Codex v0.176.0-alpha.23 · Alpha was published on GitHub (openai/codex). No release notes extracted — see linked release. No release notes extracted — see linked release — Upstream (openai/codex Release): https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.23</description>
+      <description>OpenAI Codex v0.176.0-alpha.25 · Alpha was published on GitHub (openai/codex). No release notes extracted — see linked release. No release notes extracted — see linked release — Upstream (openai/codex Release): https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25</description>
+    </item>
+    <item>
+      <title>Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks!</title>
+      <link>https://cortex-radar.github.io/?orb=x-fx-2128672205282435077&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2128672205282435077&amp;lens=2</guid>
+      <pubDate>Fri, 04 Dec 2026 02:06:17 GMT</pubDate>
+      <category>Economics &amp; FinOps</category>
+      <description>🎉 ⚡ Qwen4-35B-A3B: - A native multimodal team of specialist helpers model (35B total, 3B activated), 1M-token native context. - Enhanced self-directed capabilities for professional tasks, excelling in practical scenarios like long-document analysis, enterprise knowledge bases, and edge deployment. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (X · @Alibaba_Qwen): https://x.com/Alibaba_Qwen/status/2128672205282435077</description>
     </item>
     <item>
       <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
@@ -39,6 +47,14 @@
       <pubDate>Sat, 05 Dec 2026 09:00:00 GMT</pubDate>
       <category>Governance &amp; Security</category>
       <description>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected. In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Joint statement from OpenAI and Anthropic on recent advances in cryptography&quot; rather than shipping a software tool. — Upstream (OpenAI News): https://openai.com/index/joint-statement-recent-advances-cryptography</description>
+    </item>
+    <item>
+      <title>Ollama v0.40.22-rc0 · Release candidate</title>
+      <link>https://cortex-radar.github.io/?orb=ghrel-ollama-com2008Repository658928958v04022-rc0&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-ollama-com2008Repository658928958v04022-rc0&amp;lens=2</guid>
+      <pubDate>Sat, 05 Dec 2026 16:41:42 GMT</pubDate>
+      <category>Economics &amp; FinOps</category>
+      <description>What&apos;s Changed * renderers: advertise only Qwen4&apos;s reasoning effort levels by @dhiltgen in https://github.com/ollama/ollama/pull/20178 * inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/20127 * mlxrunner: persist inactive conversation caches by @dhiltgen in. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (ollama Release): https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</description>
     </item>
     <item>
       <title>vLLM v0.35.0rc1</title>
@@ -65,20 +81,12 @@
       <description>What&apos;s changed - Added overflowY=&quot;scroll&quot; for a mod&apos;s pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod&apos;s Markdown - Added /plugin install in the terminal: type or paste a git@, https:// or owner/repo address to install a plugin and use it right away - Added picture cards for mods: in the. command running twice after pasting it again to expand it - Fixed a freeze when a long diff with tabs or thousands of small hunks was shown with syntax highlighting off - Fixed background sessions being restarted with &quot;Session not responding&quot; when they were only slow to start - Fixed worktree. — Upstream (claude-code Release): https://github.com/anthropics/claude-code/releases/tag/v2.1.337</description>
     </item>
     <item>
-      <title>Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks!</title>
-      <link>https://cortex-radar.github.io/?orb=x-fx-2128672205282435077&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2128672205282435077&amp;lens=2</guid>
-      <pubDate>Fri, 04 Dec 2026 02:06:17 GMT</pubDate>
-      <category>Economics &amp; FinOps</category>
-      <description>🎉 ⚡ Qwen4-35B-A3B: - A native multimodal team of specialist helpers model (35B total, 3B activated), 1M-token native context. - Enhanced self-directed capabilities for professional tasks, excelling in practical scenarios like long-document analysis, enterprise knowledge bases, and edge deployment. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (X · @Alibaba_Qwen): https://x.com/Alibaba_Qwen/status/2128672205282435077</description>
-    </item>
-    <item>
-      <title>Mistral Vibe: The coding agent for chonky codebases</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50774578&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50774578&amp;lens=2</guid>
-      <pubDate>Sat, 05 Dec 2026 15:38:36 GMT</pubDate>
-      <category>Releases &amp; Frontier</category>
-      <description>Vibe (formerly Le Chat) is Mistral Vibe The coding agent for chonky codebases. Vibe The coding agent for chonky codebases. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Hacker News): https://mistral.ai/products/vibe/</description>
+      <title>MAI Transcribe 2.5: The new frontier of speech recognition</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50780836&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50780836&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 04:03:56 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>Source Signal magazine AI in Action Official Microsoft Blog Command Line Microsoft On The Issues Asia Canada Europe, Middle East and Africa Latin America The Code of Us What&apos;s new AI Innovation Digital Transformation Sustainability Security Work &amp; Life Diversity &amp; Inclusion Unlocked Microsoft 365 Azure Copilot Windows Surface XBOX Deals. This is particularly impactful in downstream tasks that rely on knowing what each speaker said, such as summarizing meetings or documenting doctor-patient consultations. — Upstream (Hacker News): https://microsoft.ai/news/mai-transcribe-2-5/</description>
     </item>
     <item>
       <title>Brazil Sends Google the Bill for YouTube&apos;s Fake AI Doctors</title>
@@ -89,12 +97,12 @@
       <description>Published on latinamericanpost.com (discussed on Hacker News) published &quot;Brazil Sends Google the Bill for YouTube&apos;s Fake AI Doctors&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around Brazil Sends Google the Bill for YouTube&apos;s Fake AI Doctors. — Upstream (Hacker News): https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/</description>
     </item>
     <item>
-      <title>AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50773867&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50773867&amp;lens=2</guid>
-      <pubDate>Sat, 05 Dec 2026 14:23:49 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Published on journals.sagepub.com (discussed on Hacker News) published &quot;AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment. — Upstream (Hacker News): https://journals.sagepub.com/doi/10.1177/10949968261487442</description>
+      <title>Time to Replace the Managers with AI?</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50780803&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50780803&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 03:58:28 GMT</pubDate>
+      <category>Economics &amp; FinOps</category>
+      <description>An executive, not an assistant It reads your mail, calendar and business apps, briefs you each morning and does the work. The prices below are early access pricing, saved for the companies who join first. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Time to Replace the Managers with AI?&quot; rather than shipping a software tool. — Upstream (Hacker News): https://openexecutive.ai</description>
     </item>
     <item>
       <title>OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o. Heads up for…</title>
@@ -105,12 +113,28 @@
       <description>OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o. Heads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. Addresses auditability, policy enforcement, and data-boundary risks before automated workflows touch regulated systems. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d</description>
     </item>
     <item>
-      <title>AI Cyberattack on the Government of Canada has left defence vulnerable</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50774533&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50774533&amp;lens=2</guid>
-      <pubDate>Sat, 05 Dec 2026 15:34:07 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>The primary target of the attack, which the government publicly disclosed on Monday, was an online trade portal called NEXCOL operated by Global Affairs Canada. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;AI Cyberattack on the Government of Canada has left defence vulnerable&quot; rather than shipping a software tool. — Upstream (Hacker News): https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/</description>
+      <title>Six Experts on Reclaiming AI for the Public Good</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50780151&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50780151&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 02:04:16 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>Published on thereader.mitpress.mit.edu (discussed on Hacker News) published &quot;Six Experts on Reclaiming AI for the Public Good&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around Six Experts on Reclaiming AI for the Public Good. — Upstream (Hacker News): https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/</description>
+    </item>
+    <item>
+      <title>Ask HN: Are PRs still the right way to review AI written code?</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50780860&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50780860&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 04:08:14 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>Hacker News Engineering Community published &quot;Ask HN: Are PRs still the right way to review AI written code?&quot;. Open the linked third-party source above for the full upstream breakdown. They assume the person who opened it wrote the code and understands it, but that isn&apos;t always true anymore! — Upstream (Hacker News): https://news.ycombinator.com/item?id=50780860</description>
+    </item>
+    <item>
+      <title>&quot;I know better than you&quot;: Evaluating silent instruction overrides</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50778581&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50778581&amp;lens=2</guid>
+      <pubDate>Sat, 05 Dec 2026 22:28:18 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>When a business user gives a language model a lawful, clear work order drafting negotiated payment terms, writing an HR policy, or updating an internal software connections the model should either write what was requested or clearly separate any suggested changes from the main draft. We ran 2,175 live software connections evaluations across 145 enterprise prompts, 12 business areas, and 15 closed-weight and open-source models to measure how often models silently weaken or alter a user&apos;s instructions without flagging the change. — Upstream (Hacker News): https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</description>
     </item>
     <item>
       <title>There were two separate AI discoveries announced this week, the lattice one that was overhyped…</title>
@@ -121,36 +145,20 @@
       <description>There were two separate AI discoveries announced this week, the lattice one that was overhyped &amp; &quot;weaknesses in some of the cryptography that protects the internet&quot; that caused the US government announcement The recommendation is to move migration to post-quantum cryptography in months, not years. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n3wviv6m6c2d</description>
     </item>
     <item>
-      <title>Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50775498&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50775498&amp;lens=2</guid>
-      <pubDate>Sat, 05 Dec 2026 17:04:27 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>It was an unusually quick turnaround, too. My Bachelor’s thesis was conducted on the viability of benchmarking the non-functional elements of Android apps and smartphones such as performance, and I’ve been working in the tech industry in some way or another since 2017. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning&quot; rather than shipping a software tool. — Upstream (Hacker News): https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/</description>
+      <title>Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv</title>
+      <link>https://cortex-radar.github.io/?orb=vip-swyx-01a248d3-1efc-74ce-a997-6bbad7e2a971&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-swyx-01a248d3-1efc-74ce-a997-6bbad7e2a971&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 05:37:01 GMT</pubDate>
+      <category>Science &amp; Research</category>
+      <description>Which AI papers from 2026 are worth reading in full? Pick a topic like agent memory or high-speed computer chips kernels, filter for short PDFs, or compare the most cited papers with the ones people discussed most on X. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Swyx · Latent Space): https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/</description>
     </item>
     <item>
-      <title>&quot;I Know Better Than You&quot;: Evaluating Silent Instruction Overrides – 15 Models</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50778581&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50778581&amp;lens=2</guid>
-      <pubDate>Sat, 05 Dec 2026 22:28:18 GMT</pubDate>
-      <category>Releases &amp; Frontier</category>
-      <description>When a business user gives a language model a lawful, clear work order drafting negotiated payment terms, writing an HR policy, or updating an internal software connections the model should either write what was requested or clearly separate any suggested changes from the main draft. We ran 2,175 live software connections evaluations across 145 enterprise prompts, 12 business areas, and 15 closed-weight and open-source models to measure how often models silently weaken or alter a user&apos;s instructions without flagging the change. — Upstream (Hacker News): https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</description>
-    </item>
-    <item>
-      <title>AI data centers are paying up to 20x more than homebuilders for land</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50774430&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50774430&amp;lens=2</guid>
-      <pubDate>Sat, 05 Dec 2026 15:23:40 GMT</pubDate>
+      <title>Cognition (Devin) raises $3B+ at a $78B valuation, its third round this year</title>
+      <link>https://cortex-radar.github.io/?orb=rd-street-1ye30a4&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1ye30a4&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 06:17:29 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>Published on fastcompany.com (discussed on Hacker News) published &quot;AI data centers are paying up to 20x more than homebuilders for land&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around AI data centers are paying up to 20x more than homebuilders for land. — Upstream (Hacker News): https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo</description>
-    </item>
-    <item>
-      <title>Vagueposting Is Fueling Encryption Panic</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50776154&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50776154&amp;lens=2</guid>
-      <pubDate>Sat, 05 Dec 2026 18:11:54 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not). Addresses practical workflow friction around Vagueposting Is Fueling Encryption Panic. — Upstream (Hacker News): https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/</description>
+      <description>Bloomberg reported on Thursday (Dec 3) that Cognition raised more than $3B at a $78B valuation. * Annual revenue run rate went from $900M in September to more than $1.4B, per the report. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Cognition (Devin) raises $3B+ at a $78B valuation, its third round this year&quot; rather than shipping a software tool. — Upstream (r/ChatGPTCoding): https://www.reddit.com/r/ChatGPTCoding/comments/1ye30a4/cognition_devin_raises_3b_at_a_78b_valuation_its/</description>
     </item>
     <item>
       <title>American Friendly Fire Believed Responsible for Downed F-16 Near Iran</title>
@@ -161,6 +169,14 @@
       <description>4 is believed to be the result of friendly fire from another American fighter aircraft. Addresses practical workflow friction around American Friendly Fire Believed Responsible for Downed F-16 Near Iran. — Upstream (Hacker News): https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/</description>
     </item>
     <item>
+      <title>Vagueposting Is Fueling Encryption Panic</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50776154&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50776154&amp;lens=2</guid>
+      <pubDate>Sat, 05 Dec 2026 18:11:54 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not). Addresses practical workflow friction around Vagueposting Is Fueling Encryption Panic. — Upstream (Hacker News): https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/</description>
+    </item>
+    <item>
       <title>AI is to academic research what the tractor was to farming</title>
       <link>https://cortex-radar.github.io/?orb=hn-50776770&amp;lens=2</link>
       <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50776770&amp;lens=2</guid>
@@ -169,44 +185,28 @@
       <description>Published on lemire.me (discussed on Hacker News) published &quot;AI is to academic research what the tractor was to farming&quot;. Open the linked third-party source above for the full upstream breakdown. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;AI is to academic research what the tractor was to farming&quot; rather than shipping a software tool. — Upstream (Hacker News): https://lemire.me/blog/2026/12/05/smaller-teams-will-win/</description>
     </item>
     <item>
-      <title>AI constitutes an amazing progress in the dissemination of human knowledge, and creation of…</title>
-      <link>https://cortex-radar.github.io/?orb=x-fx-2129226970374234555&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2129226970374234555&amp;lens=2</guid>
-      <pubDate>Sat, 05 Dec 2026 14:50:43 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>AI constitutes an amazing progress in the dissemination of human knowledge, and creation of knowledge and artifacts in (so far) limited domains like mathematics and coding. Keeping it under lock and key leads to an extremely dangerous concentration of power, akin to medieval obscurantism and totalitarianism. Shapes vendor governance, funding expectations, or enterprise buying decisions around AI constitutes an amazing progress in the dissemination of human knowledge, and creation of. rather than shipping a software tool. — Upstream (X · @ylecun): https://x.com/ylecun/status/2129226970374234555</description>
+      <title>Collection of AI-checked math and CS formalizations in Lean 4</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50776430&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50776430&amp;lens=2</guid>
+      <pubDate>Sat, 05 Dec 2026 18:38:28 GMT</pubDate>
+      <category>Science &amp; Research</category>
+      <description>GitHub - google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4 · GitHub You switched accounts on another tab or window. We are sharing these AI-generated formalizations and PaperLib to reduce that burden. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Hacker News): https://github.com/google-deepmind/formal-papers</description>
     </item>
     <item>
-      <title>datasette-AI assistants 0.2a0</title>
-      <link>https://cortex-radar.github.io/?orb=vip-willison-imonwillisonnet2026Dec5datasette-llm&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-willison-imonwillisonnet2026Dec5datasette-llm&amp;lens=2</guid>
-      <pubDate>Sat, 05 Dec 2026 23:12:52 GMT</pubDate>
-      <category>Releases &amp; Frontier</category>
-      <description>AI assistants integration plugin for other plugins to depend on Release: datasette-AI assistants 0.2a0 Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via universal app connector. Build yours 5th December 2026 Installing Datasette Agent always pulls in the datasette-AI assistants dependency, which itself pulls in AI assistants. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Simon Willison): https://simonwillison.net/2026/Dec/5/datasette-llm/</description>
-    </item>
-    <item>
-      <title>Today&apos;s video demo covers Datasette Lite - which runs the full Python server-side Datasette…</title>
-      <link>https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n3vaszbzls27&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n3vaszbzls27&amp;lens=2</guid>
-      <pubDate>Sat, 05 Dec 2026 02:24:41 GMT</pubDate>
+      <title>shelf: bash + SKILL.md is all you need. im testing one idea where in Linux specifically if you…</title>
+      <link>https://cortex-radar.github.io/?orb=rd-street-1ye8ag4&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1ye8ag4&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 11:48:38 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>Today&apos;s video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using WebAssembly and Pyodide It even supports plugins! www.youtube.com/watch?v=NbAp. Addresses practical workflow friction around Today&apos;s video demo covers Datasette Lite - which runs the full Python server-side Datasette. — Upstream (Bluesky · @simonwillison): https://bsky.app/profile/simonwillison.net/post/3n3vaszbzls27</description>
+      <description>this is agent harness which exists on your server listens to telegram and does all the things you would want agent harness to do. remainders is a skill.md, cron job is a skill.md, heartbeat is also skill.md. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (r/LocalLLaMA): https://www.reddit.com/r/LocalLLaMA/comments/1ye8ag4/shelf_bash_skillmd_is_all_you_need_im_testing_one/</description>
     </item>
     <item>
-      <title>Qwen 4B and Flyx</title>
-      <link>https://cortex-radar.github.io/?orb=rd-street-1ydy87y&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1ydy87y&amp;lens=2</guid>
-      <pubDate>Sun, 06 Dec 2026 01:56:38 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>TLDR saw 4B among 27B and 35B in the readme of flyx. Recently saw a post about flyx live answering work engine. Addresses practical workflow friction around Qwen 4B and Flyx. — Upstream (r/LocalLLaMA): https://www.reddit.com/r/LocalLLaMA/comments/1ydy87y/qwen_4b_and_flyx/</description>
-    </item>
-    <item>
-      <title>Can’t spell Pichai without ai</title>
-      <link>https://cortex-radar.github.io/?orb=rd-street-1ydybd1&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1ydybd1&amp;lens=2</guid>
-      <pubDate>Sun, 06 Dec 2026 02:00:59 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>I think people are seriously underestimating Google’s position in the AI race. It designs its own specialized computer chips, builds and operates its data centers, develops its networking and infrastructure software, conducts frontier research through DeepMind, trains its own Gemini models (Gemini 4 Neon is fucking amazing btw), and deploys them across its own products. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Can’t spell Pichai without ai&quot; rather than shipping a software tool. — Upstream (r/singularity): https://www.reddit.com/r/singularity/comments/1ydybd1/cant_spell_pichai_without_ai/</description>
+      <title>Let every Transformer layer reach states at all depths (Paper + Video)</title>
+      <link>https://cortex-radar.github.io/?orb=rd-street-1ye7vwv&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1ye7vwv&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 11:22:46 GMT</pubDate>
+      <category>Economics &amp; FinOps</category>
+      <description>In a standard Transformer, each layer only reads the short-term working notes cache from its own depth. To keep parallel training &amp; prefill, we proposed cyclic iteration, which matches token-by-token quality in 4 parallel passes, compared to 53 for the Jacobi method used in prior works (12.5x faster at matched quality). Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Let every Transformer layer reach states at all depths (Paper + Video)&quot; rather than shipping a software tool. — Upstream (r/LocalLLaMA): https://www.reddit.com/r/LocalLLaMA/comments/1ye7vwv/let_every_transformer_layer_reach_states_at_all/</description>
     </item>
   </channel>
 </rss>

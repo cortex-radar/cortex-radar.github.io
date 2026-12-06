@@ -1,9 +1,106 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-06T02:19:52.565Z",
-  "updatedAtMs": 1796523592565,
-  "count": 564,
+  "updatedAtIso": "2026-12-06T11:50:15.745Z",
+  "updatedAtMs": 1796557815745,
+  "count": 576,
   "entries": [
+    {
+      "id": "rd-street-1ydybd1",
+      "title": "Can’t spell Pichai without ai",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1ydybd1/cant_spell_pichai_without_ai/",
+      "publishedAtMs": 1796522459000,
+      "archivedAtMs": 1796557815745,
+      "verbatimExcerpt": "I think people are seriously underestimating Google’s position in the AI race. What makes Google different is that it owns almost the entire stack, from the ground up. It designs its own TPUs, builds and operates its data centers…"
+    },
+    {
+      "id": "rd-street-1ydy87y",
+      "title": "Qwen 4B and Flyx",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydy87y/qwen_4b_and_flyx/",
+      "publishedAtMs": 1796522198000,
+      "archivedAtMs": 1796557815745,
+      "verbatimExcerpt": "TLDR saw 4B among 27B and 35B in the readme of flyx. Recently saw a post about flyx inference engine. Gave it a shot for Qwen3.8 27B, and clearly its the best option so far. can push context limits, doesn't slow down as much, both pp…"
+    },
+    {
+      "id": "ghrel-codex-pository965415649rust-v01760-alpha23",
+      "title": "OpenAI Codex v0.176.0-alpha.23",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "openai/codex Release",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.23",
+      "publishedAtMs": 1796520512000,
+      "updatedAtMs": 1796518957000,
+      "archivedAtMs": 1796557815745
+    },
+    {
+      "id": "rd-street-1ydsb8e",
+      "title": "BRAIN DSA: pick from 267 AI agents, answered by the model on your own device (Android and computer)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ollama",
+      "url": "https://www.reddit.com/r/ollama/comments/1ydsb8e/brain_dsa_pick_from_267_ai_agents_answered_by_the/",
+      "publishedAtMs": 1796504985000,
+      "archivedAtMs": 1796557815745,
+      "verbatimExcerpt": "I built an app where you pick an agent, or tick several to work together, and the Brain on your own device answers in that role. You can type or dictate. The Brain runs only while the app is open. Inside there is an OFFICE view: central…"
+    },
+    {
+      "id": "hn-50775498",
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+      "publishedAtMs": 1796490267000,
+      "archivedAtMs": 1796557815745,
+      "verbatimExcerpt": "It was an unusually quick turnaround, too. Google rushed to replace its P-256 signing key in Chrome 11 days before the NSA's AI cryptography warning Close Add Follow Sign in now Close Add XDA on Google Add as Preferred Source Follow on…"
+    },
+    {
+      "id": "hn-50774578",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://mistral.ai/products/vibe/",
+      "publishedAtMs": 1796485116000,
+      "archivedAtMs": 1796557815745,
+      "verbatimExcerpt": "Vibe (formerly Le Chat) is Mistral Vibe The coding agent for chonky codebases. Vibe The coding agent for chonky codebases. Your AI agent for long-horizon tasks, fluent in your knowledge and tools. Download for macOS Download for Windows…"
+    },
+    {
+      "id": "hn-50774533",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "publishedAtMs": 1796484847000,
+      "archivedAtMs": 1796557815745,
+      "verbatimExcerpt": "The primary target of the attack, which the government publicly disclosed on Monday, was an online trade portal called NEXCOL operated by Global Affairs Canada."
+    },
+    {
+      "id": "hn-50774430",
+      "title": "AI data centers are paying up to 20x more than homebuilders for land",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+      "publishedAtMs": 1796484220000,
+      "archivedAtMs": 1796557815745
+    },
+    {
+      "id": "hn-50773867",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "publishedAtMs": 1796480629000,
+      "archivedAtMs": 1796557815745
+    },
     {
       "id": "rd-street-1ydg0y1",
       "title": "I gave Claude some design taste: 16 glass themes, editable decks and Word docs (open source)",
@@ -396,6 +493,17 @@
       "verbatimExcerpt": "Active engineering thread in r/ollama (1 upvotes, 0 comments): Nanobot agent ported to Android with local home LLM"
     },
     {
+      "id": "vip-swyx-ae1681b5-5593-48c6-85e5-87ac9e2a20c8",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Swyx · Latent Space",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "publishedAtMs": 1796413736000,
+      "archivedAtMs": 1796557815745,
+      "verbatimExcerpt": "Open video on YouTube ↗ Ode with Anthropic thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hellman & Friedman are among the investors who put $1.5 billion behind that bet. In this episode, we…"
+    },
+    {
       "id": "rd-street-1ycxhze",
       "title": "ANTHROPIC WARNS RECURSIVE AI SELF-IMPROVEMENT COULD TRIGGER DANGEROUS CAPABILITY LEAP",
       "source": "Reddit",
@@ -416,17 +524,6 @@
       "publishedAtMs": 1796412057000,
       "archivedAtMs": 1796523592565,
       "verbatimExcerpt": "Establishing legal responsibility for autonomous agents In 2024, New York City launched an AI-powered chatbot called MyCity, designed to help residents start and run businesses by offering guidance on rules and regulations. Users soon…"
-    },
-    {
-      "id": "x-fx-2128925705765605485",
-      "title": "For his CS107E final at Stanford, @tttorynnn built an LED cube that turns sound into waves of light.",
-      "source": "XBridge",
-      "sourceCategory": "X_BRIDGE",
-      "originFeedName": "X · @OpenAIDevs",
-      "url": "https://x.com/OpenAIDevs/status/2128925705765605485",
-      "publishedAtMs": 1796410416000,
-      "archivedAtMs": 1796439239345,
-      "verbatimExcerpt": "Toryn used Astra to design a custom PCB, soldered all 512 LEDs by hand, and wrote a program in C that runs a fast Fourier transform to visualize eight audio frequency bands. Media"
     },
     {
       "id": "vip-willison-ttpssimonwillisonnet2026Dec4november",
@@ -579,6 +676,17 @@
       "archivedAtMs": 1796417259193
     },
     {
+      "id": "x-fx-2128762910063419759",
+      "title": "Huge congrats @scmallaby on winning @FT’s Business Book of the Year for ‘The Infinity Machine'!!",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @demishassabis",
+      "url": "https://x.com/demishassabis/status/2128762910063419759",
+      "publishedAtMs": 1796371602000,
+      "archivedAtMs": 1796557815745,
+      "verbatimExcerpt": "I really enjoyed all the hours we spent in deep conversation for the book - thank you for telling the @GoogleDeepMind story and the rise of modern AI with such verve, care and rigour! Quoted: Congratulations to @scmallaby, the 22nd winner…"
+    },
+    {
       "id": "hn-50757517",
       "title": "Intellectual Debt After Generative AI",
       "source": "HackerNews",
@@ -655,6 +763,17 @@
       "updatedAtMs": 1796361745000,
       "archivedAtMs": 1796439239345,
       "verbatimExcerpt": "## Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. ## What's Changed * build: add sm120 to cuda woa preset by @sarahwu185 in * llama.cpp: version bump b12973 by @dhiltgen in * docs: document licenses field in show api by…"
+    },
+    {
+      "id": "bsky-emollick.bsky.social-3n3spraf5rc2z",
+      "title": "Marion Tinsley, checkers \"Psyho\" Dębiak, heuristic programming. Lee Sedol, Go Ruslan Ponomariov, chess All are what I would call “John…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3spraf5rc2z",
+      "publishedAtMs": 1796350448863,
+      "archivedAtMs": 1796557815745,
+      "verbatimExcerpt": "Henrys,” the last human to beat the best AI at a particular task. You can never know you are one at the time of the contest. More of them soon."
     },
     {
       "id": "hn-50754860",
@@ -808,6 +927,17 @@
       "publishedAtMs": 1796299200000,
       "archivedAtMs": 1796523592565,
       "verbatimExcerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short. We cannot claim progress in alignment without being able to…"
+    },
+    {
+      "id": "x-fx-2128416994567348586",
+      "title": "How do you know whether a text or a file was generated by AI?",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @MistralAI",
+      "url": "https://x.com/MistralAI/status/2128416994567348586",
+      "publishedAtMs": 1796289130000,
+      "archivedAtMs": 1796557815745,
+      "verbatimExcerpt": "Today, Mistral is making output marking and detection available across its products and inference layer. Marking is on by default in Vibe, and in your hands in Studio and the API. Check a text or a file at Read our blog post on…"
     },
     {
       "id": "lab-openai-combusinesscustomer-storiespillsbury",
@@ -7121,14 +7251,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
