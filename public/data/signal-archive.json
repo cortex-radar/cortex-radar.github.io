@@ -1,9 +1,116 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-06T11:50:15.745Z",
-  "updatedAtMs": 1796557815745,
-  "count": 576,
+  "updatedAtIso": "2026-12-06T20:28:25.703Z",
+  "updatedAtMs": 1796588905703,
+  "count": 594,
   "entries": [
+    {
+      "id": "rd-street-1ye8ag4",
+      "title": "shelf: bash + SKILL.md is all you need. im testing one idea where in Linux specifically if you have just one bash tool and skills.md you can pretty much do anything an always on agent harness does but with just 350…",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ye8ag4/shelf_bash_skillmd_is_all_you_need_im_testing_one/",
+      "publishedAtMs": 1796557718000,
+      "archivedAtMs": 1796588905703,
+      "verbatimExcerpt": "this is agent harness which exists on your server listens to telegram and does all the things you would want agent harness to do. remainders is a [skill.md]( cron job is a [skill.md]( heartbeat is also skill.md. and things you would use…"
+    },
+    {
+      "id": "rd-street-1ye83dq",
+      "title": "Built a remote MCP server for Claude. Had to add a signed confirm_token so it stops firing risky writes on its own",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ClaudeAI",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ye83dq/built_a_remote_mcp_server_for_claude_had_to_add_a/",
+      "publishedAtMs": 1796556968000,
+      "archivedAtMs": 1796588905703
+    },
+    {
+      "id": "rd-street-1ye7vwv",
+      "title": "Let every Transformer layer reach states at all depths (Paper + Video)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ye7vwv/let_every_transformer_layer_reach_states_at_all/",
+      "publishedAtMs": 1796556166000,
+      "archivedAtMs": 1796588905703,
+      "verbatimExcerpt": "In a standard Transformer, each layer only reads the KV cache from its own depth. A shallow layer cannot use what deeper layers already computed for earlier tokens. When deep layers need to reach shallow ones, that information also has to…",
+      "verifiedMetrics": [
+        {
+          "value": "12.5x",
+          "label": "Measured speedup",
+          "quote": "To keep parallel training & prefill, we proposed cyclic iteration, which matches token-by-token quality in **4 parallel passes**, compared to **53** for the Jacobi method used in prior works (**12.5x faster** at matched quality).",
+          "subject": "method",
+          "isFeatured": true
+        },
+        {
+          "value": "50%",
+          "label": "Reported lower",
+          "quote": "Main results: \\- WhiteMatter matches a standard Transformer with **50% more layers** (4%-8% lower perplexity vs same depth).",
+          "context": "vs. same depth)"
+        },
+        {
+          "value": "4–8%",
+          "label": "Reported lower",
+          "quote": "Main results: \\- WhiteMatter matches a standard Transformer with **50% more layers** (4%-8% lower perplexity vs same depth).",
+          "context": "vs. same depth)"
+        }
+      ]
+    },
+    {
+      "id": "rd-street-1ye7smf",
+      "title": "Built Grid402: 31 verifiable M2M APIs (KYB, global sanctions, token safety, OSV/KEV, URL-to-Markdown) for AI agents via MCP, Stripe USD & Solana/Base x402",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/AI_Agents",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1ye7smf/built_grid402_31_verifiable_m2m_apis_kyb_global/",
+      "publishedAtMs": 1796555821000,
+      "archivedAtMs": 1796588905703
+    },
+    {
+      "id": "rd-street-1ye7eoc",
+      "title": "I built a tool that explains things by drawing them like Victorian patent sheets",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ChatGPTCoding",
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ye7eoc/i_built_a_tool_that_explains_things_by_drawing/",
+      "publishedAtMs": 1796554370000,
+      "archivedAtMs": 1796588905703,
+      "verbatimExcerpt": "You type \"/blueprint how does a cache work\" and it builds the answer one numbered part at a time, and each part only shows up after you've seen why it's needed. How it's built: Claude doesn't write SVG. It writes a small JS object (parts…"
+    },
+    {
+      "id": "ghrel-codex-pository965415649rust-v01760-alpha25",
+      "title": "OpenAI Codex v0.176.0-alpha.25",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "openai/codex Release",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25",
+      "publishedAtMs": 1796542331000,
+      "updatedAtMs": 1796532657000,
+      "archivedAtMs": 1796588905703
+    },
+    {
+      "id": "rd-street-1ye30a4",
+      "title": "Cognition (Devin) raises $3B+ at a $78B valuation, its third round this year",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ChatGPTCoding",
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ye30a4/cognition_devin_raises_3b_at_a_78b_valuation_its/",
+      "publishedAtMs": 1796537849000,
+      "archivedAtMs": 1796588905703,
+      "verbatimExcerpt": "Bloomberg reported on Thursday (Dec 3) that Cognition raised more than $3B at a $78B valuation. * Valuation: $26B in May, $48B in September, $78B now. It tripled in about seven months. * Annual revenue run rate went from $900M in…"
+    },
+    {
+      "id": "rd-street-1ye2vby",
+      "title": "I’m not a software engineer, so I partnered with Gemini + Antigravity to turn my 1980s 3-ring-binder sci-fi RPG into a web engine and 23-tool MCP server (v1.45.0)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ChatGPTCoding",
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ye2vby/im_not_a_software_engineer_so_i_partnered_with/",
+      "publishedAtMs": 1796537374000,
+      "archivedAtMs": 1796588905703,
+      "verbatimExcerpt": "In the 1980s, I co-created *Genesis*, a hard sci-fi paper tabletop RPG built around a physical 3-ring binder. The mechanics are unapologetically crunchy: d100 percentile checks across three Procedure tiers, 5-step hit-location combat…"
+    },
     {
       "id": "rd-street-1ydybd1",
       "title": "Can’t spell Pichai without ai",
@@ -47,6 +154,49 @@
       "publishedAtMs": 1796504985000,
       "archivedAtMs": 1796557815745,
       "verbatimExcerpt": "I built an app where you pick an agent, or tick several to work together, and the Brain on your own device answers in that role. You can type or dictate. The Brain runs only while the app is open. Inside there is an OFFICE view: central…"
+    },
+    {
+      "id": "hn-50777633",
+      "title": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+      "publishedAtMs": 1796503393000,
+      "archivedAtMs": 1796588905703,
+      "verbatimExcerpt": "The downing of a U.S. Air Force F-16 on Dec. 4 is believed to be the result of friendly fire from another American fighter aircraft."
+    },
+    {
+      "id": "hn-50776770",
+      "title": "AI is to academic research what the tractor was to farming",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
+      "publishedAtMs": 1796497897000,
+      "archivedAtMs": 1796588905703
+    },
+    {
+      "id": "hn-50776430",
+      "title": "Collection of AI-checked math and CS formalizations in Lean 4",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "publishedAtMs": 1796495908000,
+      "archivedAtMs": 1796588905703,
+      "verbatimExcerpt": "GitHub - google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4 · GitHub You switched accounts on another tab or window. Dismiss alert {{ message }} Branches Tags Open…"
+    },
+    {
+      "id": "hn-50776154",
+      "title": "Vagueposting Is Fueling Encryption Panic",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "publishedAtMs": 1796494314000,
+      "archivedAtMs": 1796588905703,
+      "verbatimExcerpt": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not)."
     },
     {
       "id": "hn-50775498",
@@ -417,6 +567,17 @@
       "verbatimExcerpt": "MiniMax-M4 by MiniMax scores 47 on the Intelligence Index. See how it compares with other AI models. MiniMax-M4 - Intelligence, Performance & Price Analysis | Artificial Analysis Artificial Analysis All Releases • MiniMax • Proprietary…"
     },
     {
+      "id": "x-fx-2128949248779833491",
+      "title": "Heading to #NeurIPS2026? 🇦🇺 We’ll see you there.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @GoogleDeepMind",
+      "url": "https://x.com/GoogleDeepMind/status/2128949248779833491",
+      "publishedAtMs": 1796416029000,
+      "archivedAtMs": 1796588905703,
+      "verbatimExcerpt": "👋 Our teams are hosting a range of sessions at the @Google booth, including an overview of the DeepMind Institute with @ShaneLegg, and presentations with our genomics, weather and robotics teams. See our full schedule →"
+    },
+    {
       "id": "rd-street-1ycyg7m",
       "title": "Running Inkling 2 Mini for Half an Hour on an iPhone",
       "source": "Reddit",
@@ -568,6 +729,17 @@
       ]
     },
     {
+      "id": "ghrel-vllm-ubcom2008Repository599547518v0350rc1",
+      "title": "vLLM v0.35.0rc1",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "vLLM Release",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1",
+      "publishedAtMs": 1796405136000,
+      "archivedAtMs": 1796588905703,
+      "verbatimExcerpt": "[Dependency] Bump flashinfer-python to 0.7.6.post1 to restore SM90 AO…"
+    },
+    {
       "id": "hn-50763235",
       "title": "AI Victory Conditions",
       "source": "HackerNews",
@@ -676,17 +848,6 @@
       "archivedAtMs": 1796417259193
     },
     {
-      "id": "x-fx-2128762910063419759",
-      "title": "Huge congrats @scmallaby on winning @FT’s Business Book of the Year for ‘The Infinity Machine'!!",
-      "source": "XBridge",
-      "sourceCategory": "X_BRIDGE",
-      "originFeedName": "X · @demishassabis",
-      "url": "https://x.com/demishassabis/status/2128762910063419759",
-      "publishedAtMs": 1796371602000,
-      "archivedAtMs": 1796557815745,
-      "verbatimExcerpt": "I really enjoyed all the hours we spent in deep conversation for the book - thank you for telling the @GoogleDeepMind story and the rise of modern AI with such verve, care and rigour! Quoted: Congratulations to @scmallaby, the 22nd winner…"
-    },
-    {
       "id": "hn-50757517",
       "title": "Intellectual Debt After Generative AI",
       "source": "HackerNews",
@@ -765,6 +926,16 @@
       "verbatimExcerpt": "## Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. ## What's Changed * build: add sm120 to cuda woa preset by @sarahwu185 in * llama.cpp: version bump b12973 by @dhiltgen in * docs: document licenses field in show api by…"
     },
     {
+      "id": "x-fx-2128675557479256090",
+      "title": "API is now live on @qwen_cloud! Try it",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @Alibaba_Qwen",
+      "url": "https://x.com/Alibaba_Qwen/status/2128675557479256090",
+      "publishedAtMs": 1796350776000,
+      "archivedAtMs": 1796588905703
+    },
+    {
       "id": "bsky-emollick.bsky.social-3n3spraf5rc2z",
       "title": "Marion Tinsley, checkers \"Psyho\" Dębiak, heuristic programming. Lee Sedol, Go Ruslan Ponomariov, chess All are what I would call “John…",
       "source": "Bluesky",
@@ -829,6 +1000,47 @@
       "publishedAtMs": 1796324697000,
       "archivedAtMs": 1796439239345,
       "verbatimExcerpt": "Datasette plugin providing an automatic GraphQL API for your SQLite databases Release: datasette-graphql 3.1a0 Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via MCP. Build yours…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261206319v1",
+      "title": "Learning to Learn Experiential Knowledge",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06319v1",
+      "publishedAtMs": 1796324395000,
+      "archivedAtMs": 1796588905703,
+      "verbatimExcerpt": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261206318v1",
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06318v1",
+      "publishedAtMs": 1796324392000,
+      "archivedAtMs": 1796588905703,
+      "verbatimExcerpt": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal…",
+      "verifiedMetrics": [
+        {
+          "value": "90–99%",
+          "label": "Memory reduction",
+          "quote": "Experiments on recent DiT models show that LiteCa reduces feature-cache memory by 90-99% compared with module-level caching, while improving both inference speed and generation quality and achieving state-of-the-art performance.",
+          "context": "vs. module-level caching"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-httparxivorgabs261206312v1",
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06312v1",
+      "publishedAtMs": 1796324363000,
+      "archivedAtMs": 1796588905703,
+      "verbatimExcerpt": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly…"
     },
     {
       "id": "hn-50750600",
@@ -1143,6 +1355,17 @@
       "publishedAtMs": 1796083200000,
       "archivedAtMs": 1796417259193,
       "verbatimExcerpt": "Zero-shot image classification approaches based on vision-language models (VLMs) typically follow the inductive inference paradigm, treating test samples independently. To compensate for the lack of labeled data, a growing body of work…"
+    },
+    {
+      "id": "hf-2612.02599",
+      "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.02599",
+      "publishedAtMs": 1796083200000,
+      "archivedAtMs": 1796588905703,
+      "verbatimExcerpt": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3D, in which an LLM agent reconstructs such scenes from multi-view video and…"
     },
     {
       "id": "hf-2612.02295",
@@ -7251,14 +7474,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]

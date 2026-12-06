@@ -6,10 +6,10 @@
     <atom:link href="https://cortex-radar.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <description>Top 25 momentum-ranked AI breakthroughs synthesized across Analogy, Plain, Builder, R&amp;D, and Dev lenses every 3 hours.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 11:50:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:28:25 GMT</lastBuildDate>
     <ttl>180</ttl>
     <item>
-      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
+      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</title>
       <link>https://cortex-radar.github.io/?orb=vip-willison-onwillisonnet2026Dec5datasette-agent&amp;lens=2</link>
       <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-willison-onwillisonnet2026Dec5datasette-agent&amp;lens=2</guid>
       <pubDate>Sat, 05 Dec 2026 23:57:34 GMT</pubDate>
@@ -17,28 +17,28 @@
       <description>A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent&apos;s integration … Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via universal app connector. — Upstream (Simon Willison): https://simonwillison.net/2026/Dec/5/datasette-agent/</description>
     </item>
     <item>
-      <title>Built a remote universal app connector server for Claude. Had to add a signed confirm_token so…</title>
-      <link>https://cortex-radar.github.io/?orb=rd-street-1ye83dq&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1ye83dq&amp;lens=2</guid>
-      <pubDate>Sun, 06 Dec 2026 11:36:08 GMT</pubDate>
-      <category>Economics &amp; FinOps</category>
-      <description>r/ClaudeAI Engineering Community published Built a remote universal app connector server for Claude. Had to add a signed confirm_token so it stops firing risky writes on its own. Open the linked third-party source above for the full upstream breakdown. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (r/ClaudeAI): https://www.reddit.com/r/ClaudeAI/comments/1ye83dq/built_a_remote_mcp_server_for_claude_had_to_add_a/</description>
-    </item>
-    <item>
-      <title>OpenAI Codex v0.176.0-alpha.25 · Alpha</title>
-      <link>https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01760-alpha25&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01760-alpha25&amp;lens=2</guid>
-      <pubDate>Sun, 06 Dec 2026 07:32:11 GMT</pubDate>
+      <title>vLLM v0.35.0rc2</title>
+      <link>https://cortex-radar.github.io/?orb=ghrel-vllm-ubcom2008Repository599547518v0350rc2&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-vllm-ubcom2008Repository599547518v0350rc2&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 19:43:58 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>OpenAI Codex v0.176.0-alpha.25 · Alpha was published on GitHub (openai/codex). No release notes extracted — see linked release. No release notes extracted — see linked release — Upstream (openai/codex Release): https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25</description>
+      <description>Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai (cherry picked from commit 1920eae ). Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (vLLM Release): https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</description>
     </item>
     <item>
-      <title>Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks!</title>
-      <link>https://cortex-radar.github.io/?orb=x-fx-2128672205282435077&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2128672205282435077&amp;lens=2</guid>
-      <pubDate>Fri, 04 Dec 2026 02:06:17 GMT</pubDate>
-      <category>Economics &amp; FinOps</category>
-      <description>🎉 ⚡ Qwen4-35B-A3B: - A native multimodal team of specialist helpers model (35B total, 3B activated), 1M-token native context. - Enhanced self-directed capabilities for professional tasks, excelling in practical scenarios like long-document analysis, enterprise knowledge bases, and edge deployment. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (X · @Alibaba_Qwen): https://x.com/Alibaba_Qwen/status/2128672205282435077</description>
+      <title>OpenAI Codex v0.176.0-alpha.26 · Alpha</title>
+      <link>https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01760-alpha26&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01760-alpha26&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 18:30:13 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>OpenAI Codex v0.176.0-alpha.26 · Alpha was published on GitHub (openai/codex). No release notes extracted — see linked release. No release notes extracted — see linked release — Upstream (openai/codex Release): https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26</description>
+    </item>
+    <item>
+      <title>Making Open-Source Models Reliable Research Assistants for Mathematicians</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50784883&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50784883&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 16:04:41 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>Published on hy.tencent.ai (discussed on Hacker News) published &quot;Making Open-Source Models Reliable Research Assistants for Mathematicians&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around Making Open-Source Models Reliable Research Assistants for Mathematicians. — Upstream (Hacker News): https://hy.tencent.ai/research/hymath?langVersion=en</description>
     </item>
     <item>
       <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
@@ -57,20 +57,20 @@
       <description>What&apos;s Changed * renderers: advertise only Qwen4&apos;s reasoning effort levels by @dhiltgen in https://github.com/ollama/ollama/pull/20178 * inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/20127 * mlxrunner: persist inactive conversation caches by @dhiltgen in. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (ollama Release): https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</description>
     </item>
     <item>
-      <title>vLLM v0.35.0rc1</title>
-      <link>https://cortex-radar.github.io/?orb=ghrel-vllm-ubcom2008Repository599547518v0350rc1&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-vllm-ubcom2008Repository599547518v0350rc1&amp;lens=2</guid>
-      <pubDate>Fri, 04 Dec 2026 17:25:36 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>[Dependency] Bump flashinfer-python to 0.7.6.post1 to restore SM90 AO. Addresses practical workflow friction around vLLM v0.35.0rc1. — Upstream (vLLM Release): https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1</description>
-    </item>
-    <item>
       <title>langchain-openai==1.8.7</title>
       <link>https://cortex-radar.github.io/?orb=ghrel-langchain-pository552661142langchain-openai187&amp;lens=2</link>
       <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-langchain-pository552661142langchain-openai187&amp;lens=2</guid>
       <pubDate>Fri, 04 Dec 2026 21:18:43 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
       <description>Changes since langchain-openai==1.8.6 release(openai): 1.8.7 ( #42275 ) fix(openai): bound stream open wait with stream_chunk_timeout ( #42252 ) refactor: cleanups after Python 3.10 removal ( #41860 ). Addresses practical workflow friction around langchain-openai==1.8.7. — Upstream (LangChain Release): https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7</description>
+    </item>
+    <item>
+      <title>Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks!</title>
+      <link>https://cortex-radar.github.io/?orb=x-fx-2128672205282435077&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2128672205282435077&amp;lens=2</guid>
+      <pubDate>Fri, 04 Dec 2026 02:06:17 GMT</pubDate>
+      <category>Economics &amp; FinOps</category>
+      <description>🎉 ⚡ Qwen4-35B-A3B: - A native multimodal team of specialist helpers model (35B total, 3B activated), 1M-token native context. - Enhanced self-directed capabilities for professional tasks, excelling in practical scenarios like long-document analysis, enterprise knowledge bases, and edge deployment. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (X · @Alibaba_Qwen): https://x.com/Alibaba_Qwen/status/2128672205282435077</description>
     </item>
     <item>
       <title>Claude Code v2.1.337</title>
@@ -97,6 +97,30 @@
       <description>Published on latinamericanpost.com (discussed on Hacker News) published &quot;Brazil Sends Google the Bill for YouTube&apos;s Fake AI Doctors&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around Brazil Sends Google the Bill for YouTube&apos;s Fake AI Doctors. — Upstream (Hacker News): https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/</description>
     </item>
     <item>
+      <title>Show HN: Opsh – A terminal AI assistant for Linux servers over SSH</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50785564&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50785564&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 17:20:26 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>A terminal AI assistant for Linux servers. Describe a task, choose the hosts it may touch, review the plan, and watch it run over SSH. Addresses practical workflow friction around Show HN: Opsh – A terminal AI assistant for Linux servers over SSH. — Upstream (Hacker News): https://opsh.dev/</description>
+    </item>
+    <item>
+      <title>&quot;I know better than you&quot;: Evaluating silent instruction overrides</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50778581&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50778581&amp;lens=2</guid>
+      <pubDate>Sat, 05 Dec 2026 22:28:18 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>When a business user gives a language model a lawful, clear work order drafting negotiated payment terms, writing an HR policy, or updating an internal software connections the model should either write what was requested or clearly separate any suggested changes from the main draft. We ran 2,175 live software connections evaluations across 145 enterprise prompts, 12 business areas, and 15 closed-weight and open-source models to measure how often models silently weaken or alter a user&apos;s instructions without flagging the change. — Upstream (Hacker News): https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</description>
+    </item>
+    <item>
+      <title>I use those examples to show that current AI is very limited in its ability to apprehend the…</title>
+      <link>https://cortex-radar.github.io/?orb=x-fx-2129600431139565704&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2129600431139565704&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 15:34:43 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>So limited that even the simplest everyday tasks are out of reach of current AI. Stephen Hawking had an unusually powerful mental model of reality that allowed him to intuit physical laws without actually writing down the mathematics. Shapes vendor governance, funding expectations, or enterprise buying decisions around I use those examples to show that current AI is very limited in its ability to apprehend the real. rather than shipping a software tool. — Upstream (X · @ylecun): https://x.com/ylecun/status/2129600431139565704</description>
+    </item>
+    <item>
       <title>Time to Replace the Managers with AI?</title>
       <link>https://cortex-radar.github.io/?orb=hn-50780803&amp;lens=2</link>
       <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50780803&amp;lens=2</guid>
@@ -113,14 +137,6 @@
       <description>OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o. Heads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. Addresses auditability, policy enforcement, and data-boundary risks before automated workflows touch regulated systems. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d</description>
     </item>
     <item>
-      <title>Six Experts on Reclaiming AI for the Public Good</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50780151&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50780151&amp;lens=2</guid>
-      <pubDate>Sun, 06 Dec 2026 02:04:16 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Published on thereader.mitpress.mit.edu (discussed on Hacker News) published &quot;Six Experts on Reclaiming AI for the Public Good&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around Six Experts on Reclaiming AI for the Public Good. — Upstream (Hacker News): https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/</description>
-    </item>
-    <item>
       <title>Ask HN: Are PRs still the right way to review AI written code?</title>
       <link>https://cortex-radar.github.io/?orb=hn-50780860&amp;lens=2</link>
       <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50780860&amp;lens=2</guid>
@@ -129,12 +145,12 @@
       <description>Hacker News Engineering Community published &quot;Ask HN: Are PRs still the right way to review AI written code?&quot;. Open the linked third-party source above for the full upstream breakdown. They assume the person who opened it wrote the code and understands it, but that isn&apos;t always true anymore! — Upstream (Hacker News): https://news.ycombinator.com/item?id=50780860</description>
     </item>
     <item>
-      <title>&quot;I know better than you&quot;: Evaluating silent instruction overrides</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50778581&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50778581&amp;lens=2</guid>
-      <pubDate>Sat, 05 Dec 2026 22:28:18 GMT</pubDate>
-      <category>Releases &amp; Frontier</category>
-      <description>When a business user gives a language model a lawful, clear work order drafting negotiated payment terms, writing an HR policy, or updating an internal software connections the model should either write what was requested or clearly separate any suggested changes from the main draft. We ran 2,175 live software connections evaluations across 145 enterprise prompts, 12 business areas, and 15 closed-weight and open-source models to measure how often models silently weaken or alter a user&apos;s instructions without flagging the change. — Upstream (Hacker News): https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</description>
+      <title>Six Experts on Reclaiming AI for the Public Good</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50780151&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50780151&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 02:04:16 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>Published on thereader.mitpress.mit.edu (discussed on Hacker News) published &quot;Six Experts on Reclaiming AI for the Public Good&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around Six Experts on Reclaiming AI for the Public Good. — Upstream (Hacker News): https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/</description>
     </item>
     <item>
       <title>There were two separate AI discoveries announced this week, the lattice one that was overhyped…</title>
@@ -145,68 +161,52 @@
       <description>There were two separate AI discoveries announced this week, the lattice one that was overhyped &amp; &quot;weaknesses in some of the cryptography that protects the internet&quot; that caused the US government announcement The recommendation is to move migration to post-quantum cryptography in months, not years. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n3wviv6m6c2d</description>
     </item>
     <item>
-      <title>Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv</title>
-      <link>https://cortex-radar.github.io/?orb=vip-swyx-01a248d3-1efc-74ce-a997-6bbad7e2a971&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-swyx-01a248d3-1efc-74ce-a997-6bbad7e2a971&amp;lens=2</guid>
-      <pubDate>Sun, 06 Dec 2026 05:37:01 GMT</pubDate>
-      <category>Science &amp; Research</category>
-      <description>Which AI papers from 2026 are worth reading in full? Pick a topic like agent memory or high-speed computer chips kernels, filter for short PDFs, or compare the most cited papers with the ones people discussed most on X. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Swyx · Latent Space): https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/</description>
-    </item>
-    <item>
-      <title>Cognition (Devin) raises $3B+ at a $78B valuation, its third round this year</title>
-      <link>https://cortex-radar.github.io/?orb=rd-street-1ye30a4&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1ye30a4&amp;lens=2</guid>
-      <pubDate>Sun, 06 Dec 2026 06:17:29 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Bloomberg reported on Thursday (Dec 3) that Cognition raised more than $3B at a $78B valuation. * Annual revenue run rate went from $900M in September to more than $1.4B, per the report. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Cognition (Devin) raises $3B+ at a $78B valuation, its third round this year&quot; rather than shipping a software tool. — Upstream (r/ChatGPTCoding): https://www.reddit.com/r/ChatGPTCoding/comments/1ye30a4/cognition_devin_raises_3b_at_a_78b_valuation_its/</description>
-    </item>
-    <item>
-      <title>American Friendly Fire Believed Responsible for Downed F-16 Near Iran</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50777633&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50777633&amp;lens=2</guid>
-      <pubDate>Sat, 05 Dec 2026 20:43:13 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>4 is believed to be the result of friendly fire from another American fighter aircraft. Addresses practical workflow friction around American Friendly Fire Believed Responsible for Downed F-16 Near Iran. — Upstream (Hacker News): https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/</description>
-    </item>
-    <item>
-      <title>Vagueposting Is Fueling Encryption Panic</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50776154&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50776154&amp;lens=2</guid>
-      <pubDate>Sat, 05 Dec 2026 18:11:54 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not). Addresses practical workflow friction around Vagueposting Is Fueling Encryption Panic. — Upstream (Hacker News): https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/</description>
-    </item>
-    <item>
-      <title>AI is to academic research what the tractor was to farming</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50776770&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50776770&amp;lens=2</guid>
-      <pubDate>Sat, 05 Dec 2026 19:11:37 GMT</pubDate>
+      <title>Effective Altruism Is Too Tied to the AI Industry to Stop It</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50780267&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50780267&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 02:26:00 GMT</pubDate>
       <category>Governance &amp; Security</category>
-      <description>Published on lemire.me (discussed on Hacker News) published &quot;AI is to academic research what the tractor was to farming&quot;. Open the linked third-party source above for the full upstream breakdown. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;AI is to academic research what the tractor was to farming&quot; rather than shipping a software tool. — Upstream (Hacker News): https://lemire.me/blog/2026/12/05/smaller-teams-will-win/</description>
+      <description>Connor Williams, Nov 19, 2026 — The movement has grown too close to AI companies and too open to handing the future to AI. In theory, the movement is dedicated to reducing AI risks and ensuring that humanity survives the arrival of intelligent machines. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Effective Altruism Is Too Tied to the AI Industry to Stop It&quot; rather than shipping a software tool. — Upstream (Hacker News): https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it</description>
     </item>
     <item>
-      <title>Collection of AI-checked math and CS formalizations in Lean 4</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50776430&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50776430&amp;lens=2</guid>
-      <pubDate>Sat, 05 Dec 2026 18:38:28 GMT</pubDate>
-      <category>Science &amp; Research</category>
-      <description>GitHub - google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4 · GitHub You switched accounts on another tab or window. We are sharing these AI-generated formalizations and PaperLib to reduce that burden. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Hacker News): https://github.com/google-deepmind/formal-papers</description>
+      <title>google AI Overview lists several meanings of RSI but not recursive self-improvement</title>
+      <link>https://cortex-radar.github.io/?orb=rd-street-1yejltd&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1yejltd&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 20:17:42 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>Active engineering thread in r/singularity (1 upvotes, 0 comments): google AI Overview lists several meanings of RSI but not recursive self-improvement. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;google AI Overview lists several meanings of RSI but not recursive self-improvement&quot; rather than shipping a software tool. — Upstream (r/singularity): https://www.reddit.com/r/singularity/comments/1yejltd/google_ai_overview_lists_several_meanings_of_rsi/</description>
     </item>
     <item>
-      <title>shelf: bash + SKILL.md is all you need. im testing one idea where in Linux specifically if you…</title>
-      <link>https://cortex-radar.github.io/?orb=rd-street-1ye8ag4&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1ye8ag4&amp;lens=2</guid>
-      <pubDate>Sun, 06 Dec 2026 11:48:38 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>this is agent harness which exists on your server listens to telegram and does all the things you would want agent harness to do. remainders is a skill.md, cron job is a skill.md, heartbeat is also skill.md. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (r/LocalLLaMA): https://www.reddit.com/r/LocalLLaMA/comments/1ye8ag4/shelf_bash_skillmd_is_all_you_need_im_testing_one/</description>
+      <title>3D Astrology chart with transits, aspects, future dates projection as an &quot;upward&quot; spiral, and…</title>
+      <link>https://cortex-radar.github.io/?orb=rd-street-1yejo89&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1yejo89&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 20:20:37 GMT</pubDate>
+      <category>Innovation &amp; ROI</category>
+      <description>\*\*Claude built a 3D astrology chart explorer with Claude Code, without me writing any code myself (free, open source)\*\* I don&apos;t code. \*\*How Claude Code did it (the actual workflow)\*\* 1. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (r/ClaudeAI): https://www.reddit.com/r/ClaudeAI/comments/1yejo89/3d_astrology_chart_with_transits_aspects_future/</description>
     </item>
     <item>
-      <title>Let every Transformer layer reach states at all depths (Paper + Video)</title>
-      <link>https://cortex-radar.github.io/?orb=rd-street-1ye7vwv&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1ye7vwv&amp;lens=2</guid>
-      <pubDate>Sun, 06 Dec 2026 11:22:46 GMT</pubDate>
-      <category>Economics &amp; FinOps</category>
-      <description>In a standard Transformer, each layer only reads the short-term working notes cache from its own depth. To keep parallel training &amp; prefill, we proposed cyclic iteration, which matches token-by-token quality in 4 parallel passes, compared to 53 for the Jacobi method used in prior works (12.5x faster at matched quality). Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Let every Transformer layer reach states at all depths (Paper + Video)&quot; rather than shipping a software tool. — Upstream (r/LocalLLaMA): https://www.reddit.com/r/LocalLLaMA/comments/1ye7vwv/let_every_transformer_layer_reach_states_at_all/</description>
+      <title>Quantum Morph Laboratory v0.8.0: Running 14B AI assistants at 1.75 Bits per Parameter and 24B…</title>
+      <link>https://cortex-radar.github.io/?orb=rd-street-1yejbze&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1yejbze&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 20:06:03 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>Update: Running a 14B model at 1.75 bits per parameter and a 24B model fully on an 8GB laptop high-speed computer chips using my experimental Rust live answering work engine Hey everyone! I&apos;m back with a fairly substantial update to my independent AI assistants compression research project, Quantum Morph Laboratory. — Upstream (r/ollama): https://www.reddit.com/r/ollama/comments/1yejbze/project_update_quantum_morph_laboratory_v080/</description>
+    </item>
+    <item>
+      <title>My friend (12) and I (13) built Smills in Rust - an open-source AI workspace with multi-agent coding (/subagent &amp; /flock) and a local API server for Claude Code &amp; OpenCode :)</title>
+      <link>https://cortex-radar.github.io/?orb=rd-street-1yejkq3&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1yejkq3&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 20:16:21 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>r/ChatGPTCoding Engineering Community published My friend (12) and I (13) built Smills in Rust - an open-source AI workspace with multi-agent coding (/subagent &amp; /flock) and a local software connections server for Claude Code &amp; OpenCode :). Open the linked third-party source above for the full upstream breakdown. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (r/ChatGPTCoding): https://www.reddit.com/r/ChatGPTCoding/comments/1yejkq3/my_friend_12_and_i_13_built_smills_in_rust_an/</description>
+    </item>
+    <item>
+      <title>3.5 years of AI progress</title>
+      <link>https://cortex-radar.github.io/?orb=rd-street-1yej4ij&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=rd-street-1yej4ij&amp;lens=2</guid>
+      <pubDate>Sun, 06 Dec 2026 19:57:56 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>Active engineering thread in r/singularity (1 upvotes, 0 comments): 3.5 years of AI progress. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;3.5 years of AI progress&quot; rather than shipping a software tool. — Upstream (r/singularity): https://www.reddit.com/r/singularity/comments/1yej4ij/35_years_of_ai_progress/</description>
     </item>
   </channel>
 </rss>
