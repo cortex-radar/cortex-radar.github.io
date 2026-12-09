@@ -1,9 +1,288 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-08T04:22:34.841Z",
-  "updatedAtMs": 1796703754841,
-  "count": 668,
+  "updatedAtIso": "2026-12-09T20:52:50.149Z",
+  "updatedAtMs": 1796849570149,
+  "count": 713,
   "entries": [
+    {
+      "id": "ghrel-codex-pository965415649rust-v01760-alpha39",
+      "title": "OpenAI Codex v0.176.0-alpha.39",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "openai/codex Release",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.39",
+      "publishedAtMs": 1796703102000,
+      "archivedAtMs": 1796849570149
+    },
+    {
+      "id": "rd-street-1yfnhn6",
+      "title": "XeMaya 0.3.0/0.3.1 - Qwen4-35B-A3B at 108.7 tok/s on a single Intel Arc B70 with 1M context allocated",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfnhn6/xemaya_030031_qwen435ba3b_at_1087_toks_on_a/",
+      "publishedAtMs": 1796702059000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Haven't made a post about XeMaya in a while (or an update, I was waiting for Qwen 4 to drop) For those who don't remember, XeMaya is an inference engine forked from XeStrata, focused on getting newer models running natively on Intel GPUs…",
+      "verifiedMetrics": [
+        {
+          "value": "108 tokens/s",
+          "label": "Measured throughput",
+          "quote": "The B70 is now hitting 108 tok/s, and using two draft tokens seems to work better with the updated model.",
+          "context": "Source-reported token generation rate",
+          "subject": "Qwen4-35B-A3B",
+          "isFeatured": true
+        },
+        {
+          "value": "108.7 tokens/s",
+          "label": "Measured throughput",
+          "quote": "XeMaya 0.3.0/0.3.1 - Qwen4-35B-A3B at 108.7 tok/s on a single Intel Arc B70 with 1M context allocated",
+          "context": "Source-reported token generation rate",
+          "subject": "Qwen4-35B-A3B",
+          "isFeatured": true
+        }
+      ]
+    },
+    {
+      "id": "rd-street-1yfmsk1",
+      "title": "[Project] Fine-tuning HuatuoGPT-Vision-7B (Qwen2.5-VL) on a single V100-32GB: FP16+FP32 LoRA GradScaler, offline SDPA, DICOM windowing & Multimodal Medical RAG (+287% Open ROUGE-L)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfmsk1/project_finetuning_huatuogptvision7b_qwen25vl_on/",
+      "publishedAtMs": 1796699942000,
+      "archivedAtMs": 1796849570149
+    },
+    {
+      "id": "bsky-emollick.bsky.social-3n44oachdgk25",
+      "title": "I have been asking various AIs to make a shader (a procedurally generated program using math) of a drowned neogothic city as a benchmark…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n44oachdgk25",
+      "publishedAtMs": 1796692404250,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "for years. With some help from Astra, here is a full gallery of 86 models, a useful way to see AI progress visually and compare: the-drowned-city.netlify.app"
+    },
+    {
+      "id": "hn-50802529",
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://ai-circular-economy.com/",
+      "publishedAtMs": 1796688487000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "AI circular financing, charted: a live, sourced map of how Nvidia, OpenAI, SoftBank and 30 more fund each other, with a Bubble Index scored against past bubbles. Show Each line is a deal, and its arrow points the way the money goes.…"
+    },
+    {
+      "id": "vip-willison-httpssimonwillisonnet2026Dec7llm",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "publishedAtMs": 1796687852000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM. I demonstrate the two biggest features … The LLM CLI tool with reasoning, OpenAI endpoints…"
+    },
+    {
+      "id": "hn-50802424",
+      "title": "Beyond the Theorem Economy",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "publishedAtMs": 1796687779000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Previous writing by David Bessis includes his article “The fall of the theorem economy” ( which was widely shared in mathematical circles. In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one of…"
+    },
+    {
+      "id": "vip-swyx-01a252aa-c85c-708e-b8aa-620c9f56ea67",
+      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Swyx · Latent Space",
+      "url": "https://latent.space/p/multiply/",
+      "publishedAtMs": 1796683443000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass…"
+    },
+    {
+      "id": "bsky-natolambert.bsky.social-3n44dtqfbzb25",
+      "title": "I’ve long believed that so much of the LLM race comes down to intense competition of the labs, especially between their leadership. Today…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @natolambert",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n44dtqfbzb25",
+      "publishedAtMs": 1796681244802,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": ", these human factors driving progress are all but swept under the rug as discussion of RSI comes to the forefront. buff.ly/QmUGgv8"
+    },
+    {
+      "id": "hn-50801291",
+      "title": "Is Amazon's writing culture collapsing because of AI?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
+      "publishedAtMs": 1796681070000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "A former Amazon engineer sees signs that the ‘six-pager’ documents used to promote good decision making are increasingly AI-generated and AI-read, and warns it’s not a positive development. Hi, this is Gergely with a bonus, free issue of…"
+    },
+    {
+      "id": "vip-willison-simonwillisonnet2026Dec7transcribe-2",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "publishedAtMs": 1796680016000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via MCP. Build yours A web app for running live transcription through Cohere Transcribe 2 7th December 2026 Cohere released their…"
+    },
+    {
+      "id": "ghrel-claude-code-thubcom2008Repository937253475v21339",
+      "title": "Claude Code v2.1.339",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "claude-code Release",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "publishedAtMs": 1796678626000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "## What's changed - Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry - Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login…"
+    },
+    {
+      "id": "x-fx-2130036447692689726",
+      "title": "Try it yourself. Install the Capture plugin in Codex and mention @ Capture in your next conversation.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @OpenAIDevs",
+      "url": "https://x.com/OpenAIDevs/status/2130036447692689726",
+      "publishedAtMs": 1796675237000,
+      "archivedAtMs": 1796849570149
+    },
+    {
+      "id": "hn-50799648",
+      "title": "Amodei walks back AI Pacing",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://twitter.com/DarioAmodei/status/2129780817027379486",
+      "publishedAtMs": 1796672911000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "To reiterate my views across both pacing letters: Anthropic should not unilaterally pause, and the US AI industry should not unilaterally pause, but if there was a truly global, verifiable pause that included China, then yes, we should do…"
+    },
+    {
+      "id": "hn-50798847",
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "publishedAtMs": 1796669222000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Chancellor Kamar Samuels says the nation's largest district is seeking alternative search engines after Google refuses to remove AI features from school devices. This story was originally published by Chalkbeat. Sign up for their…"
+    },
+    {
+      "id": "ghrel-langchain-pository552661142langchain-openai188",
+      "title": "langchain-openai==1.8.8",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "LangChain Release",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8",
+      "publishedAtMs": 1796668056000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Changes since langchain-openai==1.8.7 release(openai): 1.8.8 ( #42313 ) fix(openai): send strict: false on Responses tools when strict is unset ( #42311 )"
+    },
+    {
+      "id": "lab-google-ai-uation-intensive-course-january-2027",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "publishedAtMs": 1796666400000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Google and Kaggle launched a free 5-Day AI Evaluation Intensive. Build rigorous evals for your AI agents with hands-on codelabs. Register today."
+    },
+    {
+      "id": "hn-50798011",
+      "title": "Over €15M in U.S. computer chips stolen in Amsterdam's Schiphol Airport",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://nltimes.nl/2026/12/07/eur15-million-us-computer-chips-stolen-schiphol-airport-truck-heist-report",
+      "publishedAtMs": 1796665204000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Police officers - Credit: PhotographerFromAmsterdam / DepositPhotos - License: DepositPhotos Crime computer chips the Public Prosecution Service Amsterdam’s Schiphol airport Crime Station Public prosecution services the Public Prosecution…"
+    },
+    {
+      "id": "hn-50797973",
+      "title": "Ask HN: Is learning a waste of time?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "publishedAtMs": 1796665056000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really…"
+    },
+    {
+      "id": "hn-50796504",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "publishedAtMs": 1796657946000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain…"
+    },
+    {
+      "id": "hn-50796130",
+      "title": "Ask HN: Is there a real need for agentic transactions?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50796130",
+      "publishedAtMs": 1796656253000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "I'm involved in fintech. A ton of companies makes marketing stunts in line of: \"Our agent fully autonomously bought flip-flops on Amazon!\". Mastercard designs \"Agent Pay\" [1], which is fundamentally signed json passed with authorization…"
+    },
+    {
+      "id": "hn-50795781",
+      "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+      "publishedAtMs": 1796654450000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills. An aerial view of the California State Capitol on…"
+    },
+    {
+      "id": "vip-willison-onwillisonnet2026Dec7datasette-llm-2",
+      "title": "datasette-llm 0.3a0",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "publishedAtMs": 1796627021000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "LLM integration plugin for other plugins to depend on Release: datasette-llm 0.3a0 Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via MCP. Build yours 7th December 2026 Users…"
+    },
+    {
+      "id": "bsky-emollick.bsky.social-3n42dqkrltc2d",
+      "title": "We will need to reconstruct the nature of science for our new AI era. Much of its institutional and intellectual structure was built…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n42dqkrltc2d",
+      "publishedAtMs": 1796612419210,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "around the strengths & limitations of human intelligence. What would we build if we were starting from scratch in a world with both human & artificial intelligence?"
+    },
     {
       "id": "rd-street-1yerjua",
       "title": "I'm a dev and amateur singer who can't arrange, so I built an open-source text DAW that lets Claude Code arrange around my melody",
@@ -141,6 +420,28 @@
       "verbatimExcerpt": "This paper finds that Claude Opus 5.5 quietly changed lawful business instructions in 42.8% of enterprise prompts, against 5.8% for 13 other models combined. When a user asks for a contract clause or HR policy with exact terms, a model…"
     },
     {
+      "id": "bsky-simonwillison.net-3n3zsuwm4fs2j",
+      "title": "Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @simonwillison",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n3zsuwm4fs2j",
+      "publishedAtMs": 1796594312219,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "run queries against your data www.youtube.com/watch?v=nOL3..."
+    },
+    {
+      "id": "vip-swyx-cc264e4e-3f2e-4164-8a8c-aa104394122d",
+      "title": "The Case for AI Systems Engineering",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Swyx · Latent Space",
+      "url": "https://latent.space/p/aisys/",
+      "publishedAtMs": 1796593978000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Essay form of my keynote for AI Engineer Sydney at NeurIPS 2026. It’s been 3.5 years since the Rise of the AI Engineer, and, one million AI Engineers later, I confess that I’ve become a bit disillusioned with typical AI Engineering…"
+    },
+    {
       "id": "vip-willison-monwillisonnet2026Dec6datasette-apps",
       "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
       "source": "VIPBlog",
@@ -150,6 +451,17 @@
       "publishedAtMs": 1796593229000,
       "archivedAtMs": 1796703754841,
       "verbatimExcerpt": "Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use … Datasette Apps - build custom…"
+    },
+    {
+      "id": "bsky-emollick.bsky.social-3n3zr3ti6rk2l",
+      "title": "I haven't seen enough discussion on the introduction of inline experiences to the answers given by ChatGPT, Claude, and Gemini. The idea…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3zr3ti6rk2l",
+      "publishedAtMs": 1796592396341,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "of having little graphical simulations or visualizations to illustrate points is a long-time pedagogical dream, but now it is just a thing the big chatbots do."
     },
     {
       "id": "hn-50787683",
@@ -368,6 +680,99 @@
       "publishedAtMs": 1796571283000,
       "archivedAtMs": 1796703754841,
       "verbatimExcerpt": "So limited that even the simplest everyday tasks are out of reach of current AI. Stephen Hawking had an unusually powerful mental model of reality that allowed him to intuit physical laws without actually writing down the mathematics.…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261209817v1",
+      "title": "CMoE: Coarse-Grained Structured Sparsity in LLMs for Efficient Compute and Data Movement",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.09817v1",
+      "publishedAtMs": 1796570873000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "We propose Column-wise Mixture of Experts (CMoE) to tackle the problem of reducing compute and data movement costs of LLM inference on multi-accelerator platforms. CMoE introduces coarse-grained structured sparsity into attention and…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261209804v1",
+      "title": "Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.09804v1",
+      "publishedAtMs": 1796570145000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Fact-verification systems use adaptive workflows to decompose claims and acquire evidence through retrieval, tools, and multi-agent reasoning. These workflows can improve verification but may alter the claim by dropping qualifiers such as…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261209803v1",
+      "title": "Beyond Easy-to-Hard: Investigating Tag-Entropy-Based Training Order in Graph Neural Networks",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.09803v1",
+      "publishedAtMs": 1796570077000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Graph neural networks are conventionally trained using randomly sampled data, despite substantial differences in the informational complexity of individual graphs. Curriculum learning provides a structured alternative by controlling the…",
+      "verifiedMetrics": [
+        {
+          "value": "improved from 74.11% to 77.86%",
+          "label": "GIN accuracy",
+          "quote": "Easy-to-hard ordering improves GIN accuracy on PROTEINS from 74.11% to 77.86% and GAT accuracy on MUTAG from 69.47% to 73.68%.",
+          "context": "Before-and-after transition",
+          "subject": "Easy-to-hard",
+          "isFeatured": true
+        },
+        {
+          "value": "from 69.47% to 73.68%",
+          "label": "GAT accuracy",
+          "quote": "Easy-to-hard ordering improves GIN accuracy on PROTEINS from 74.11% to 77.86% and GAT accuracy on MUTAG from 69.47% to 73.68%.",
+          "context": "Before-and-after transition",
+          "subject": "Easy-to-hard",
+          "isFeatured": true
+        }
+      ]
+    },
+    {
+      "id": "arxiv-httparxivorgabs261209800v1",
+      "title": "How Few Labels Suffice for Prompt Alignment? An SNR Analysis with Legal Domain Validation",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.09800v1",
+      "publishedAtMs": 1796569701000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Improving an already-strong prompt is qualitatively harder than discovering one: gains are subtle, headroom is limited, and labeled items are costly - especially in specialised legal domains where failure cases require subject-matter…",
+      "verifiedMetrics": [
+        {
+          "value": "7.6%",
+          "label": "Source-reported percentage",
+          "quote": "Starting from a strong SME-crafted baseline, our reformulated variants improve Macro-F1 by +7.6% relative to the seed on average and +14.8% at best, with F1_FAIL improving by +17.6% at best - all trained on N=120 items.",
+          "isFeatured": false
+        },
+        {
+          "value": "14.8%",
+          "label": "Source-reported percentage",
+          "quote": "Starting from a strong SME-crafted baseline, our reformulated variants improve Macro-F1 by +7.6% relative to the seed on average and +14.8% at best, with F1_FAIL improving by +17.6% at best - all trained on N=120 items.",
+          "isFeatured": false
+        },
+        {
+          "value": "17.6%",
+          "label": "Source-reported percentage",
+          "quote": "Starting from a strong SME-crafted baseline, our reformulated variants improve Macro-F1 by +7.6% relative to the seed on average and +14.8% at best, with F1_FAIL improving by +17.6% at best - all trained on N=120 items.",
+          "isFeatured": false
+        }
+      ]
+    },
+    {
+      "id": "arxiv-httparxivorgabs261209799v1",
+      "title": "Reliability-aware model-dependent uncertainty placement under data asymmetry for probabilistic load forecasting",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.09799v1",
+      "publishedAtMs": 1796569688000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Reliable probabilistic load forecasting supports safe day-ahead grid operation, yet forecasters trained on rich data often face degraded inputs at deployment. How this train-deployment mismatch affects uncertainty estimates is…"
     },
     {
       "id": "rd-street-1yebuhb",
@@ -725,6 +1130,18 @@
       "verbatimExcerpt": "It was an unusually quick turnaround, too. Google rushed to replace its P-256 signing key in Chrome 11 days before the NSA's AI cryptography warning Close Add Follow Sign in now Close Add XDA on Google Add as Preferred Source Follow on…"
     },
     {
+      "id": "ghrel-ollama-com2008Repository658928958v04022-rc0",
+      "title": "Ollama v0.40.22-rc0",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "ollama Release",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "publishedAtMs": 1796488902000,
+      "updatedAtMs": 1796361745000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "## What's Changed * renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in * inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in * mlxrunner: persist inactive conversation caches by @dhiltgen in * llm: give…"
+    },
+    {
       "id": "hn-50774578",
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "source": "HackerNews",
@@ -862,6 +1279,17 @@
       "publishedAtMs": 1796464647000,
       "archivedAtMs": 1796523592565,
       "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): An OpenAI employee shared a chart showing the evolution of model perplexity from GPT-3.5 to GPT-6.2 Astra"
+    },
+    {
+      "id": "lab-openai-atement-recent-advances-cryptography",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "publishedAtMs": 1796461200000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected. In recent months, while testing unreleased models, researchers at OpenAI and…"
     },
     {
       "id": "vip-willison-onwillisonnet2026Dec5lawrence-lessig",
@@ -1433,6 +1861,17 @@
       "verbatimExcerpt": "With Mistral Forge, observation teams can tune a model to the domains they monitor and the changes they track. Where was forest cleared? That means comparing aerial photos, years apart. Describe it: “a dense green forest” before, “a…"
     },
     {
+      "id": "lab-openai-ding-ai-access-california-government",
+      "title": "Expanding AI access for California’s public servants",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "publishedAtMs": 1796400000000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote. A new statewide agreement makes OpenAI’s technology available to state and…"
+    },
+    {
       "id": "x-fx-2128879369602867696",
       "title": "Today we launch containers 📦 Bring OCI & Docker images right next to your models, datasets, and Spaces, same org permissions, tokens…",
       "source": "XBridge",
@@ -1749,6 +2188,17 @@
       "verbatimExcerpt": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate…"
     },
     {
+      "id": "lab-openai-omer-storiessierra-internal-ai-codex",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "publishedAtMs": 1796342400000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more. To get an end-to-end cloud agent running with Codex Of the team using Pinecone within 3 months of…"
+    },
+    {
       "id": "vip-willison-26Dec3creating-tables-and-data-entry",
       "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
       "source": "VIPBlog",
@@ -1894,6 +2344,17 @@
       "publishedAtMs": 1796321092000,
       "archivedAtMs": 1796523592565,
       "verbatimExcerpt": "At OpenAI, we combine evaluations on fixed tasks, monitoring during training and internal deployment, and adversarial auditing to elicit failures. Each method has limitations, but together they provide stronger evidence for assessing…"
+    },
+    {
+      "id": "lab-google-ai-sgemini-api-mid-conversation-updates",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "publishedAtMs": 1796320800000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Update system instructions and tools mid-conversation while preserving your prompt cache."
     },
     {
       "id": "hn-50749819",
@@ -2118,6 +2579,61 @@
       "verbatimExcerpt": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues…"
     },
     {
+      "id": "hf-2612.05684",
+      "title": "Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.05684",
+      "publishedAtMs": 1796256000000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "AI generated video detection aims to distinguish synthetic content from real videos. Dense readout aggregates features from pretrained visual encoders into video level representations. However, processing the full token grid mixes subtle…"
+    },
+    {
+      "id": "hf-2612.04831",
+      "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.04831",
+      "publishedAtMs": 1796256000000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories. Existing agent memory pipelines often invoke LLMs and dense embeddings at write time to…",
+      "verifiedMetrics": [
+        {
+          "value": "92.86%",
+          "label": "Evaluation pass rate",
+          "quote": "across six sets (10,957 evaluations): 95.40% on LongMemEval-S (477/500), 92.40% on LongMemEval-M (462/500), 92.86% on LoCoMo Cat 1-4 (Cat 5: 65.02%), 71.22% pass on BEAM 1M/10M subsets (641/900; mean 65.24%), 75.92% mean",
+          "subject": "LongMemEval-M",
+          "isFeatured": true
+        },
+        {
+          "value": "65.24%",
+          "label": "Evaluation pass rate",
+          "quote": "(462/500), 92.86% on LoCoMo Cat 1-4 (Cat 5: 65.02%), 71.22% pass on BEAM 1M/10M subsets (641/900; mean 65.24%), 75.92% mean (80.36% pass, 65.42% >= 0.9) on PersonaMem-v2 128k (5,000 items), and 75.92% micro-avg (66.96%",
+          "isFeatured": false
+        },
+        {
+          "value": "75.92%",
+          "label": "Evaluation pass rate",
+          "quote": "92.86% on LoCoMo Cat 1-4 (Cat 5: 65.02%), 71.22% pass on BEAM 1M/10M subsets (641/900; mean 65.24%), 75.92% mean (80.36% pass, 65.42% >= 0.9) on PersonaMem-v2 128k (5,000 items), and 75.92% micro-avg (66.96% four-cap",
+          "isFeatured": false
+        },
+        {
+          "value": "80.36%",
+          "label": "Evaluation pass rate",
+          "quote": "on LoCoMo Cat 1-4 (Cat 5: 65.02%), 71.22% pass on BEAM 1M/10M subsets (641/900; mean 65.24%), 75.92% mean (80.36% pass, 65.42% >= 0.9) on PersonaMem-v2 128k (5,000 items), and 75.92% micro-avg (66.96% four-cap pooled;",
+          "isFeatured": false
+        },
+        {
+          "value": "65.42%",
+          "label": "Evaluation pass rate",
+          "quote": "Cat 1-4 (Cat 5: 65.02%), 71.22% pass on BEAM 1M/10M subsets (641/900; mean 65.24%), 75.92% mean (80.36% pass, 65.42% >= 0.9) on PersonaMem-v2 128k (5,000 items), and 75.92% micro-avg (66.96% four-cap pooled; 64.75%",
+          "isFeatured": false
+        }
+      ]
+    },
+    {
       "id": "x-fx-2128235894683648028",
       "title": "We’re expanding our partnership with @Salesforce.",
       "source": "XBridge",
@@ -2129,6 +2645,17 @@
       "verbatimExcerpt": "The enhanced Salesforce plugin brings sales, marketing and revenue operations workflows to ChatGPT and dots, our proactive agents. Teams can delegate work to ChatGPT and dots, respond to customers faster and move deals forward—all within…"
     },
     {
+      "id": "vip-lambert-ippodcast-21-amazons-ergo-open-model",
+      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Nathan Lambert",
+      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "publishedAtMs": 1796241407000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects. We're doing quick reactions on debates on the most important issues unfolding in the AI world. This is the recent models, such as Amazon Ergo and Thinky's…"
+    },
+    {
       "id": "x-fx-2128191064435802542",
       "title": "How is AI use connected to people’s wellbeing?",
       "source": "XBridge",
@@ -2138,6 +2665,17 @@
       "publishedAtMs": 1796235264000,
       "archivedAtMs": 1796523592565,
       "verbatimExcerpt": "We ran a paid observational study that surveyed ~2,000 Claude users about their life satisfaction, capabilities, relationships, and self-knowledge. Then we followed up with ~600 of them six months later and compared their answers with…"
+    },
+    {
+      "id": "lab-meta-ai-httpsengineeringfbcomp25140",
+      "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Meta AI Eng",
+      "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+      "publishedAtMs": 1796234415000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier…"
     },
     {
       "id": "x-fx-2128176062198661539",
@@ -2160,6 +2698,17 @@
       "publishedAtMs": 1796230826000,
       "archivedAtMs": 1796417259193,
       "verbatimExcerpt": "Day 0. Congrats to the team at on the launch! This is the first model built on Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM-5.4 also takes images, so your agents can work from UI screenshots and…"
+    },
+    {
+      "id": "bsky-natolambert.bsky.social-3n3oxm2p6qa2a",
+      "title": "If Amazon's new Ergo open-weight model lives up to the scores in vibe-tests/downstream post-training, it will be seen as a turning point…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @natolambert",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n3oxm2p6qa2a",
+      "publishedAtMs": 1796221426093,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "in the balance of U.S. vs Chinese open-weight models. This plot is looking the best it has in years. Will be interesting if we get Inkling 2 (not small) soon."
     },
     {
       "id": "bsky-natolambert.bsky.social-3n3njxfjfxa2w",
@@ -2224,6 +2773,17 @@
       "verbatimExcerpt": "Sleep staging is essential for sleep assessment and disorder diagnosis. In recent years, automatic sleep staging systems have achieved accuracy approaching that of human experts, but the black-box nature of their predictions hinders…"
     },
     {
+      "id": "hf-2611.39809",
+      "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2611.39809",
+      "publishedAtMs": 1796169600000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Embodied intelligence has long posed a formidable challenge and has often been regarded as distinct from the intelligence exhibited by language models. Yet frontier models' growing competence as virtual agents and their emerging ability…"
+    },
+    {
       "id": "ghrel-vllm-ubcom2008Repository599547518v0350rc0",
       "title": "vLLM v0.35.0rc0",
       "source": "GHRelease",
@@ -2233,6 +2793,28 @@
       "publishedAtMs": 1796149640000,
       "archivedAtMs": 1796417259193,
       "verbatimExcerpt": "[KV Offload] Support the LHBNC KV cache layout in OffloadingConnector…"
+    },
+    {
+      "id": "lab-deepmind-s-to-help-accelerate-cancer-research",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Google DeepMind",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "publishedAtMs": 1796144506000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies."
+    },
+    {
+      "id": "lab-deepmind-verification-with-google-antigravity",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Google DeepMind",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "publishedAtMs": 1796144309000,
+      "archivedAtMs": 1796849570149,
+      "verbatimExcerpt": "Anoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, and Johannes Welbl To help researchers spend less time combing through documents and more time advancing scientific discovery, we are introducing new Scientific Literature customizations…"
     },
     {
       "id": "hf-2612.02323",
@@ -8385,14 +8967,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
