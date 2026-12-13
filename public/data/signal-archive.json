@@ -1,9 +1,64 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-12T14:45:59.765Z",
-  "updatedAtMs": 1797086759765,
-  "count": 791,
+  "updatedAtIso": "2026-12-13T05:57:43.278Z",
+  "updatedAtMs": 1797141463278,
+  "count": 806,
   "entries": [
+    {
+      "id": "hn-50863065",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "publishedAtMs": 1797055761000,
+      "archivedAtMs": 1797141463278,
+      "verbatimExcerpt": "When the answer actually requires collecting and analyzing data, more than half of runs quietly filter the data before you see it. I was talking about billing rates with my wife, a therapist. I asked ChatGPT: What is the 95th percentile…"
+    },
+    {
+      "id": "bsky-emollick.bsky.social-3n4h4i7w26s2n",
+      "title": "Same prompt for a twigl shader of a drowned neogothic city, one year apart. Shaders are a test for AIs because they are procedurally…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4h4i7w26s2n",
+      "publishedAtMs": 1797051299792,
+      "archivedAtMs": 1797141463278,
+      "verbatimExcerpt": "generated from underlying math, rather generated images. So the differences are not due to a \"taste\" for gaudiness or simplicity, but a reflection of coding ability."
+    },
+    {
+      "id": "bsky-emollick.bsky.social-3n4gutmdskc2n",
+      "title": "So the Overhang between what the current models can do as of today & how long it will be until that full capability is actually exploited…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n",
+      "publishedAtMs": 1797043091989,
+      "archivedAtMs": 1797141463278,
+      "verbatimExcerpt": "in the economy has to be over a decade right now That is, even if AI development stopped today, there would still be years of massive change in all parts of life"
+    },
+    {
+      "id": "hn-50861666",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://eraofai.org/",
+      "publishedAtMs": 1797039276000,
+      "archivedAtMs": 1797141463278,
+      "verbatimExcerpt": "An open timeline of how artificial intelligence developed since 1700 and what it changed, field by field. Every event cites its sources. Every event cites its sources. People and AI agents propose events; a person reviews each one before…"
+    },
+    {
+      "id": "vip-willison-1adding-graphql-support-to-datasette",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "publishedAtMs": 1797033155000,
+      "archivedAtMs": 1797141463278,
+      "verbatimExcerpt": "The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette … Adding GraphQL support to Datasette, and…"
+    },
     {
       "id": "x-fx-2131527487356285028",
       "title": "Glasses have always felt like one of the most natural ways to experience Gemini - excited to see our intelligent eyewear out in the world.",
@@ -16,6 +71,27 @@
       "verbatimExcerpt": "Congrats to all the teams & partners!! 👓 Quoted: Hands-free help from Gemini, now in a pair of glasses. 👓 Intelligent eyewear, made in partnership with @_GentleMonster_, @WarbyParker, and @SamsungMobile, starts hitting shelves today. A…"
     },
     {
+      "id": "hn-50860283",
+      "title": "AI is about to bestow income inequality we've never seen before",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "publishedAtMs": 1797028600000,
+      "archivedAtMs": 1797141463278
+    },
+    {
+      "id": "vip-willison-imonwillisonnet2026Dec11gpt-63-astra",
+      "title": "GPT-6.3 Astra",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "publishedAtMs": 1797028241000,
+      "archivedAtMs": 1797141463278,
+      "verbatimExcerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable…"
+    },
+    {
       "id": "x-fx-2131497492093288662",
       "title": "Build with audio understanding in GPT-6.3 Astra: Build with video understanding in GPT-6.3 Astra",
       "source": "XBridge",
@@ -24,6 +100,38 @@
       "url": "https://x.com/OpenAIDevs/status/2131497492093288662",
       "publishedAtMs": 1797023578000,
       "archivedAtMs": 1797086759765
+    },
+    {
+      "id": "hn-50859326",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "publishedAtMs": 1797023571000,
+      "archivedAtMs": 1797141463278,
+      "verbatimExcerpt": "OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task Below 272K input tokens, GPT-6.3 Astra is priced at $8/$40, same as GPT-6.2 Astra. GPT-6.3…"
+    },
+    {
+      "id": "hn-50859293",
+      "title": "Maryland declares emergency over cyberattacks targeting government agencies",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292",
+      "publishedAtMs": 1797023415000,
+      "archivedAtMs": 1797141463278
+    },
+    {
+      "id": "hn-50858149",
+      "title": "Google raises Gemini 4 prices by 25%",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "publishedAtMs": 1797018144000,
+      "archivedAtMs": 1797141463278,
+      "verbatimExcerpt": "Keep track of updates to the Gemini API"
     },
     {
       "id": "x-fx-2131471538729955377",
@@ -46,6 +154,27 @@
       "publishedAtMs": 1797010811000,
       "archivedAtMs": 1797086759765,
       "verbatimExcerpt": "Your data should stay yours. The AI you run on it should be open. That's why Ollama is supporting the Interoperable Context letter."
+    },
+    {
+      "id": "hn-50855668",
+      "title": "The Warning Signs Flashing Red About America's Unprecedented Bet on AI",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b",
+      "publishedAtMs": 1797008058000,
+      "archivedAtMs": 1797141463278
+    },
+    {
+      "id": "hn-50855370",
+      "title": "Tell HN: Stripe closed our account, keeping $226k we added to Global Payouts",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50855370",
+      "publishedAtMs": 1797006879000,
+      "archivedAtMs": 1797141463278,
+      "verbatimExcerpt": "TLDR: We contributed $250k of our own business funds to our Stripe Global Payouts account. Stripe shut our account down and has held the $226k balance for 4+ months. -- As a technical cofounder I've long been a huge fan and advocate of…"
     },
     {
       "id": "hn-50854831",
@@ -100,6 +229,17 @@
       "publishedAtMs": 1796977819000,
       "archivedAtMs": 1797086759765,
       "verbatimExcerpt": "Simon Willison’s Weblog Newsletter 11th December 2026 - Link Blog Unpatched critical vulnerabilities in orjson. Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the…"
+    },
+    {
+      "id": "ghrel-codex-epository965415649rust-v01780-alpha3",
+      "title": "OpenAI Codex v0.178.0-alpha.3",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "openai/codex Release",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3",
+      "publishedAtMs": 1796959187000,
+      "updatedAtMs": 1796959571000,
+      "archivedAtMs": 1797141463278
     },
     {
       "id": "vip-willison-nnet2026Dec10sqlite-utils-migrations",
@@ -195,6 +335,17 @@
       "verbatimExcerpt": "Transcribe Live and ranking #3 for streaming accuracy on @ArtificialAnlys. 🔵 Transcribe 1: Processes audio up to 8 hours, adds timestamps for every word, and support for 93 languages. Plus, it labels up to 8 speakers. Rolling out in the…"
     },
     {
+      "id": "bsky-natolambert.bsky.social-3n4d5qz32qi2b",
+      "title": "Posted this 151 days ago. Feel like I got the timing about right with all the anti-open policy action bubbling up.…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @natolambert",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4d5qz32qi2b",
+      "publishedAtMs": 1796915229048,
+      "archivedAtMs": 1797141463278,
+      "verbatimExcerpt": "www.interconnects.ai/p/6-months-t..."
+    },
+    {
       "id": "vip-swyx-69899305-9f8b-4a02-8bf4-68532de5a93b",
       "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
       "source": "VIPBlog",
@@ -226,6 +377,17 @@
       "publishedAtMs": 1796890441000,
       "archivedAtMs": 1797086759765,
       "verbatimExcerpt": "With Mistral Forge, retailers can tune a model to the products, styles and terminology in their own catalogs. Where do these sunglasses appear in a pile of fashion videos? Show Clipstral a photo of sunglasses. Across seven videos, it…"
+    },
+    {
+      "id": "bsky-simonwillison.net-3n4bay4opkc2b",
+      "title": "I wrote about dbshare.town - @alexgarcia.xyz's new app for sharing SQLite databases built on top of AT Protocol and Bluesky, which stores…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @simonwillison",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4bay4opkc2b",
+      "publishedAtMs": 1796849969813,
+      "archivedAtMs": 1797141463278,
+      "verbatimExcerpt": "the DB files in your PDS and can also support private sharing via the new AT Protocol Spaces mechanism simonwillison.net/2026/Dec/9/d..."
     },
     {
       "id": "rd-street-1yh0l0m",
@@ -9945,14 +10107,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]

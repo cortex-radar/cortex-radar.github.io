@@ -6,31 +6,31 @@
     <atom:link href="https://cortex-radar.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <description>Top 25 momentum-ranked AI breakthroughs synthesized across Analogy, Plain, Builder, R&amp;D, and Dev lenses every 3 hours.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:45:59 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:57:43 GMT</lastBuildDate>
     <ttl>180</ttl>
     <item>
-      <title>Introducing GPT‑6.3 Astra</title>
-      <link>https://cortex-radar.github.io/?orb=lab-openai-naicomindexintroducing-gpt-6-3-astra&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=lab-openai-naicomindexintroducing-gpt-6-3-astra&amp;lens=2</guid>
-      <pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate>
-      <category>Releases &amp; Frontier</category>
-      <description>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. — Upstream (OpenAI News): https://openai.com/index/introducing-gpt-6-3-astra</description>
+      <title>I used the prompt &quot;Make the most AI-slop video you possibly can&quot; against Astra 6.3 Ultra in a…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n4ijrrlntc2q&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n4ijrrlntc2q&amp;lens=2</guid>
+      <pubDate>Sat, 12 Dec 2026 18:25:38 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>I used the prompt &quot;Make the most AI-slop video you possibly can&quot; against Astra 6.3 Ultra in a fresh session in ChatGPT iOS &quot;Work&quot; mode and got this abomination. Addresses practical workflow friction around I used the prompt &quot;Make the most AI-slop video you possibly can&quot; against Astra 6.3 Ultra in a. — Upstream (Bluesky · @simonwillison): https://bsky.app/profile/simonwillison.net/post/3n4ijrrlntc2q</description>
     </item>
     <item>
-      <title>I wrote about dbshare.town - @alexgarcia.xyz&apos;s new app for sharing SQLite databases built on…</title>
-      <link>https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n4bay4opkc2b&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n4bay4opkc2b&amp;lens=2</guid>
-      <pubDate>Wed, 09 Dec 2026 20:59:29 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>I wrote about dbshare.town - @alexgarcia.xyz&apos;s new app for sharing SQLite databases built on top of AT Protocol and Bluesky, which stores the DB files in your PDS and can also support private sharing via the new AT Protocol Spaces mechanism simonwillison.net/2026/Dec/9/d. Shapes vendor governance, funding expectations, or enterprise buying decisions around I wrote about dbshare.town - @alexgarcia.xyz&apos;s new app for sharing SQLite databases built on top of. rather than shipping a software tool. — Upstream (Bluesky · @simonwillison): https://bsky.app/profile/simonwillison.net/post/3n4bay4opkc2b</description>
+      <title>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day…</title>
+      <link>https://cortex-radar.github.io/?orb=vip-willison-isonnet2026Dec12sign-in-with-bluesky&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-willison-isonnet2026Dec12sign-in-with-bluesky&amp;lens=2</guid>
+      <pubDate>Sat, 12 Dec 2026 23:54:53 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to &quot;Sign in with Bluesky&quot;, or any other AT Protocol identity, to your Datasette instance. Unlike … Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. — Upstream (Simon Willison): https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</description>
     </item>
     <item>
-      <title>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</title>
-      <link>https://cortex-radar.github.io/?orb=vip-willison-1adding-graphql-support-to-datasette&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-willison-1adding-graphql-support-to-datasette&amp;lens=2</guid>
-      <pubDate>Fri, 11 Dec 2026 23:52:35 GMT</pubDate>
-      <category>Releases &amp; Frontier</category>
-      <description>The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette … Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) Simon Willison’s Weblog Newsletter 11th December 2026 - Link Blog The latest release of that plugin adds support for Datasette Agent, so. — Upstream (Simon Willison): https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</description>
+      <title>OpenAI Codex v0.178.0-alpha.5 · Alpha</title>
+      <link>https://cortex-radar.github.io/?orb=ghrel-codex-epository965415649rust-v01780-alpha5&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-codex-epository965415649rust-v01780-alpha5&amp;lens=2</guid>
+      <pubDate>Sat, 12 Dec 2026 20:04:12 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>OpenAI Codex v0.178.0-alpha.5 · Alpha was published on GitHub (openai/codex). No release notes extracted — see linked release. No release notes extracted — see linked release — Upstream (openai/codex Release): https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5</description>
     </item>
     <item>
       <title>langchain-openai==1.8.9</title>
@@ -49,52 +49,92 @@
       <description>What&apos;s changed - Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project - Added a warning to claude plugin uninstall and /plugin when a plugin&apos;s saved options or secrets may not have been deleted, with what to do next - Added OTEL_LOG_SYSTEM_PROMPTS, which. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (claude-code Release): https://github.com/anthropics/claude-code/releases/tag/v2.1.346</description>
     </item>
     <item>
-      <title>Search smuggling: AI rigs its research to prove its point</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50863065&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50863065&amp;lens=2</guid>
-      <pubDate>Sat, 12 Dec 2026 06:09:21 GMT</pubDate>
+      <title>OpenAI reportedly sees major revenue slowdown</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50869544&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50869544&amp;lens=2</guid>
+      <pubDate>Sat, 12 Dec 2026 21:00:02 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>When the answer actually requires collecting and analyzing data, more than half of runs quietly filter the data before you see it. I was talking about billing rates with my wife, a therapist. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Hacker News): https://www.danshapiro.com/blog/2026/12/search-smuggling/</description>
+      <description>Published on wsj.com (discussed on Hacker News) published &quot;OpenAI reportedly sees major revenue slowdown&quot;. Open the linked third-party source above for the full upstream breakdown. Explores an unverified claim or open question around &quot;OpenAI reportedly sees major revenue slowdown&quot; — awaiting independent verification. — Upstream (Hacker News): https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98</description>
     </item>
     <item>
-      <title>OpenAI Codex v0.178.0-alpha.3 · Alpha</title>
-      <link>https://cortex-radar.github.io/?orb=ghrel-codex-epository965415649rust-v01780-alpha3&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-codex-epository965415649rust-v01780-alpha3&amp;lens=2</guid>
-      <pubDate>Fri, 11 Dec 2026 03:19:47 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>OpenAI Codex v0.178.0-alpha.3 · Alpha was published on GitHub (openai/codex). No release notes extracted — see linked release. No release notes extracted — see linked release — Upstream (openai/codex Release): https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3</description>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50859326&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50859326&amp;lens=2</guid>
-      <pubDate>Fri, 11 Dec 2026 21:12:51 GMT</pubDate>
-      <category>Economics &amp; FinOps</category>
-      <description>OpenAI&apos;s GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task Below 272K input tokens, GPT-6.3 Astra is priced at $8/$40, same as GPT-6.2 Astra. GPT-6.3 Astra uses tiered pricing, with requests above 272K input tokens priced at $16/$60 (2× input, 1.5× output), applied to the full request ➤ Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still. — Upstream (Hacker News): https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</description>
-    </item>
-    <item>
-      <title>Same prompt for a twigl shader of a drowned neogothic city, one year apart. Shaders are a test…</title>
-      <link>https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n4h4i7w26s2n&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n4h4i7w26s2n&amp;lens=2</guid>
-      <pubDate>Sat, 12 Dec 2026 04:54:59 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Same prompt for a twigl shader of a drowned neogothic city, one year apart. Shaders are a test for AIs because they are procedurally generated from underlying math, rather generated images. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n4h4i7w26s2n</description>
-    </item>
-    <item>
-      <title>There is already a degree of &quot;soft nationalization&quot; occurring, since the only active…</title>
-      <link>https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n4h4mzhbt22n&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n4h4mzhbt22n&amp;lens=2</guid>
-      <pubDate>Sat, 12 Dec 2026 04:57:40 GMT</pubDate>
+      <title>Show HN: Fixing IKEA&apos;s locked air monitor by writing to its sensor&apos;s I²C bus</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50868134&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50868134&amp;lens=2</guid>
+      <pubDate>Sat, 12 Dec 2026 18:35:46 GMT</pubDate>
       <category>Governance &amp; Security</category>
-      <description>There is already a degree of &quot;soft nationalization&quot; occurring, since the only active regulatory power right now for controlling AI is the national security apparatus. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;There is already a degree of &quot;soft nationalizationoccurring, since the only active regulatory. rather than shipping a software tool. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n4h4mzhbt22n</description>
+      <description>GitHub - tuct/alpstuga-esphome: IKEA ALPSTUGA air quality sensor: settable temperature offset and all values over Wi-Fi via ESPHome, with a XIAO ESP32-C3 on the SEN63C I²C bus · GitHub You switched accounts on another tab or window. Dismiss alert {{ message }} Branches Tags Open more actions menu Latest commit History 10 Commits 10 Commits Folders and files Repository files navigation Fix the IKEA ALPSTUGA&apos;s temperature, and get all its values over Wi-Fi. — Upstream (Hacker News): https://github.com/tuct/alpstuga-esphome</description>
     </item>
     <item>
-      <title>So the Overhang between what the current models can do as of today &amp; how long it will be until…</title>
-      <link>https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n4gutmdskc2n&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n4gutmdskc2n&amp;lens=2</guid>
-      <pubDate>Sat, 12 Dec 2026 02:38:11 GMT</pubDate>
+      <title>Given how central the distribution of gains was to the conflicts of earlier industrial…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n4imyllns22m&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n4imyllns22m&amp;lens=2</guid>
+      <pubDate>Sat, 12 Dec 2026 19:23:08 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>Given how central the distribution of gains was to the conflicts of earlier industrial revolutions, I’m surprised we don’t talk more about how the value created by AI will be divided among the AI labs, the companies deploying it &amp; the workers using it &amp; discovering valuable new approaches to work. Addresses practical workflow friction around Given how central the distribution of gains was to the conflicts of earlier industrial. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n4imyllns22m</description>
+    </item>
+    <item>
+      <title>If you want to be able to have safe open models long term we need open models in the near term…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-natolambert.bsky.social-3n4ilgjnriy2m&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-natolambert.bsky.social-3n4ilgjnriy2m&amp;lens=2</guid>
+      <pubDate>Sat, 12 Dec 2026 18:55:08 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>If you want to be able to have safe open models long term we need open models in the near term to do that research. Any ban on open models today ensures more harm from open and closed models later. Addresses practical workflow friction around If you want to be able to have safe open models long term we need open models in the near term. — Upstream (Bluesky · @natolambert): https://bsky.app/profile/natolambert.bsky.social/post/3n4ilgjnriy2m</description>
+    </item>
+    <item>
+      <title>Here is how big the gap in 3D is between GPT-6 and GPT-6.3, just a few months later. I gave…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n4iof36hp22n&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n4iof36hp22n&amp;lens=2</guid>
+      <pubDate>Sat, 12 Dec 2026 19:48:01 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>Here is how big the gap in 3D is between GPT-6 and GPT-6.3, just a few months later. Addresses practical workflow friction around Here is how big the gap in 3D is between GPT-6 and GPT-6.3, just a few months later. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n4iof36hp22n</description>
+    </item>
+    <item>
+      <title>AI has cracked Russia&apos;s doomsday radio, the most famous numbers station</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50869673&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50869673&amp;lens=2</guid>
+      <pubDate>Sat, 12 Dec 2026 21:12:56 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>Russia A listener recorded the message below on 20 November 2023 at 19:40 Moscow time. Press play and each part lights up as it is read, or tap a part to see what it does. Addresses practical workflow friction around AI has cracked Russia&apos;s doomsday radio, the most famous numbers station. — Upstream (Hacker News): https://100toolkit.com/blog/uvb-76/</description>
+    </item>
+    <item>
+      <title>Show HN: No Slop UI</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50865101&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50865101&amp;lens=2</guid>
+      <pubDate>Sat, 12 Dec 2026 12:34:40 GMT</pubDate>
       <category>Governance &amp; Security</category>
-      <description>So the Overhang between what the current models can do as of today &amp; how long it will be until that full capability is actually exploited in the economy has to be over a decade right now That is, even if AI development stopped today, there would still be years of massive change in all parts of life. Addresses auditability, policy enforcement, and data-boundary risks before automated workflows touch regulated systems. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n</description>
+      <description>My frustration with sloppy UIs done by (mostly) by digital helpers I use, but also by myself because I&apos;m anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we&apos;ve built to showcase the capabilities. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Show HN: No Slop UI&quot; rather than shipping a software tool. — Upstream (Hacker News): https://no-slop-ui.dev/</description>
+    </item>
+    <item>
+      <title>Show HN: Hacker News Power Tools</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50867755&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50867755&amp;lens=2</guid>
+      <pubDate>Sat, 12 Dec 2026 17:58:30 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>I built this because its fun and useful. Addresses practical workflow friction around Show HN: Hacker News Power Tools. — Upstream (Hacker News): https://veeragoni.github.io/hackernews-powertools/</description>
+    </item>
+    <item>
+      <title>The mass delusion of RSI: Betting AI progress on hill climbing to local optima</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50870210&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50870210&amp;lens=2</guid>
+      <pubDate>Sat, 12 Dec 2026 22:03:58 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>We are going through a period of mass delusion and some mass hysteria about AI progress; a naive view has taken hold of a sizeable portion of AI researchers because it sounds convincing, or because there are strong economic incentives to promote this view. Addresses practical workflow friction around The mass delusion of RSI: Betting AI progress on hill climbing to local optima. — Upstream (Hacker News): https://twitter.com/kjaved_/status/2131425163702874339</description>
+    </item>
+    <item>
+      <title>AI-powered cyberattacks can be disrupted by Tetris, Breakout</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50868301&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50868301&amp;lens=2</guid>
+      <pubDate>Sat, 12 Dec 2026 18:52:38 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>Published on bleepingcomputer.com (discussed on Hacker News) published &quot;AI-powered cyberattacks can be disrupted by Tetris, Breakout&quot;. Open the linked third-party source above for the full upstream breakdown. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;AI-powered cyberattacks can be disrupted by Tetris, Breakout&quot; rather than shipping a software tool. — Upstream (Hacker News): https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/</description>
+    </item>
+    <item>
+      <title>datasette-auth-atproto 0.1</title>
+      <link>https://cortex-radar.github.io/?orb=vip-willison-onnet2026Dec12datasette-auth-atproto&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-willison-onnet2026Dec12datasette-auth-atproto&amp;lens=2</guid>
+      <pubDate>Sat, 12 Dec 2026 23:35:39 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>Sign into Datasette with your Bluesky/AT Protocol DID Release: datasette-auth-atproto 0.1 Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Simon Willison): https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/</description>
     </item>
     <item>
       <title>One-shot fifteen minute game creation as an AI benchmark</title>
@@ -113,12 +153,12 @@
       <description>Ten days into Advent of Code 2026, a third fewer people have a star on day 1 than at the same hour last year, and the later puzzles have lost even more. Half an hour in, only 3,000 people had both stars, where &quot;last year this would have been 10k&quot;. Advent of Code is a programming puzzle a day each December, with two stars to win on each one. — Upstream (Hacker News): https://blog.peng.ly/advent-of-code-is-shrinking/</description>
     </item>
     <item>
-      <title>Show HN: AI Era: an open timeline of artificial intelligence since 1700</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50861666&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50861666&amp;lens=2</guid>
-      <pubDate>Sat, 12 Dec 2026 01:34:36 GMT</pubDate>
-      <category>Certifications &amp; Labs</category>
-      <description>An open timeline of how artificial intelligence developed since 1700 and what it changed, field by field. The digestion is a trick, but the mechanism of hundreds of moving parts is real, and the automaton makes Europe ask how much of a living creature a machine can reproduce. Reduces clinical documentation, chart synthesis, and administrative coordination overhead inside governed clinical care workflows. — Upstream (Hacker News): https://eraofai.org/</description>
+      <title>There is already a degree of &quot;soft nationalization&quot; occurring, since the only active…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n4h4mzhbt22n&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n4h4mzhbt22n&amp;lens=2</guid>
+      <pubDate>Sat, 12 Dec 2026 04:57:40 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>There is already a degree of &quot;soft nationalization&quot; occurring, since the only active regulatory power right now for controlling AI is the national security apparatus. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;There is already a degree of &quot;soft nationalizationoccurring, since the only active regulatory. rather than shipping a software tool. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n4h4mzhbt22n</description>
     </item>
     <item>
       <title>I made a collection of resources for people looking to build a research career. I get so many…</title>
@@ -129,12 +169,12 @@
       <description>I made a collection of resources for people looking to build a research career. I get so many requests for career advice, but I rarely have time to answer them. Addresses practical workflow friction around I made a collection of resources for people looking to build a research career. — Upstream (Bluesky · @natolambert): https://bsky.app/profile/natolambert.bsky.social/post/3n4fn6q3jqb2g</description>
     </item>
     <item>
-      <title>AI is about to bestow income inequality we&apos;ve never seen before</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50860283&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50860283&amp;lens=2</guid>
-      <pubDate>Fri, 11 Dec 2026 22:36:40 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Published on theguardian.com (discussed on Hacker News) published &quot;AI is about to bestow income inequality we&apos;ve never seen before&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around AI is about to bestow income inequality we&apos;ve never seen before. — Upstream (Hacker News): https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy</description>
+      <title>Show HN: I left digital helpers running for 15 days to build a video codec</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50866957&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50866957&amp;lens=2</guid>
+      <pubDate>Sat, 12 Dec 2026 16:36:49 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>Published on cribbinsb.github.io (discussed on Hacker News) published Show HN: I left digital helpers running for 15 days to build a video codec. Open the linked third-party source above for the full upstream breakdown. Experimental demo, provided as is; it grants no patent licence. — Upstream (Hacker News): https://cribbinsb.github.io/nanocodec/</description>
     </item>
     <item>
       <title>Feels like I’m going to have to spend a lot of energy on policy and time in dc in 2027. Will…</title>
@@ -145,52 +185,12 @@
       <description>Feels like I’m going to have to spend a lot of energy on policy and time in dc in 2027. The path forward for open models is about innovation, safety, power diffusion, and many more very American ideals. Addresses auditability, policy enforcement, and data-boundary risks before automated workflows touch regulated systems. — Upstream (Bluesky · @natolambert): https://bsky.app/profile/natolambert.bsky.social/post/3n4gepto56s2e</description>
     </item>
     <item>
-      <title>Tell HN: Stripe closed our account, keeping $226k we added to Global Payouts</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50855370&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50855370&amp;lens=2</guid>
-      <pubDate>Fri, 11 Dec 2026 16:34:39 GMT</pubDate>
-      <category>Releases &amp; Frontier</category>
-      <description>TLDR: We contributed $250k of our own business funds to our Stripe Global Payouts account. Stripe shut our account down and has held the $226k balance for 4+ months. We signed up, jumped through the KYC hoops, and implemented our integration with Global Payouts. — Upstream (Hacker News): https://news.ycombinator.com/item?id=50855370</description>
-    </item>
-    <item>
-      <title>Google raises Gemini 4 prices by 25%</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50858149&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50858149&amp;lens=2</guid>
-      <pubDate>Fri, 11 Dec 2026 19:42:24 GMT</pubDate>
-      <category>Economics &amp; FinOps</category>
-      <description>Keep track of updates to the Gemini software connections. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (Hacker News): https://aistudio.google.com/docs/changelog</description>
-    </item>
-    <item>
-      <title>Maryland declares emergency over cyberattacks targeting government agencies</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50859293&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50859293&amp;lens=2</guid>
-      <pubDate>Fri, 11 Dec 2026 21:10:15 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>Published on apnews.com (discussed on Hacker News) published &quot;Maryland declares emergency over cyberattacks targeting government agencies&quot;. Open the linked third-party source above for the full upstream breakdown. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Maryland declares emergency over cyberattacks targeting government agencies&quot; rather than shipping a software tool. — Upstream (Hacker News): https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292</description>
-    </item>
-    <item>
-      <title>The Warning Signs Flashing Red About America&apos;s Unprecedented Bet on AI</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50855668&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50855668&amp;lens=2</guid>
-      <pubDate>Fri, 11 Dec 2026 16:54:18 GMT</pubDate>
+      <title>sqlite-utils supports database migrations, so you can create a sequence of migrations and then…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n4e2xk72rk2l&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n4e2xk72rk2l&amp;lens=2</guid>
+      <pubDate>Thu, 10 Dec 2026 23:49:47 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>Published on wsj.com (discussed on Hacker News) published &quot;The Warning Signs Flashing Red About America&apos;s Unprecedented Bet on AI&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around The Warning Signs Flashing Red About America&apos;s Unprecedented Bet on AI. — Upstream (Hacker News): https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b</description>
-    </item>
-    <item>
-      <title>Posted this 151 days ago. Feel like I got the timing about right with all the anti-open policy…</title>
-      <link>https://cortex-radar.github.io/?orb=bsky-natolambert.bsky.social-3n4d5qz32qi2b&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-natolambert.bsky.social-3n4d5qz32qi2b&amp;lens=2</guid>
-      <pubDate>Thu, 10 Dec 2026 15:07:09 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>Feel like I got the timing about right with all the anti-open policy action bubbling up. www.interconnects.ai/p/6-months-t. Shapes vendor governance, funding expectations, or enterprise buying decisions around Posted this 151 days ago. Feel like I got the timing about right with all the anti-open policy. rather than shipping a software tool. — Upstream (Bluesky · @natolambert): https://bsky.app/profile/natolambert.bsky.social/post/3n4d5qz32qi2b</description>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra</title>
-      <link>https://cortex-radar.github.io/?orb=vip-willison-imonwillisonnet2026Dec11gpt-63-astra&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-willison-imonwillisonnet2026Dec11gpt-63-astra&amp;lens=2</guid>
-      <pubDate>Fri, 11 Dec 2026 22:30:41 GMT</pubDate>
-      <category>Economics &amp; FinOps</category>
-      <description>GPT-6.3 Astra Presumably OpenAI&apos;s last flagship model of 2026? Astra Max, but with this note about the cost: GPT-6.3 Astra&apos;s 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. OpenAI&apos;s self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. — Upstream (Simon Willison): https://simonwillison.net/2026/Dec/11/gpt-63-astra/</description>
+      <description>sqlite-utils supports database migrations, so you can create a sequence of migrations and then replay them against different databases - here&apos;s a video demo showing the CLI commands for recording and then executing migrations against SQLite www.youtube.com/watch?v=cHWT. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Bluesky · @simonwillison): https://bsky.app/profile/simonwillison.net/post/3n4e2xk72rk2l</description>
     </item>
     <item>
       <title>TRACE Act tracks Open Weights Downloads</title>
@@ -201,12 +201,12 @@
       <description>Yesterday we linked the first reports that Congress wants to know who’s downloading open weights. The $10M test on the next page concerns the developer’s spending on the derivative. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (Swyx · Latent Space): https://latent.space/p/ainews-template-substack-style-02ee96225573512b/</description>
     </item>
     <item>
-      <title>Easing power grid congestion</title>
-      <link>https://cortex-radar.github.io/?orb=lab-deepmind--switch-easing-power-grid-congestion&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=lab-deepmind--switch-easing-power-grid-congestion&amp;lens=2</guid>
-      <pubDate>Fri, 11 Dec 2026 14:59:34 GMT</pubDate>
+      <title>Advice for new people in ML</title>
+      <link>https://cortex-radar.github.io/?orb=vip-lambert-nnectsaipadvice-for-new-people-in-ml&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-lambert-nnectsaipadvice-for-new-people-in-ml&amp;lens=2</guid>
+      <pubDate>Fri, 11 Dec 2026 14:29:50 GMT</pubDate>
       <category>Governance &amp; Security</category>
-      <description>Introducing two new methods that help relieve power grid congestion in milliseconds Today, researchers introduce two new machine learning models, CANOS-PST and CANOS-Switch, that could help grid operators relieve power congestion in a fraction of the time traditional tools take. These actions are often costly: in 2025, U.S. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Easing power grid congestion&quot; rather than shipping a software tool. — Upstream (Google DeepMind): https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</description>
+      <description>I was invited to give a talk at the New in ML workshop at NeurIPS 2026. This workshop is designed for people attending their first ML conference in how to establish themselves in the research community, and to grow into successful contributors. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Advice for new people in ML&quot; rather than shipping a software tool. — Upstream (Nathan Lambert): https://www.interconnects.ai/p/advice-for-new-people-in-ml</description>
     </item>
   </channel>
 </rss>
