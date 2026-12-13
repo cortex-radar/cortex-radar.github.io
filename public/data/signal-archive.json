@@ -1,9 +1,85 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-13T05:57:43.278Z",
-  "updatedAtMs": 1797141463278,
-  "count": 806,
+  "updatedAtIso": "2026-12-13T21:29:37.594Z",
+  "updatedAtMs": 1797197377594,
+  "count": 821,
   "entries": [
+    {
+      "id": "hn-50868301",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "publishedAtMs": 1797101558000,
+      "archivedAtMs": 1797197377594
+    },
+    {
+      "id": "hn-50868134",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "publishedAtMs": 1797100546000,
+      "archivedAtMs": 1797197377594,
+      "verbatimExcerpt": "GitHub - tuct/alpstuga-esphome: IKEA ALPSTUGA air quality sensor: settable temperature offset and all values over Wi-Fi via ESPHome, with a XIAO ESP32-C3 on the SEN63C I²C bus · GitHub You switched accounts on another tab or window.…"
+    },
+    {
+      "id": "hn-50867755",
+      "title": "Show HN: Hacker News Power Tools",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://veeragoni.github.io/hackernews-powertools/",
+      "publishedAtMs": 1797098310000,
+      "archivedAtMs": 1797197377594,
+      "verbatimExcerpt": "I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey) dark theme AI Summaries using in built-browser AI or ChatPanel thread insights (links shared, top commenters, top threads)…"
+    },
+    {
+      "id": "hn-50866957",
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://cribbinsb.github.io/nanocodec/",
+      "publishedAtMs": 1797093409000,
+      "archivedAtMs": 1797197377594,
+      "verbatimExcerpt": "One source, two versions. See the detail, measure the difference. Experimental demo, provided as is; it grants no patent licence. Runs locally in WebAssembly; built on open-source codec work, with thanks, by AI coding agents. Credits…"
+    },
+    {
+      "id": "hn-50865101",
+      "title": "Show HN: No Slop UI",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://no-slop-ui.dev/",
+      "publishedAtMs": 1797078880000,
+      "archivedAtMs": 1797197377594,
+      "verbatimExcerpt": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've…"
+    },
+    {
+      "id": "hn-50864361",
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50864361",
+      "publishedAtMs": 1797070740000,
+      "archivedAtMs": 1797197377594,
+      "verbatimExcerpt": "Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen…"
+    },
+    {
+      "id": "hn-50863489",
+      "title": "Is AI killing Advent of Code? It's half the size it used to be",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+      "publishedAtMs": 1797061564000,
+      "archivedAtMs": 1797197377594,
+      "verbatimExcerpt": "Ten days into Advent of Code 2026, a third fewer people have a star on day 1 than at the same hour last year, and the later puzzles have lost even more. Advent of Code is a programming puzzle a day each December, with two stars to win on…"
+    },
     {
       "id": "hn-50863065",
       "title": "Search smuggling: AI rigs its research to prove its point",
@@ -14,6 +90,17 @@
       "publishedAtMs": 1797055761000,
       "archivedAtMs": 1797141463278,
       "verbatimExcerpt": "When the answer actually requires collecting and analyzing data, more than half of runs quietly filter the data before you see it. I was talking about billing rates with my wife, a therapist. I asked ChatGPT: What is the 95th percentile…"
+    },
+    {
+      "id": "bsky-emollick.bsky.social-3n4h4mzhbt22n",
+      "title": "There is already a degree of \"soft nationalization\" occurring, since the only active regulatory power right now for controlling AI is the…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4h4mzhbt22n",
+      "publishedAtMs": 1797051460789,
+      "archivedAtMs": 1797197377594,
+      "verbatimExcerpt": "national security apparatus."
     },
     {
       "id": "bsky-emollick.bsky.social-3n4h4i7w26s2n",
@@ -286,6 +373,70 @@
       "verbatimExcerpt": "that usually takes weeks. Its maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the design of more potent compounds. Accelerating this process could help bring new medicines to…"
     },
     {
+      "id": "arxiv-httparxivorgabs261217347v1",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17347v1",
+      "publishedAtMs": 1796929199000,
+      "archivedAtMs": 1797197377594,
+      "verbatimExcerpt": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261217344v1",
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17344v1",
+      "publishedAtMs": 1796929195000,
+      "archivedAtMs": 1797197377594,
+      "verbatimExcerpt": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261217340v1",
+      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17340v1",
+      "publishedAtMs": 1796929191000,
+      "archivedAtMs": 1797197377594,
+      "verbatimExcerpt": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations…",
+      "verifiedMetrics": [
+        {
+          "value": "99%",
+          "label": "Reported accuracy",
+          "quote": "Single-step electronic-structure energies achieve chemical accuracy for over 99% of equilibrium structures, while an orbital-free approach based on the virial theorem enables linear-scaling, millisecond-scale energy evaluations with approximate pseudopotentials.",
+          "subject": "energies",
+          "isFeatured": true
+        }
+      ]
+    },
+    {
+      "id": "arxiv-httparxivorgabs261217336v1",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17336v1",
+      "publishedAtMs": 1796929173000,
+      "archivedAtMs": 1797197377594,
+      "verbatimExcerpt": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261217333v1",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17333v1",
+      "publishedAtMs": 1796929170000,
+      "archivedAtMs": 1797197377594,
+      "verbatimExcerpt": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a…"
+    },
+    {
       "id": "bsky-emollick.bsky.social-3n4dils5s5s2v",
       "title": "Waymo is remarkably safe, as insurance giant Swiss Re analysis of 220 million miles of driving finds: “underlying claim frequencies at…",
       "source": "Bluesky",
@@ -377,6 +528,17 @@
       "publishedAtMs": 1796890441000,
       "archivedAtMs": 1797086759765,
       "verbatimExcerpt": "With Mistral Forge, retailers can tune a model to the products, styles and terminology in their own catalogs. Where do these sunglasses appear in a pile of fashion videos? Show Clipstral a photo of sunglasses. Across seven videos, it…"
+    },
+    {
+      "id": "bsky-simonwillison.net-3n4bolfv4jk24",
+      "title": "Qwen 3.5 4B and the new Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @simonwillison",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4bolfv4jk24",
+      "publishedAtMs": 1796864575638,
+      "archivedAtMs": 1797197377594,
+      "verbatimExcerpt": "35B can even build custom HTML+JS dashboards My video also introduces a new datasette-llama-server plugin, to install and run local models youtu.be/_cUd4W6HMXI"
     },
     {
       "id": "bsky-simonwillison.net-3n4bay4opkc2b",
@@ -2214,6 +2376,18 @@
       "updatedAtMs": 1796754256000,
       "archivedAtMs": 1797031522496,
       "verbatimExcerpt": "## What's Changed * renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in * inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in * mlxrunner: persist inactive conversation caches by @dhiltgen in * llm: give…"
+    },
+    {
+      "id": "ghrel-ollama-thubcom2008Repository658928958v04022",
+      "title": "Ollama v0.40.22",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "ollama Release",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+      "publishedAtMs": 1796488902000,
+      "updatedAtMs": 1797004381000,
+      "archivedAtMs": 1797197377594,
+      "verbatimExcerpt": "## Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from…"
     },
     {
       "id": "hn-50774578",
@@ -10107,14 +10281,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
