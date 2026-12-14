@@ -1,9 +1,117 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-13T21:29:37.594Z",
-  "updatedAtMs": 1797197377594,
-  "count": 821,
+  "updatedAtIso": "2026-12-14T13:59:04.716Z",
+  "updatedAtMs": 1797256744716,
+  "count": 837,
   "entries": [
+    {
+      "id": "hn-50876719",
+      "title": "Ask HN: Has anyone written a complex software system with Claude?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "publishedAtMs": 1797171727000,
+      "archivedAtMs": 1797256744716,
+      "verbatimExcerpt": "has anyone written a complex software system with Claude? does it work? how do you know the output is correct? Claude has (in my opinion) fallen off a cliff since that IPO - the hallucinations are becoming endemic and catastrophic - the…"
+    },
+    {
+      "id": "hn-50873924",
+      "title": "What AI has taken from my students",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/",
+      "publishedAtMs": 1797150160000,
+      "archivedAtMs": 1797256744716,
+      "verbatimExcerpt": "“They hadn’t set out to cheat,\" writes Christopher Makler, an advanced lecturer in economics. \"They just felt that what they could do on their own, without AI, was not good enough.” Christopher Makler is an advanced lecturer and the…"
+    },
+    {
+      "id": "hn-50872955",
+      "title": "SciFi Book Awards Browser",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
+      "publishedAtMs": 1797137328000,
+      "archivedAtMs": 1797256744716,
+      "verbatimExcerpt": "Try out Artifacts created by Claude users"
+    },
+    {
+      "id": "vip-willison-isonnet2026Dec12sign-in-with-bluesky",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "publishedAtMs": 1797119693000,
+      "archivedAtMs": 1797256744716,
+      "verbatimExcerpt": "This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike … Sign in with Bluesky for Datasette…"
+    },
+    {
+      "id": "vip-willison-onnet2026Dec12datasette-auth-atproto",
+      "title": "datasette-auth-atproto 0.1",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "publishedAtMs": 1797118539000,
+      "archivedAtMs": 1797256744716,
+      "verbatimExcerpt": "Sign into Datasette with your Bluesky/AT Protocol DID Release: datasette-auth-atproto 0.1 Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast…"
+    },
+    {
+      "id": "hn-50870210",
+      "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://twitter.com/kjaved_/status/2131425163702874339",
+      "publishedAtMs": 1797113038000,
+      "archivedAtMs": 1797256744716,
+      "verbatimExcerpt": "We are going through a period of mass delusion and some mass hysteria about AI progress; a naive view has taken hold of a sizeable portion of AI researchers because it sounds convincing, or because there are strong economic incentives to…"
+    },
+    {
+      "id": "hn-50869724",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "publishedAtMs": 1797110318000,
+      "archivedAtMs": 1797256744716
+    },
+    {
+      "id": "hn-50869673",
+      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://100toolkit.com/blog/uvb-76/",
+      "publishedAtMs": 1797109976000,
+      "archivedAtMs": 1797256744716,
+      "verbatimExcerpt": "Russia A listener recorded the message below on 20 November 2023 at 19:40 Moscow time. Press play and each part lights up as it is read, or tap a part to see what it does."
+    },
+    {
+      "id": "hn-50869544",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "publishedAtMs": 1797109202000,
+      "archivedAtMs": 1797256744716
+    },
+    {
+      "id": "bsky-emollick.bsky.social-3n4imyllns22m",
+      "title": "Given how central the distribution of gains was to the conflicts of earlier industrial revolutions, I’m surprised we don’t talk more about…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4imyllns22m",
+      "publishedAtMs": 1797103388509,
+      "archivedAtMs": 1797256744716,
+      "verbatimExcerpt": "how the value created by AI will be divided among the AI labs, the companies deploying it & the workers using it & discovering valuable new approaches to work."
+    },
     {
       "id": "hn-50868301",
       "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
@@ -24,6 +132,17 @@
       "publishedAtMs": 1797100546000,
       "archivedAtMs": 1797197377594,
       "verbatimExcerpt": "GitHub - tuct/alpstuga-esphome: IKEA ALPSTUGA air quality sensor: settable temperature offset and all values over Wi-Fi via ESPHome, with a XIAO ESP32-C3 on the SEN63C I²C bus · GitHub You switched accounts on another tab or window.…"
+    },
+    {
+      "id": "bsky-simonwillison.net-3n4ijrrlntc2q",
+      "title": "I used the prompt \"Make the most AI-slop video you possibly can\" against Astra 6.3 Ultra in a fresh session in ChatGPT iOS \"Work\" mode and…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @simonwillison",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4ijrrlntc2q",
+      "publishedAtMs": 1797099938694,
+      "archivedAtMs": 1797256744716,
+      "verbatimExcerpt": "I used the prompt \"Make the most AI-slop video you possibly can\" against Astra 6.3 Ultra in a fresh session in ChatGPT iOS \"Work\" mode and got this abomination"
     },
     {
       "id": "hn-50867755",
@@ -286,6 +405,17 @@
       "verbatimExcerpt": "Changes since langchain-mistralai==1.2.0 release(mistralai): 1.2.1 (#42402) fix(mistralai): merge streamed tool call deltas at index 0 (#42399) chore(core): bump LangSmith and LangGraph SDK minimums (#42383) chore(deps): bump filelock…"
     },
     {
+      "id": "bsky-natolambert.bsky.social-3n4fn6q3jqb2g",
+      "title": "I made a collection of resources for people looking to build a research career. I get so many requests for career advice, but I rarely…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @natolambert",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4fn6q3jqb2g",
+      "publishedAtMs": 1797000515311,
+      "archivedAtMs": 1797256744716,
+      "verbatimExcerpt": "have time to answer them. It is a remarkably hard task! I was asked to speak at the New in ML workshop for NeurIPS, which seemed like the perfect."
+    },
+    {
       "id": "hn-50852005",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "source": "HackerNews",
@@ -327,6 +457,17 @@
       "publishedAtMs": 1796959187000,
       "updatedAtMs": 1796959571000,
       "archivedAtMs": 1797141463278
+    },
+    {
+      "id": "bsky-simonwillison.net-3n4e2xk72rk2l",
+      "title": "sqlite-utils supports database migrations, so you can create a sequence of migrations and then replay them against different databases…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @simonwillison",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4e2xk72rk2l",
+      "publishedAtMs": 1796946587188,
+      "archivedAtMs": 1797256744716,
+      "verbatimExcerpt": "here's a video demo showing the CLI commands for recording and then executing migrations against SQLite www.youtube.com/watch?v=cHWT..."
     },
     {
       "id": "vip-willison-nnet2026Dec10sqlite-utils-migrations",
@@ -539,6 +680,17 @@
       "publishedAtMs": 1796864575638,
       "archivedAtMs": 1797197377594,
       "verbatimExcerpt": "35B can even build custom HTML+JS dashboards My video also introduces a new datasette-llama-server plugin, to install and run local models youtu.be/_cUd4W6HMXI"
+    },
+    {
+      "id": "hf-2612.17284",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.17284",
+      "publishedAtMs": 1796860800000,
+      "archivedAtMs": 1797256744716,
+      "verbatimExcerpt": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in…"
     },
     {
       "id": "bsky-simonwillison.net-3n4bay4opkc2b",
@@ -885,6 +1037,25 @@
       "publishedAtMs": 1796786769000,
       "archivedAtMs": 1797031522496,
       "verbatimExcerpt": "The company’s president is hopeful the new Congress will act. Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: “Humanity has lost control, collectively, over the AI we have…"
+    },
+    {
+      "id": "hf-2612.14114",
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.14114",
+      "publishedAtMs": 1796774400000,
+      "archivedAtMs": 1797256744716,
+      "verbatimExcerpt": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting…",
+      "verifiedMetrics": [
+        {
+          "value": "+4.61 percentage points",
+          "label": "Percentage-point lead",
+          "quote": "RGSP gains 4.61 percentage points on Qwen API-Bank and improves call-stage protocol adherence on BFCL.",
+          "context": "Comparative evaluation"
+        }
+      ]
     },
     {
       "id": "vip-willison-sonnet2026Dec8the-datasette-json-api",
@@ -1290,6 +1461,17 @@
       "publishedAtMs": 1796681070000,
       "archivedAtMs": 1796849570149,
       "verbatimExcerpt": "A former Amazon engineer sees signs that the ‘six-pager’ documents used to promote good decision making are increasingly AI-generated and AI-read, and warns it’s not a positive development. Hi, this is Gergely with a bonus, free issue of…"
+    },
+    {
+      "id": "vip-lambert-wwinterconnectsaiprsis-human-factors",
+      "title": "RSI's human factors",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Nathan Lambert",
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "publishedAtMs": 1796680899000,
+      "archivedAtMs": 1797256744716,
+      "verbatimExcerpt": "This holiday season, give the gift of an Interconnects subscription (it can be delivered on Christmas day!), my post-training book (which is 40% off for paid subs via our perks page ), or our new merch, which I worked on for a while to…"
     },
     {
       "id": "vip-willison-simonwillisonnet2026Dec7transcribe-2",
@@ -10281,14 +10463,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
