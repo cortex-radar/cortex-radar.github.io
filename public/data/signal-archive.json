@@ -1,9 +1,170 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-17T05:48:36.951Z",
-  "updatedAtMs": 1797486516951,
-  "count": 930,
+  "updatedAtIso": "2026-12-17T12:58:56.094Z",
+  "updatedAtMs": 1797512336094,
+  "count": 948,
   "entries": [
+    {
+      "id": "rd-street-1ymv5ux",
+      "title": "I built graphmd, a local-friendly graph database in plain markdown files",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymv5ux/i_built_graphmd_a_localfriendly_graph_database_in/",
+      "publishedAtMs": 1797486349000,
+      "archivedAtMs": 1797512336094,
+      "verbatimExcerpt": "I've been looking for a more token-efficient and portable way of using a graph database with my local setup. I've tried a lot of graph-shaped tools for agent memory and search, and I keep running into the same friction, ie; servers to…"
+    },
+    {
+      "id": "rd-street-1ymv50w",
+      "title": "NEXUS AI – local-first multi-agent workbench: SQLite task board, 37-profile pixel office, Ollama-only inference (frozen public alpha)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymv50w/nexus_ai_localfirst_multiagent_workbench_sqlite/",
+      "publishedAtMs": 1797486266000,
+      "archivedAtMs": 1797512336094
+    },
+    {
+      "id": "rd-street-1ymutq6",
+      "title": "Built 3 Apify Actors (MCP-ready) for KR/JP Reels hooks, Google Ads creatives, and Whisper audio transcripts",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/AI_Agents",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1ymutq6/built_3_apify_actors_mcpready_for_krjp_reels/",
+      "publishedAtMs": 1797485170000,
+      "archivedAtMs": 1797512336094
+    },
+    {
+      "id": "rd-street-1ymuqp7",
+      "title": "Sabi Noema 1.5, a Qwen3.8 27B finetune is the first 27B that doesn't overthink",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymuqp7/sabi_noema_15_a_qwen38_27b_finetune_is_the_first/",
+      "publishedAtMs": 1797484879000,
+      "archivedAtMs": 1797512336094,
+      "verbatimExcerpt": "Idk what you guys think about this but Sabi noema 1.5 might be the answer to the overthinking thing we have been complaining about with qwen4. Its a qwen3.8 27B finetune but instead of just post training it they made it loop the middle 32…",
+      "verifiedMetrics": [
+        {
+          "value": "12–13 tokens/s",
+          "label": "Measured throughput",
+          "quote": "71K vs 178K for wwen4 and qwen4 hit the 100 turn cap Q4_K_M is still 16 gb and on strix halo they are showing 12-13 t/s or 36-40 with the DFlash2 draft and something to know before trying it, stock llama.cpp and vllm load it fine",
+          "context": "vs. 178K for wwen4 and qwen4 hit the 100 turn cap Q4_K_M is still 16 gb and on strix",
+          "subject": "qwen4",
+          "isFeatured": false
+        }
+      ]
+    },
+    {
+      "id": "rd-street-1ymudjv",
+      "title": "Postmortem: I spent a month building a personal agent harness. Google shipped half of it free 10 days later. What I'd cut, what I'm keeping.",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/AI_Agents",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1ymudjv/postmortem_i_spent_a_month_building_a_personal/",
+      "publishedAtMs": 1797483671000,
+      "archivedAtMs": 1797512336094,
+      "verbatimExcerpt": "On Dec 4 I posted a retro on my local agent harness and wrote that neither Gemini nor Antigravity shipped a persistent assistant loop out of the box. On Dec 14 Google launched the free Gemini agent. That sentence lasted ten days.…"
+    },
+    {
+      "id": "rd-street-1yms9ou",
+      "title": "I built an offline Windows voice & vision AI desktop operator (Faster-Whisper + OpenWakeWord + Win32 FastPath) — standalone v8.4.0 (408 MB zip, GNU GPLv3) running with Airplane Mode on",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ollama",
+      "url": "https://www.reddit.com/r/ollama/comments/1yms9ou/i_built_an_offline_windows_voice_vision_ai/",
+      "publishedAtMs": 1797476740000,
+      "archivedAtMs": 1797512336094,
+      "verbatimExcerpt": "Active engineering thread in r/ollama (1 upvotes, 0 comments): I built an offline Windows voice & vision AI desktop operator (Faster-Whisper + OpenWakeWord + Win32 FastPath) — standalone v8.4.0 (408 MB zip, GNU GPLv3) running with…"
+    },
+    {
+      "id": "rd-street-1ymrvd7",
+      "title": "GPT-6.3 Astra can be made 42% cheaper using nonhuman",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ChatGPTCoding",
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ymrvd7/gpt63_astra_can_be_made_42_cheaper_using_nonhuman/",
+      "publishedAtMs": 1797475501000,
+      "archivedAtMs": 1797512336094,
+      "verbatimExcerpt": "I ran 16 held-out Python tasks from SWE-Bench Pro (ansible, openlibrary, qutebrowser) on Codex CLI with gpt-6.3-astra (reasoning high) to see if a small AGENTS.md skill actually saves tokens or just hurts pass rate. Same prompts, offline…",
+      "verifiedMetrics": [
+        {
+          "value": "42.0%",
+          "label": "Reported cheaper",
+          "quote": "$15.21 equiv (-3.0%, 19.2 calls/run) \\- nonhuman (my 644-token AGENTS.md): 15/16 solved, $9.10 equiv (-42.0%, 16.5 calls/run, cheaper on 15/16) The main reason it worked way better than just asking for shorter code is",
+          "subject": "GPT-6.3 Astra",
+          "isFeatured": true
+        },
+        {
+          "value": "42%",
+          "label": "Reported cheaper",
+          "quote": "GPT-6.3 Astra can be made 42% cheaper using nonhuman",
+          "subject": "GPT-6.3 Astra",
+          "isFeatured": true
+        }
+      ]
+    },
+    {
+      "id": "rd-street-1ympifq",
+      "title": "RTX 5060 Ti (16GB) + Ollama v0.40.21: Benchmarking OLLAMA_KV_CACHE_TYPE (f16/q8_0/q4_0 @ 32K) + OLLAMA_NUM_PARALLEL (1/2/4) — why q8_0 unlocked 2.16x parallel throughput on Gemma3-12B",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ollama",
+      "url": "https://www.reddit.com/r/ollama/comments/1ympifq/rtx_5060_ti_16gb_ollama_v04021_benchmarking/",
+      "publishedAtMs": 1797468287000,
+      "archivedAtMs": 1797512336094,
+      "verbatimExcerpt": "I ran two back-to-back benchmarks on a single 16GB GPU (RTX 5060 Ti, 16,311 MB VRAM, Windows 11 + WSL2, Ollama `v0.40.21`) using an isolated `ollama serve` on `:11435` (`OLLAMA_FLASH_ATTENTION=1`, `OLLAMA_DEBUG=1`, `temp=0.0`, `seed=42`…",
+      "verifiedMetrics": [
+        {
+          "value": "1.60–2.16x",
+          "label": "Measured speedup",
+          "quote": "KV cache didn't just save VRAM—it also unblocked parallel decode throughput on `gemma3:12b` (jumping from 1.60x to 2.16x).** --- ### Part 1: KV Cache Quantization @ 32K Context (`num_ctx=32768`) | Model | KV Type | Peak VRAM",
+          "context": "vs. `f16` | 32K 3-Needle (9 fields) | 16K Needle Decode | 32K Decode | | --- | --- |",
+          "subject": "Ollama",
+          "isFeatured": true
+        },
+        {
+          "value": "100%",
+          "label": "Source-reported percentage",
+          "quote": "At `f16`, sitting at `15.4 / 16.3 GB` caused a sudden `3.58 tok/s` stall on the 16K needle run despite still reporting `100% GPU` (likely WDDM/VRAM pressure).",
+          "subject": "Ollama",
+          "isFeatured": true
+        },
+        {
+          "value": "3.58 tokens/s",
+          "label": "Measured throughput",
+          "quote": "At `f16`, sitting at `15.4 / 16.3 GB` caused a sudden `3.58 tok/s` stall on the 16K needle run despite still reporting `100% GPU` (likely WDDM/VRAM pressure).",
+          "context": "Source-reported token generation rate",
+          "subject": "Ollama",
+          "isFeatured": true
+        },
+        {
+          "value": "37.10 tokens/s",
+          "label": "Measured throughput",
+          "quote": "Decode | | --- | --- | --- | --- | --- | --- | --- | | `gemma3:12b` | `f16` | `12,278 MB` | `0 MB` | `9/9` | `37.10 tok/s` | `35.10 tok/s` | | `gemma3:12b` | `q8_0` | `11,385 MB` | `-893 MB` | `9/9` | `39.95 tok/s` | `37.85 tok/s`",
+          "context": "vs. `f16` | 32K 3-Needle (9 fields) | 16K Needle Decode | 32K Decode | | --- | --- |",
+          "isFeatured": false
+        },
+        {
+          "value": "35.10 tokens/s",
+          "label": "Measured throughput",
+          "quote": "--- | --- | --- | --- | --- | --- | | `gemma3:12b` | `f16` | `12,278 MB` | `0 MB` | `9/9` | `37.10 tok/s` | `35.10 tok/s` | | `gemma3:12b` | `q8_0` | `11,385 MB` | `-893 MB` | `9/9` | `39.95 tok/s` | `37.85 tok/s` | | `gemma3:12b`",
+          "context": "vs. `f16` | 32K 3-Needle (9 fields) | 16K Needle Decode | 32K Decode | | --- | --- |",
+          "isFeatured": false
+        }
+      ]
+    },
+    {
+      "id": "rd-street-1ympdp9",
+      "title": "Made a local-only fork of OpenCode for Windows that manages Ollama models and checks VRAM fit",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ollama",
+      "url": "https://www.reddit.com/r/ollama/comments/1ympdp9/made_a_localonly_fork_of_opencode_for_windows/",
+      "publishedAtMs": 1797467914000,
+      "archivedAtMs": 1797512336094
+    },
     {
       "id": "rd-street-1ymo9h4",
       "title": "Gemma-4-31B knew the user was right at layer 45 (0.995 probe AUC) and still mocked them on 26/60 true claims — arXiv paper, 60-layer probes & MIT benchmark (\"Concession Aversion\")",
@@ -174,6 +335,28 @@
       "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): Introducing Muse Video 2 and Muse Image 2"
     },
     {
+      "id": "hn-50923129",
+      "title": "World leaders warn of AI-driven catastrophe within months, possibly weeks",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/",
+      "publishedAtMs": 1797443572000,
+      "archivedAtMs": 1797512336094,
+      "verbatimExcerpt": "Germany’s Friedrich Merz, invoking the Pearl Harbor surprise attacks, said “the situation could completely spiral out of control.” World leaders warn of AI-driven catastrophe within months, possibly weeks — POLITICO Skip to main content…"
+    },
+    {
+      "id": "hn-50922488",
+      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50922488",
+      "publishedAtMs": 1797441035000,
+      "archivedAtMs": 1797512336094,
+      "verbatimExcerpt": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don't have enough information to differentiate. For some topics, it's obviously bots - see Waymo. I…"
+    },
+    {
       "id": "vip-willison-llisonnet2026Dec16sighting-420517649",
       "title": "California Brown Pelican",
       "source": "VIPBlog",
@@ -194,6 +377,57 @@
       "publishedAtMs": 1797399037000,
       "archivedAtMs": 1797486516951,
       "verbatimExcerpt": "An open source multi-tool for exploring and publishing data Release: datasette 1.0a49 Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon…"
+    },
+    {
+      "id": "vip-swyx-f58d054c-a12a-475e-bd66-05e99bd712af",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Swyx · Latent Space",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "publishedAtMs": 1797397837000,
+      "archivedAtMs": 1797512336094,
+      "verbatimExcerpt": "In October 2011, DARPA offered $50,000 to anyone who could answer a few questions about five shredded handwritten documents. Nearly 9,000 teams signed up for the Shredder Challenge. They got scans of over 10,000 pieces. It took 33 days…",
+      "verifiedMetrics": [
+        {
+          "value": "2.8x",
+          "label": "Measured speedup",
+          "quote": "1) on the Artificial Analysis Decision Index v2.1, tying Fastino's GLiDE v1.3 for #1, with 123 ms latency (~2.8x faster than GLiDE's 351 ms) and major jumps on AA-Paperclip (57 to 80), When2Call (80 to 96), and",
+          "context": "vs. GLiDE's 26%)",
+          "subject": "GPT-6.3 Unshreds",
+          "isFeatured": true
+        },
+        {
+          "value": "123 ms",
+          "label": "Reported latency",
+          "quote": "(+13 over Decision 1) on the Artificial Analysis Decision Index v2.1, tying Fastino's GLiDE v1.3 for #1, with 123 ms latency (~2.8x faster than GLiDE's 351 ms) and major jumps on AA-Paperclip (57 to 80), When2Call (80 to 96),",
+          "context": "vs. GLiDE's 26%)",
+          "subject": "GPT-6.3 Unshreds",
+          "isFeatured": true
+        },
+        {
+          "value": "351 ms",
+          "label": "Reported latency",
+          "quote": "Decision Index v2.1, tying Fastino's GLiDE v1.3 for #1, with 123 ms latency (~2.8x faster than GLiDE's 351 ms) and major jumps on AA-Paperclip (57 to 80), When2Call (80 to 96), and AA-Omniscience-Decision (71% correct",
+          "context": "vs. GLiDE's 26%)",
+          "subject": "GPT-6.3 Unshreds",
+          "isFeatured": true
+        },
+        {
+          "value": "94.7%",
+          "label": "Baseline accuracy",
+          "quote": "Elephant 9B, TypeSafe's Jev 1.14, and Gemini Decision 1—with 98 ms average latency (vs. 206 ms median) and 94.7% vs. Jev 1.14's 80.8% accuracy across 3,423 tool-use scenarios ( @ArtificialAnlys, @wallstengine ).",
+          "context": "vs. 206 ms median) and 94.7% vs. Jev 1.14's 80.8% accuracy across 3",
+          "isFeatured": false
+        },
+        {
+          "value": "80.8%",
+          "label": "Baseline accuracy",
+          "quote": "Jev 1.14, and Gemini Decision 1—with 98 ms average latency (vs. 206 ms median) and 94.7% vs. Jev 1.14's 80.8% accuracy across 3,423 tool-use scenarios ( @ArtificialAnlys, @wallstengine ).",
+          "context": "vs. 206 ms median) and 94.7% vs. Jev 1.14's 80.8% accuracy across 3",
+          "isFeatured": false
+        }
+      ]
     },
     {
       "id": "ghrel-codex-epository965415649rust-v01800-alpha2",
@@ -218,6 +452,28 @@
       "verbatimExcerpt": "impractical or impossible. Yet, paradoxically, more scientists say AI pushes them to safer rather than riskier research (likely because of the availability of data)."
     },
     {
+      "id": "hf-2612.26075",
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.26075",
+      "publishedAtMs": 1797379200000,
+      "archivedAtMs": 1797512336094,
+      "verbatimExcerpt": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical…"
+    },
+    {
+      "id": "hf-2612.26709",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.26709",
+      "publishedAtMs": 1797379200000,
+      "archivedAtMs": 1797512336094,
+      "verbatimExcerpt": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for…"
+    },
+    {
       "id": "vip-swyx-01a27bac-5d03-7344-8dac-17249e984ae7",
       "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
       "source": "VIPBlog",
@@ -238,6 +494,17 @@
       "publishedAtMs": 1797366840253,
       "archivedAtMs": 1797486516951,
       "verbatimExcerpt": "everything, much of which no living person has ever read, and it is all locked away."
+    },
+    {
+      "id": "lab-openai-dexdynamic-weird-machine-programming",
+      "title": "Dynamic Weird Machine Programming",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "publishedAtMs": 1797357600000,
+      "archivedAtMs": 1797512336094,
+      "verbatimExcerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought. Driving a live heap corruption exploit with a reasoning model. By…"
     },
     {
       "id": "rd-street-1ylehhk",
@@ -351,6 +618,28 @@
       "publishedAtMs": 1797292800000,
       "archivedAtMs": 1797486516951,
       "verbatimExcerpt": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. We introduce RehearseBot, a multi-agent framework that reconstructs observed…"
+    },
+    {
+      "id": "hf-2612.23913",
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.23913",
+      "publishedAtMs": 1797292800000,
+      "archivedAtMs": 1797512336094,
+      "verbatimExcerpt": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states…"
+    },
+    {
+      "id": "hf-2612.21769",
+      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.21769",
+      "publishedAtMs": 1797292800000,
+      "archivedAtMs": 1797512336094,
+      "verbatimExcerpt": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook…"
     },
     {
       "id": "vip-willison-llisonnet2026Dec14refactoring-tables",
@@ -789,6 +1078,17 @@
           "quote": "We evaluate 18 open-weight and proprietary decision models, with aggregate accuracy ranging from 44.3% to 76.2% with substantial headroom across both open and proprietary systems."
         }
       ]
+    },
+    {
+      "id": "hf-2612.23105",
+      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.23105",
+      "publishedAtMs": 1797206400000,
+      "archivedAtMs": 1797512336094,
+      "verbatimExcerpt": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM tell the VLA?…"
     },
     {
       "id": "vip-willison-llisonnet2026Dec13shot-scraper-video",
@@ -11757,14 +12057,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
