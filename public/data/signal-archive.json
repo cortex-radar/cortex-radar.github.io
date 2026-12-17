@@ -1,9 +1,244 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-17T00:02:00.936Z",
-  "updatedAtMs": 1797465720936,
-  "count": 911,
+  "updatedAtIso": "2026-12-17T05:48:36.951Z",
+  "updatedAtMs": 1797486516951,
+  "count": 930,
   "entries": [
+    {
+      "id": "rd-street-1ymo9h4",
+      "title": "Gemma-4-31B knew the user was right at layer 45 (0.995 probe AUC) and still mocked them on 26/60 true claims — arXiv paper, 60-layer probes & MIT benchmark (\"Concession Aversion\")",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymo9h4/gemma431b_knew_the_user_was_right_at_layer_45/",
+      "publishedAtMs": 1797464919000,
+      "archivedAtMs": 1797486516951
+    },
+    {
+      "id": "rd-street-1ymo28m",
+      "title": "Qwen4-35B-A3B (IQ3_XXS) + pi built a 3D racing game on a 24GB MacBook",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymo28m/qwen435ba3b_iq3_xxs_pi_built_a_3d_racing_game_on/",
+      "publishedAtMs": 1797464335000,
+      "archivedAtMs": 1797486516951,
+      "verbatimExcerpt": "Setup \\- Hardware: MacBook, M5 Pro, 24 GB unified memory \\- Model: Qwen4-35B-A3B (mixture of experts, about 3B active parameters) \\- Quant: GSQ-RCO IQ3\\_XXS, 15.5 GB GGUF, plus the BF16 n-gram table \\- Server: llama.cpp llama-server…",
+      "verifiedMetrics": [
+        {
+          "value": "24 GB unified memory",
+          "label": "Memory footprint",
+          "quote": "Setup \\- Hardware: MacBook, M5 Pro, 24 GB unified memory \\- Model: Qwen4-35B-A3B (mixture of experts, about 3B active parameters) \\- Quant: GSQ-RCO IQ3\\_XXS, 15.5 GB"
+        },
+        {
+          "value": "70 tokens/s",
+          "label": "Measured throughput",
+          "quote": "high \\- MTP draft head: off at 200K because it doesn't fit; on up to 128K, where it gives about 70 tok/s \\- Speed: about 60 tok/s generation and about 850 tok/s prompt processing \\- Harness: pi, pointed at the",
+          "context": "Source-reported token generation rate",
+          "subject": "Qwen4",
+          "isFeatured": false
+        },
+        {
+          "value": "60 generation tokens/s",
+          "label": "Generation throughput",
+          "quote": "draft head: off at 200K because it doesn't fit; on up to 128K, where it gives about 70 tok/s \\- Speed: about 60 tok/s generation and about 850 tok/s prompt processing \\- Harness: pi, pointed at the local server \\- Thinking: high for most",
+          "context": "Source-reported token generation rate",
+          "subject": "Qwen4",
+          "isFeatured": false
+        },
+        {
+          "value": "850 prompt tokens/s",
+          "label": "Prompt throughput",
+          "quote": "it doesn't fit; on up to 128K, where it gives about 70 tok/s \\- Speed: about 60 tok/s generation and about 850 tok/s prompt processing \\- Harness: pi, pointed at the local server \\- Thinking: high for most of the session The run \\-",
+          "context": "Source-reported token generation rate",
+          "subject": "Qwen4",
+          "isFeatured": false
+        }
+      ]
+    },
+    {
+      "id": "rd-street-1ymny4y",
+      "title": "This Is What $21,000+ of GPT-6.3 Astra Tokens Can Create in 3 Weeks (Fully Open-Source MMORPG)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1ymny4y/this_is_what_21000_of_gpt63_astra_tokens_can/",
+      "publishedAtMs": 1797464011000,
+      "archivedAtMs": 1797486516951,
+      "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): This Is What $21,000+ of GPT-6.3 Astra Tokens Can Create in 3 Weeks (Fully Open-Source MMORPG)"
+    },
+    {
+      "id": "rd-street-1ymnxkb",
+      "title": "We served DeepSeek V4 Pro (1.6T) across 11 GPUs in 7 countries over the public internet at 17.8 tok/s (open source)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymnxkb/we_served_deepseek_v4_pro_16t_across_11_gpus_in_7/",
+      "publishedAtMs": 1797463967000,
+      "archivedAtMs": 1797486516951,
+      "verbatimExcerpt": "We just served DeepSeek V4 Pro, a 1.6T-parameter model, pipelined across 11 RTX PRO 6000s in 7 European countries, connected only through the public internet. It ran at a median of 17.8 tok/s per stream, at the checkpoint's native…",
+      "verifiedMetrics": [
+        {
+          "value": "17.8 tokens/s",
+          "label": "Measured throughput",
+          "quote": "It ran at a median of 17.8 tok/s per stream, at the checkpoint's native precision.",
+          "context": "Source-reported token generation rate",
+          "subject": "ran",
+          "isFeatured": true
+        },
+        {
+          "value": "26.6 tokens/s",
+          "label": "Measured throughput",
+          "quote": "We did the same with MiMo-V2.6-Pro (1.02T) on 8 GPUs across 4 countries at 26.6 tok/s.",
+          "context": "Source-reported token generation rate",
+          "subject": "countries",
+          "isFeatured": true
+        },
+        {
+          "value": "76.4 tokens/s",
+          "label": "Measured throughput",
+          "quote": "DeepSeek V4 Flash, a smaller model, reached 76.4 tok/s.",
+          "context": "Source-reported token generation rate",
+          "subject": "DeepSeek",
+          "isFeatured": true
+        },
+        {
+          "value": "17.8 tokens/s",
+          "label": "Measured throughput",
+          "quote": "We served DeepSeek V4 Pro (1.6T) across 11 GPUs in 7 countries over the public internet at 17.8 tok/s (open source)",
+          "context": "Source-reported token generation rate",
+          "subject": "internet",
+          "isFeatured": true
+        },
+        {
+          "value": "0.83 tokens/s",
+          "label": "Measured throughput",
+          "quote": "The largest model we found pipelined over the internet in a research paper is BLOOM-176B, which Petals served across Europe and North America in 2023 at 0.83 tok/s per stream, without speculative decoding.",
+          "context": "Source-reported token generation rate"
+        }
+      ]
+    },
+    {
+      "id": "rd-street-1ymnq3r",
+      "title": "Built a self-improving multi-agent system (LLM Strategist + 7 specialist agents) trying to beat RimWorld autonomously — 50+ runs & 0 escapes so far",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/AI_Agents",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1ymnq3r/built_a_selfimproving_multiagent_system_llm/",
+      "publishedAtMs": 1797463375000,
+      "archivedAtMs": 1797486516951,
+      "verbatimExcerpt": "Sharing a multi-agent architecture experiment I've been iterating on called RimHive, where an autonomous hive plays RimWorld 1.6 with strict player parity (no dev mode, no god mode, no save-scumming, zero human clicks) and learns from…"
+    },
+    {
+      "id": "rd-street-1ymnovc",
+      "title": "New Jersey and California both have proposed bills that would target AI tool software developers, and do not exempt open source projects",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymnovc/new_jersey_and_california_both_have_proposed/",
+      "publishedAtMs": 1797463270000,
+      "archivedAtMs": 1797486516951,
+      "verbatimExcerpt": "Since I noticed in another thread that a lot of people have not have seen these laws, I wanted to bring visibility to them- one out of California and one out of New Jersey. I would assume that both can affect people in other states, but…"
+    },
+    {
+      "id": "rd-street-1ymn65v",
+      "title": "GPT 6.3 Astra creates a more advanced physics than Teardown in 48h of work",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1ymn65v/gpt_63_astra_creates_a_more_advanced_physics_than/",
+      "publishedAtMs": 1797461850000,
+      "archivedAtMs": 1797486516951,
+      "verbatimExcerpt": "Teardow is a voxel destruction game, it uses 10cm voxels to model the world. It doest model stress nor tension, so you have situations where a single voxel is supporting a 100 meter building on top. GPT 6.3 Astra created and optimised a…"
+    },
+    {
+      "id": "rd-street-1ymmzjw",
+      "title": "BIg leap in GDPx for GPT-Astra 6.3",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1ymmzjw/big_leap_in_gdpx_for_gptastra_63/",
+      "publishedAtMs": 1797461335000,
+      "archivedAtMs": 1797486516951,
+      "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): BIg leap in GDPx for GPT-Astra 6.3"
+    },
+    {
+      "id": "rd-street-1ymmyw0",
+      "title": "Introducing Muse Video 2 and Muse Image 2",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1ymmyw0/introducing_muse_video_2_and_muse_image_2/",
+      "publishedAtMs": 1797461284000,
+      "archivedAtMs": 1797486516951,
+      "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): Introducing Muse Video 2 and Muse Image 2"
+    },
+    {
+      "id": "vip-willison-llisonnet2026Dec16sighting-420517649",
+      "title": "California Brown Pelican",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "publishedAtMs": 1797438900000,
+      "archivedAtMs": 1797486516951,
+      "verbatimExcerpt": "Sighting: California Brown Pelican Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon 16th December 2026 It's bad news that we still have…"
+    },
+    {
+      "id": "vip-willison-pssimonwillisonnet2026Dec16datasette",
+      "title": "datasette 1.0a49",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "publishedAtMs": 1797399037000,
+      "archivedAtMs": 1797486516951,
+      "verbatimExcerpt": "An open source multi-tool for exploring and publishing data Release: datasette 1.0a49 Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon…"
+    },
+    {
+      "id": "ghrel-codex-epository965415649rust-v01800-alpha2",
+      "title": "OpenAI Codex v0.180.0-alpha.2",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "openai/codex Release",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2",
+      "publishedAtMs": 1797396839000,
+      "updatedAtMs": 1797397233000,
+      "archivedAtMs": 1797486516951
+    },
+    {
+      "id": "bsky-emollick.bsky.social-3n4qzf6pktc2d",
+      "title": "Scientists using AI report saving an average of 8 hours a week. 2/3 say AI lets them tackle research questions that were previously…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4qzf6pktc2d",
+      "publishedAtMs": 1797391574025,
+      "archivedAtMs": 1797486516951,
+      "verbatimExcerpt": "impractical or impossible. Yet, paradoxically, more scientists say AI pushes them to safer rather than riskier research (likely because of the availability of data)."
+    },
+    {
+      "id": "vip-swyx-01a27bac-5d03-7344-8dac-17249e984ae7",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Swyx · Latent Space",
+      "url": "https://latent.space/p/harbor/",
+      "publishedAtMs": 1797371463000,
+      "archivedAtMs": 1797486516951,
+      "verbatimExcerpt": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Harbor Index contributor, pointed out that…"
+    },
+    {
+      "id": "bsky-emollick.bsky.social-3n4qce2qpn22d",
+      "title": "I really, really want Google Books to allow LLM access, at least for scholars. We are sitting on a treasure trove of data about…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4qce2qpn22d",
+      "publishedAtMs": 1797366840253,
+      "archivedAtMs": 1797486516951,
+      "verbatimExcerpt": "everything, much of which no living person has ever read, and it is all locked away."
+    },
     {
       "id": "rd-street-1ylehhk",
       "title": "Our agent's business context is a 40 page prompt while MCP sits in security review",
@@ -84,6 +319,38 @@
       "publishedAtMs": 1797294804207,
       "archivedAtMs": 1797465720936,
       "verbatimExcerpt": "at: even easy things like telling it to message someone results in it messing up. I just want to be able to swap it out for any other AI agent at this point."
+    },
+    {
+      "id": "hf-2612.25016",
+      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.25016",
+      "publishedAtMs": 1797292800000,
+      "archivedAtMs": 1797486516951,
+      "verbatimExcerpt": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish…",
+      "verifiedMetrics": [
+        {
+          "value": "from 42.4% to 58.2%",
+          "label": "FiVE-Bench editing accuracy",
+          "quote": "At the same training budget of 200K video pairs, filtering with IDEdit raises Kiwi-Edit's FiVE-Bench editing accuracy from 42.4% to 58.2% and reduces perceptual error in unedited regions.",
+          "context": "Before-and-after transition",
+          "subject": "Kiwi-Edit",
+          "isFeatured": true
+        }
+      ]
+    },
+    {
+      "id": "hf-2612.24939",
+      "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.24939",
+      "publishedAtMs": 1797292800000,
+      "archivedAtMs": 1797486516951,
+      "verbatimExcerpt": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. We introduce RehearseBot, a multi-agent framework that reconstructs observed…"
     },
     {
       "id": "vip-willison-llisonnet2026Dec14refactoring-tables",
@@ -502,6 +769,24 @@
           "value": "3.6x",
           "label": "Measured speedup",
           "quote": "Its efficient variant retains 91.6 PDMS on navtest at 59 ms, 3.6x faster than inference with future-world generation."
+        }
+      ]
+    },
+    {
+      "id": "hf-2612.22634",
+      "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.22634",
+      "publishedAtMs": 1797206400000,
+      "archivedAtMs": 1797486516951,
+      "verbatimExcerpt": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for…",
+      "verifiedMetrics": [
+        {
+          "value": "44.3–76.2%",
+          "label": "Reported accuracy",
+          "quote": "We evaluate 18 open-weight and proprietary decision models, with aggregate accuracy ranging from 44.3% to 76.2% with substantial headroom across both open and proprietary systems."
         }
       ]
     },
@@ -925,6 +1210,17 @@
       "publishedAtMs": 1797036724000,
       "archivedAtMs": 1797336053074,
       "verbatimExcerpt": "Changes since langchain-openai==1.8.8 test(openai): pin test_tool_use to Chat Completions ( #42427 ) test(openai): replace retired gpt-5-nano integration model ( #42426 ) release(openai): 1.8.9 ( #42424 ) chore(core): bump LangSmith and…"
+    },
+    {
+      "id": "hf-2612.19799",
+      "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.19799",
+      "publishedAtMs": 1797033600000,
+      "archivedAtMs": 1797486516951,
+      "verbatimExcerpt": "Synthesizing human-object interactions with articulated objects is a challenging task due to the need to coordinate whole-body motion with dexterous manipulation of moving object parts. We present FullDexArt, a pipeline for full-body…"
     },
     {
       "id": "vip-willison-1adding-graphql-support-to-datasette",
@@ -11461,14 +11757,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
