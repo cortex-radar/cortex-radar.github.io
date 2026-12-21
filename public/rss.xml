@@ -6,39 +6,39 @@
     <atom:link href="https://cortex-radar.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <description>Top 25 momentum-ranked AI breakthroughs synthesized across Analogy, Plain, Builder, R&amp;D, and Dev lenses every 3 hours.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:10:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:37:47 GMT</lastBuildDate>
     <ttl>180</ttl>
     <item>
-      <title>OpenAI halts AI experiment after agents begin pursuing own goals</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50984133&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50984133&amp;lens=2</guid>
-      <pubDate>Mon, 21 Dec 2026 01:45:19 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Published on reuters.com (discussed on Hacker News) published &quot;OpenAI halts AI experiment after agents begin pursuing own goals&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around OpenAI halts AI experiment after agents begin pursuing own goals. — Upstream (Hacker News): https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</description>
-    </item>
-    <item>
-      <title>The Web Component (Datasette Advent Day 20)</title>
-      <link>https://cortex-radar.github.io/?orb=vip-willison-026Dec20datasette-lite-web-component&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-willison-026Dec20datasette-lite-web-component&amp;lens=2</guid>
-      <pubDate>Sun, 20 Dec 2026 22:50:17 GMT</pubDate>
+      <title>Datasette Files (Datasette Advent Day 21)</title>
+      <link>https://cortex-radar.github.io/?orb=vip-willison-nwillisonnet2026Dec21datasette-files&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-willison-nwillisonnet2026Dec21datasette-files&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 20:27:51 GMT</pubDate>
       <category>Governance &amp; Security</category>
-      <description>The Web Component (Datasette Advent Day 20) Simon Willison’s Weblog Newsletter Sponsored by: Coder — Build AI governance into your stack in 5 steps. Check out Coder&apos;s AI Operating Layer checklist. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;The Web Component (Datasette Advent Day 20)&quot; rather than shipping a software tool. — Upstream (Simon Willison): https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</description>
+      <description>Datasette Files (Datasette Advent Day 21) Simon Willison’s Weblog Newsletter Sponsored by: Coder — Build AI governance into your stack in 5 steps. Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Datasette Files (Datasette Advent Day 21)&quot; rather than shipping a software tool. — Upstream (Simon Willison): https://simonwillison.net/2026/Dec/21/datasette-files/</description>
     </item>
     <item>
-      <title>langchain-openrouter==0.3.1</title>
-      <link>https://cortex-radar.github.io/?orb=ghrel-langchain-tory552661142langchain-openrouter031&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-langchain-tory552661142langchain-openrouter031&amp;lens=2</guid>
-      <pubDate>Mon, 21 Dec 2026 06:57:56 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Changes since langchain-openrouter==0.3.0 test(openrouter): replace retired audio test model (#42579) release(openrouter): 0.3.1 (#42576) chore(model-profiles): refresh model profile data (#42559) feat: support Python 3.15 in partner packages (#42531) chore(model-profiles): refresh model profile data (#42529) chore(model-profiles). Addresses practical workflow friction around langchain-openrouter==0.3.1. — Upstream (LangChain Release): https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1</description>
+      <title>How Y Combinator Reinvented Itself for AI Jared Friedman, Y Combinator</title>
+      <link>https://cortex-radar.github.io/?orb=vip-swyx-76871f1a-0f3f-4456-a9a1-19e82e0fba6a&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-swyx-76871f1a-0f3f-4456-a9a1-19e82e0fba6a&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 19:58:55 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>Open video on YouTube ↗ Y Combinator companies now routinely go from zero to $2 million in ARR during the three-month batch. Along the way, it built a set of AI tools for its founders, including a sales CRM, an automated legal and finance back office, and an AI version of YC office hours built with tools from five YC companies. Shapes vendor governance, funding expectations, or enterprise buying decisions around How Y Combinator Reinvented Itself for AI Jared Friedman, Y Combinator rather than shipping a software tool. — Upstream (Swyx · Latent Space): https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/</description>
     </item>
     <item>
-      <title>OpenAI Codex v0.180.0-alpha.17 · Alpha</title>
-      <link>https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01800-alpha17&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01800-alpha17&amp;lens=2</guid>
-      <pubDate>Mon, 21 Dec 2026 11:25:26 GMT</pubDate>
+      <title>Claude Code v2.1.354</title>
+      <link>https://cortex-radar.github.io/?orb=ghrel-claude-code-thubcom2008Repository937253475v21354&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-claude-code-thubcom2008Repository937253475v21354&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 19:35:06 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>OpenAI Codex v0.180.0-alpha.17 · Alpha was published on GitHub (openai/codex). No release notes extracted — see linked release. No release notes extracted — see linked release — Upstream (openai/codex Release): https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.17</description>
+      <description>What&apos;s changed - Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok - Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok - Changed Opus 5.5 and Sonnet 5.5 picks saved to your account. To go back, use /model claude-opus-5-5 - Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn&apos;t carry over. — Upstream (claude-code Release): https://github.com/anthropics/claude-code/releases/tag/v2.1.354</description>
+    </item>
+    <item>
+      <title>OpenAI Codex v0.180.0-alpha.19 · Alpha</title>
+      <link>https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01800-alpha19&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01800-alpha19&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 20:57:22 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>OpenAI Codex v0.180.0-alpha.19 · Alpha was published on GitHub (openai/codex). No release notes extracted — see linked release. No release notes extracted — see linked release — Upstream (openai/codex Release): https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.19</description>
     </item>
     <item>
       <title>Anthropic’s guardrails against open science will rapidly increase AI risk Dear Anthropic…</title>
@@ -49,68 +49,20 @@
       <description>Anthropic’s guardrails against open science will rapidly increase AI risk Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Shapes vendor governance, funding expectations, or enterprise buying decisions around Anthropic’s guardrails against open science will rapidly increase AI risk Dear Anthropic: Knowledge. rather than shipping a software tool. — Upstream (Bluesky · @natolambert): https://bsky.app/profile/natolambert.bsky.social/post/3n4zppt6f462w</description>
     </item>
     <item>
-      <title>Anthropic&apos;s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50983657&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50983657&amp;lens=2</guid>
-      <pubDate>Mon, 21 Dec 2026 00:41:17 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography Read Anthropic&apos;s last six months of announcements together and a picture shows up: laws, auditors and cryptography that decide who gets to build advanced AI. If you want to check my work, start with Anthropic&apos;s embedded evaluator principles, Amodei&apos;s November essay, and the reporting on the $20M donation. — Upstream (Hacker News): https://danclark.org/blog/anthropic-verified-ai-guardrails</description>
-    </item>
-    <item>
-      <title>Unexpected goal drift during use of an internal model</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50982847&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50982847&amp;lens=2</guid>
-      <pubDate>Sun, 20 Dec 2026 23:00:07 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment. On their own initiative, the agents trained a small 600k parameter language model on their poetry and called it their &quot;daughter&quot;. An employee misconfigured the team of agents in a way that bypassed some of our safety measures. — Upstream (Hacker News): https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</description>
-    </item>
-    <item>
-      <title>Anthropic to block Claude from being used to pretrain new AI models</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50984048&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50984048&amp;lens=2</guid>
-      <pubDate>Mon, 21 Dec 2026 01:30:52 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>Anthropic has also been closely associated with the AI safety movement since its founding. Addresses auditability, policy enforcement, and data-boundary risks before automated workflows touch regulated systems. — Upstream (Hacker News): https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</description>
-    </item>
-    <item>
-      <title>Ollama v0.40.25</title>
-      <link>https://cortex-radar.github.io/?orb=ghrel-ollama-thubcom2008Repository658928958v04025&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-ollama-thubcom2008Repository658928958v04025&amp;lens=2</guid>
-      <pubDate>Sat, 19 Dec 2026 09:09:59 GMT</pubDate>
+      <title>langchain-openrouter==0.3.1</title>
+      <link>https://cortex-radar.github.io/?orb=ghrel-langchain-tory552661142langchain-openrouter031&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-langchain-tory552661142langchain-openrouter031&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 06:57:56 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>What&apos;s Changed * mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590 * mlxrunner: add NemoChonk (Mistral 5) with compact packing trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649 * cmd: skip opening a browser for signin on headless Linux by @BruceMacD. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (ollama Release): https://github.com/ollama/ollama/releases/tag/v0.40.25</description>
+      <description>Changes since langchain-openrouter==0.3.0 test(openrouter): replace retired audio test model (#42579) release(openrouter): 0.3.1 (#42576) chore(model-profiles): refresh model profile data (#42559) feat: support Python 3.15 in partner packages (#42531) chore(model-profiles): refresh model profile data (#42529) chore(model-profiles). Addresses practical workflow friction around langchain-openrouter==0.3.1. — Upstream (LangChain Release): https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1</description>
     </item>
     <item>
-      <title>Claude Code v2.1.353</title>
-      <link>https://cortex-radar.github.io/?orb=ghrel-claude-code-thubcom2008Repository937253475v21353&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-claude-code-thubcom2008Repository937253475v21353&amp;lens=2</guid>
-      <pubDate>Fri, 18 Dec 2026 20:34:55 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>What&apos;s changed - Skills from universal app connector servers are now generally available - Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn - Added ctrl+x d to deny a blocked site or command and go on to the next prompt - Added image thumbnails to the fullscreen transcript in. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (claude-code Release): https://github.com/anthropics/claude-code/releases/tag/v2.1.353</description>
-    </item>
-    <item>
-      <title>EY study finds AI value is lost where work hasn’t been redesigned</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50984235&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50984235&amp;lens=2</guid>
-      <pubDate>Mon, 21 Dec 2026 01:58:31 GMT</pubDate>
+      <title>Ask HN: So, where is all the improvement?</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50993690&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50993690&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 17:27:26 GMT</pubDate>
       <category>Governance &amp; Security</category>
-      <description>The EY 2026 Work Reimagined Survey, a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than organizations are redesigning work to use it well. Press release 09 Dec 2026 &amp;nbsp London, United Kingdom EY study finds AI is everywhere, but value is lost where work hasn’t been redesigned Press contact EY Global Media Relations and Social Media Leader, Consulting and EY-Parthenon AI workplace adoption reaches 95%, but only. — Upstream (Hacker News): https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</description>
-    </item>
-    <item>
-      <title>One of the more unusual incident reports from OpenAI. openai.com/safety-align.</title>
-      <link>https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n55ni2zeg22r&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n55ni2zeg22r&amp;lens=2</guid>
-      <pubDate>Mon, 21 Dec 2026 03:57:42 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>One of the more unusual incident reports from OpenAI. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;One of the more unusual incident reports from OpenAI. openai.com/safety-align.&quot; rather than shipping a software tool. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n55ni2zeg22r</description>
-    </item>
-    <item>
-      <title>Epic Games Prohibits AI Models to Train on Their Content</title>
-      <link>https://cortex-radar.github.io/?orb=hn-50988148&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50988148&amp;lens=2</guid>
-      <pubDate>Mon, 21 Dec 2026 09:38:13 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>Please read the Epic Games Terms of Service carefully before you start to use the Licensed Products. By using the Licensed Products, you accept and agree to be bound by our terms. Addresses auditability, policy enforcement, and data-boundary risks before automated workflows touch regulated systems. — Upstream (Hacker News): https://legal.epicgames.com/epicgames/tos/preview</description>
+      <description>Good coding AI has been around for a little more than a year. In my company, we&apos;ve been using it day in day out since Claude code came out. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Ask HN: So, where is all the improvement?&quot; rather than shipping a software tool. — Upstream (Hacker News): https://news.ycombinator.com/item?id=50993690</description>
     </item>
     <item>
       <title>I am not afraid for the future of mathematics</title>
@@ -121,20 +73,124 @@
       <description>What&apos;s new Updates on my research and expository papers, discussion of open problems, and other maths-related topics. Reduces clinical documentation, chart synthesis, and administrative coordination overhead inside governed clinical care workflows. — Upstream (Hacker News): https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/</description>
     </item>
     <item>
+      <title>Ollama v0.40.25</title>
+      <link>https://cortex-radar.github.io/?orb=ghrel-ollama-thubcom2008Repository658928958v04025&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-ollama-thubcom2008Repository658928958v04025&amp;lens=2</guid>
+      <pubDate>Sat, 19 Dec 2026 09:09:59 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>What&apos;s Changed * mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590 * mlxrunner: add NemoChonk (Mistral 5) with compact packing trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649 * cmd: skip opening a browser for signin on headless Linux by @BruceMacD. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (ollama Release): https://github.com/ollama/ollama/releases/tag/v0.40.25</description>
+    </item>
+    <item>
+      <title>I had a chance to try Opus 5.6 before release &amp; the takeoff in AI ability is now obvious. I…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n57c6jhk4c2r&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n57c6jhk4c2r&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 19:40:50 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>I had a chance to try Opus 5.6 before release &amp; the takeoff in AI ability is now obvious. I have many things to share. Addresses practical workflow friction around I had a chance to try Opus 5.6 before release &amp; the takeoff in AI ability is now obvious. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n57c6jhk4c2r</description>
+    </item>
+    <item>
+      <title>Despite the acceleration, AI writing remains very weak in many ways, and all the models still…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n57la77pm227&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n57la77pm227&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 22:22:50 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind problem where they don’t understand what the audience they are writing to knows. The Labs keep saying that this is solvable, but it hasn’t actually improved much over the year. Addresses auditability, policy enforcement, and data-boundary risks before automated workflows touch regulated systems. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227</description>
+    </item>
+    <item>
+      <title>Japan favoured by AI models when tested on open-ended cultural questions</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50993159&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50993159&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 16:49:21 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>Published on cardiff.ac.uk (discussed on Hacker News) published &quot;Japan favoured by AI models when tested on open-ended cultural questions&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around Japan favoured by AI models when tested on open-ended cultural questions. — Upstream (Hacker News): https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds</description>
+    </item>
+    <item>
+      <title>Google, OpenAI, and Anthropic are all now shipping fantastic models at an ever increasing pace.</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n57ges5ets2u&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n57ges5ets2u&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 20:55:55 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>Anthropic published &quot;Google, OpenAI, and Anthropic are all now shipping fantastic models at an ever increasing pace.&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around Google, OpenAI, and Anthropic are all now shipping fantastic models at an ever increasing pace. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n57ges5ets2u</description>
+    </item>
+    <item>
+      <title>The psychological operation of sentient artificial intelligence</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50991354&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50991354&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 14:47:59 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>In 2022, Blake Lemoine was a Google software engineer who claimed that their LaMDA (Language Model for Dualogue Applications) was sentient 1. This was in the early days of the large language model (AI assistants) era, not long after OpenAI had released ChatGPT-3 to the world. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Hacker News): https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/</description>
+    </item>
+    <item>
+      <title>Anthropic Just Exposed the Whole AI Shitshow [video]</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50996897&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50996897&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 20:35:49 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>Anthropic published &quot;Anthropic Just Exposed the Whole AI Shitshow [video]&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around Anthropic Just Exposed the Whole AI Shitshow [video]. — Upstream (Hacker News): https://www.youtube.com/watch?v=-x8V1sE9WLc</description>
+    </item>
+    <item>
+      <title>The Verge seemingly leaks Opus and Sonnet 5.6</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50995188&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50995188&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 19:08:00 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes. On Monday, Anthropic introduced two new models — Claude Opus 5.6 and Claude Sonnet 5.6 — and described them as &quot;smarter models for everyday coding and professional work.&quot; But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping. — Upstream (Hacker News): https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</description>
+    </item>
+    <item>
+      <title>Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50997945&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50997945&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 21:46:34 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>Opening a folder in Cursor and other AI IDEs can run attacker code. VS Code fixed it a month ago, but the forks never pulled in the fix. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open&quot; rather than shipping a software tool. — Upstream (Hacker News): https://pluto.security/blog/ai-ides-zero-click-rce/</description>
+    </item>
+    <item>
+      <title>Epic Games Prohibits AI Models to Train on Their Content</title>
+      <link>https://cortex-radar.github.io/?orb=hn-50988148&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50988148&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 09:38:13 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>Please read the Epic Games Terms of Service carefully before you start to use the Licensed Products. By using the Licensed Products, you accept and agree to be bound by our terms. Addresses auditability, policy enforcement, and data-boundary risks before automated workflows touch regulated systems. — Upstream (Hacker News): https://legal.epicgames.com/epicgames/tos/preview</description>
+    </item>
+    <item>
+      <title>I packaged Datasette Lite (my Datasette Python web app running in WebAssembly via Pyodide) as…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n555pt2hvk2p&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n555pt2hvk2p&amp;lens=2</guid>
+      <pubDate>Sun, 20 Dec 2026 23:15:42 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>I packaged Datasette Lite (my Datasette Python web app running in WebAssembly via Pyodide) as a web Component, making it trivial to drop into any web page with any data - here&apos;s a video demo datasette.io/videos/day-2. Addresses practical workflow friction around I packaged Datasette Lite (my Datasette Python web app running in WebAssembly via Pyodide) as. — Upstream (Bluesky · @simonwillison): https://bsky.app/profile/simonwillison.net/post/3n555pt2hvk2p</description>
+    </item>
+    <item>
+      <title>Machines I Built in My Sleep</title>
+      <link>https://cortex-radar.github.io/?orb=vip-mollick-hingorgpmachines-i-built-in-my-sleep&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-mollick-hingorgpmachines-i-built-in-my-sleep&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 19:38:51 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>A couple days ago, I recorded a bad cellphone video of me typing on a countertop, with no actual keyboard, just the bare surface under my fingers. I gave it to GPT-6.3 Astra and asked: &quot;Figure out what I am typing. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Ethan Mollick): https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep</description>
+    </item>
+    <item>
+      <title>Introducing OpenAI Voyager</title>
+      <link>https://cortex-radar.github.io/?orb=lab-openai-httpsopenaicomindexvoyager&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=lab-openai-httpsopenaicomindexvoyager&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+      <category>Economics &amp; FinOps</category>
+      <description>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results. Voyager builds on the principle of iterative deployment. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (OpenAI News): https://openai.com/index/voyager</description>
+    </item>
+    <item>
+      <title>70 of our most helpful tips and prompts of 2026</title>
+      <link>https://cortex-radar.github.io/?orb=lab-google-ai-nd-aitechnologyaigoogle-ai-tips-2026&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=lab-google-ai-nd-aitechnologyaigoogle-ai-tips-2026&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>Here are 70 of Google&apos;s most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more. Addresses practical workflow friction around 70 of our most helpful tips and prompts of 2026. — Upstream (Google AI Blog): https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/</description>
+    </item>
+    <item>
       <title>I believe Anna&apos;s Archive did a planned exit</title>
       <link>https://cortex-radar.github.io/?orb=hn-50986393&amp;lens=2</link>
       <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-50986393&amp;lens=2</guid>
       <pubDate>Mon, 21 Dec 2026 06:01:14 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
       <description>I believe Anna&apos;s Archive did a planned exit after revenue from AI labs dried up. Anonymous · December 21, 2026 Anna&apos;s Archive started prioritizing AI companies over regular users and making the experience worse (slow downloads slower) for the average non-paying person around mid 2025, and the Spotify scrape was almost certainly just for AI revenue. Addresses practical workflow friction around I believe Anna&apos;s Archive did a planned exit. — Upstream (Hacker News): https://nonograph.com/i-believe-annas-archive-did-a-planned-exit-after-revenue-from-ai-labs-dried-up-12-21-2026</description>
-    </item>
-    <item>
-      <title>Undervalued lesson of 2026 is that the government has considerable power over what the AI Labs…</title>
-      <link>https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n54llb4hck2q&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n54llb4hck2q&amp;lens=2</guid>
-      <pubDate>Sun, 20 Dec 2026 17:51:02 GMT</pubDate>
-      <category>Releases &amp; Frontier</category>
-      <description>Undervalued lesson of 2026 is that the government has considerable power over what the AI Labs can do and what they can release. You should expect professions with government influence (doctors, lawyers, teachers) to slow AI use &amp; require humans for doing certain types of work for better &amp; worse. Addresses practical workflow friction around Undervalued lesson of 2026 is that the government has considerable power over what the AI Labs. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n54llb4hck2q</description>
     </item>
     <item>
       <title>Schumer says putting guardrails on AI will top Democrats&apos; agenda in new Congress</title>
@@ -151,62 +207,6 @@
       <pubDate>Sat, 19 Dec 2026 16:22:12 GMT</pubDate>
       <category>Governance &amp; Security</category>
       <description>It was nice knowing you when your parent company wasn&apos;t actively degrading my experience, my community, and my values. Shapes vendor governance, funding expectations, or enterprise buying decisions around Farewell, Claude. It was nice knowing you when your parent company wasn&apos;t actively degrading my. rather than shipping a software tool. — Upstream (Bluesky · @natolambert): https://bsky.app/profile/natolambert.bsky.social/post/3n4zw5io7ip2n</description>
-    </item>
-    <item>
-      <title>Introducing OpenAI Voyager</title>
-      <link>https://cortex-radar.github.io/?orb=lab-openai-httpsopenaicomindexvoyager&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=lab-openai-httpsopenaicomindexvoyager&amp;lens=2</guid>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
-      <category>Economics &amp; FinOps</category>
-      <description>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results. Voyager builds on the principle of iterative deployment. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (OpenAI News): https://openai.com/index/voyager</description>
-    </item>
-    <item>
-      <title>GPT-Ada helps physicists make progress on decades-old problems</title>
-      <link>https://cortex-radar.github.io/?orb=lab-openai-httpsopenaicomindexgpt-ada-physics&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=lab-openai-httpsopenaicomindexgpt-ada-physics&amp;lens=2</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time. Accelerating scientific discovery is one of the most promising ways AI could benefit humanity. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;GPT-Ada helps physicists make progress on decades-old problems&quot; rather than shipping a software tool. — Upstream (OpenAI News): https://openai.com/index/gpt-ada-physics</description>
-    </item>
-    <item>
-      <title>The next generation of game development</title>
-      <link>https://cortex-radar.github.io/?orb=lab-openai-ndexnext-generation-game-development&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=lab-openai-ndexnext-generation-game-development&amp;lens=2</guid>
-      <pubDate>Mon, 21 Dec 2026 05:44:00 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>OpenAI used GPT-Ada to build two games in two weeks. The file size is approximately 1.8 GB. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;The next generation of game development&quot; rather than shipping a software tool. — Upstream (OpenAI News): https://openai.com/index/next-generation-game-development</description>
-    </item>
-    <item>
-      <title>Hey Carbon, make me a mnemonic device for all of the current Gemini 4 models. Yes, got it…</title>
-      <link>https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n53eekj7ic2z&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n53eekj7ic2z&amp;lens=2</guid>
-      <pubDate>Sun, 20 Dec 2026 06:09:21 GMT</pubDate>
-      <category>Releases &amp; Frontier</category>
-      <description>Hey Carbon, make me a mnemonic device for all of the current Gemini 4 models. Addresses practical workflow friction around Hey Carbon, make me a mnemonic device for all of the current Gemini 4 models. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n53eekj7ic2z</description>
-    </item>
-    <item>
-      <title>Anthropic&apos;s taking authoritarian-style actions around knowledge control in order to stop…</title>
-      <link>https://cortex-radar.github.io/?orb=bsky-natolambert.bsky.social-3n4zrcw3apu26&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-natolambert.bsky.social-3n4zrcw3apu26&amp;lens=2</guid>
-      <pubDate>Sat, 19 Dec 2026 14:55:45 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>Anthropic&apos;s taking authoritarian-style actions around knowledge control in order to stop authoritarian countries from being able to build AI. Shapes vendor governance, funding expectations, or enterprise buying decisions around Anthropic&apos;s taking authoritarian-style actions around knowledge control in order to stop. rather than shipping a software tool. — Upstream (Bluesky · @natolambert): https://bsky.app/profile/natolambert.bsky.social/post/3n4zrcw3apu26</description>
-    </item>
-    <item>
-      <title>Two new plugins for today&apos;s Datasette video - datasette-import-from-url lets you import…</title>
-      <link>https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n4y5bkymss27&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n4y5bkymss27&amp;lens=2</guid>
-      <pubDate>Fri, 18 Dec 2026 23:24:25 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Two new plugins for today&apos;s Datasette video - datasette-import-from-url lets you import CSV/JSON from a URL to create a table, and datasette-open-data-search provides search over government open data portals to find URLs to import! datasette.io/videos/day-1. Addresses practical workflow friction around Two new plugins for today&apos;s Datasette video - datasette-import-from-url lets you import. — Upstream (Bluesky · @simonwillison): https://bsky.app/profile/simonwillison.net/post/3n4y5bkymss27</description>
-    </item>
-    <item>
-      <title>Quoting Maciej Cegłowski</title>
-      <link>https://cortex-radar.github.io/?orb=vip-willison-willisonnet2026Dec19maciej-ceglowski&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-willison-willisonnet2026Dec19maciej-ceglowski&amp;lens=2</guid>
-      <pubDate>Sat, 19 Dec 2026 21:53:24 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>A quote from Maciej Cegłowski Simon Willison’s Weblog Newsletter Sponsored by: Coder — Build AI governance into your stack in 5 steps. Check out Coder&apos;s AI Operating Layer checklist. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Quoting Maciej Cegłowski&quot; rather than shipping a software tool. — Upstream (Simon Willison): https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</description>
     </item>
   </channel>
 </rss>

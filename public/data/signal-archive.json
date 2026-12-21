@@ -1,9 +1,20 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-21T15:10:42.342Z",
-  "updatedAtMs": 1797865842342,
-  "count": 1019,
+  "updatedAtIso": "2026-12-21T22:37:47.063Z",
+  "updatedAtMs": 1797892667063,
+  "count": 1048,
   "entries": [
+    {
+      "id": "ghrel-codex-pository965415649rust-v01800-alpha17",
+      "title": "OpenAI Codex v0.180.0-alpha.17",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "openai/codex Release",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.17",
+      "publishedAtMs": 1797852326000,
+      "updatedAtMs": 1797849108000,
+      "archivedAtMs": 1797892667063
+    },
     {
       "id": "ghrel-codex-pository965415649rust-v01800-alpha15",
       "title": "OpenAI Codex v0.180.0-alpha.15",
@@ -16,6 +27,92 @@
       "archivedAtMs": 1797865842342
     },
     {
+      "id": "bsky-emollick.bsky.social-3n55ni2zeg22r",
+      "title": "One of the more unusual incident reports from OpenAI. openai.com/safety-align...",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n55ni2zeg22r",
+      "publishedAtMs": 1797825462512,
+      "archivedAtMs": 1797892667063
+    },
+    {
+      "id": "hn-50984235",
+      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "publishedAtMs": 1797818311000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "LONDON, 9 DECEMBER 2026. The EY 2026 Work Reimagined Survey, a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than…",
+      "verifiedMetrics": [
+        {
+          "value": "8x",
+          "label": "Measured speedup",
+          "quote": "done to realize AI’s full value AI-confident employees – those best supported by their organizations – are 8x more likely to report high organizational performance The EY 2026 Work Reimagined study, a survey of 21,500"
+        },
+        {
+          "value": "90%",
+          "label": "Source-reported percentage",
+          "quote": "Nine in 10 (90%) AI-confident employees say AI can improve their overall effectiveness and believe it can help free up time for higher-value activities and support innovation."
+        },
+        {
+          "value": "86%",
+          "label": "Source-reported percentage",
+          "quote": "Meanwhile, 86% say it can improve collaboration with coworkers."
+        },
+        {
+          "value": "45%",
+          "label": "Source-reported percentage",
+          "quote": "Among AI-cautious employees only 45% say AI improves their job effectiveness, while less than one-third believe it can help free up time for high-value work (32%), support innovation (29%), or collaboration with coworkers (19%)."
+        }
+      ]
+    },
+    {
+      "id": "hn-50984133",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "publishedAtMs": 1797817519000,
+      "archivedAtMs": 1797892667063
+    },
+    {
+      "id": "hn-50984048",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "publishedAtMs": 1797816652000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "Anthropic has also been closely associated with the AI safety movement since its founding."
+    },
+    {
+      "id": "hn-50983657",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "publishedAtMs": 1797813677000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography Read Anthropic's last six months of announcements together and a picture shows up: laws, auditors and cryptography that decide who gets to build advanced AI. I…"
+    },
+    {
+      "id": "hn-50982847",
+      "title": "Unexpected goal drift during use of an internal model",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "publishedAtMs": 1797807607000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment. An employee misconfigured the team of agents in a way that bypassed some of…"
+    },
+    {
       "id": "hn-50982781",
       "title": "FAA Officials Privately Push for A.I. To Take over Some Air Traffic Duties",
       "source": "HackerNews",
@@ -24,6 +121,17 @@
       "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
       "publishedAtMs": 1797807155000,
       "archivedAtMs": 1797865842342
+    },
+    {
+      "id": "vip-willison-026Dec20datasette-lite-web-component",
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "publishedAtMs": 1797807017000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Coder — Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist. 20th December 2026 - Link Blog The Web Component (Datasette Advent Day 20). Datasette…"
     },
     {
       "id": "hn-50982629",
@@ -59,6 +167,17 @@
       "verbatimExcerpt": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads. - GitHub - deepseek-ai/3FS: A high-performance distributed file system designed to address the challenges of AI training…"
     },
     {
+      "id": "bsky-emollick.bsky.social-3n54llb4hck2q",
+      "title": "Undervalued lesson of 2026 is that the government has considerable power over what the AI Labs can do and what they can release. You…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n54llb4hck2q",
+      "publishedAtMs": 1797789062346,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "should expect professions with government influence (doctors, lawyers, teachers) to slow AI use & require humans for doing certain types of work for better & worse."
+    },
+    {
       "id": "hn-50977135",
       "title": "Ask HN: Future of AI?",
       "source": "HackerNews",
@@ -81,6 +200,27 @@
       "verbatimExcerpt": "If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic’s billionaire cofounder Jack Clark is telling everyone to rest up over the holidays because next year will be even more intense. “Next year it…"
     },
     {
+      "id": "bsky-emollick.bsky.social-3n53eekj7ic2z",
+      "title": "Hey Carbon, make me a mnemonic device for all of the current Gemini 4 models. Yes, got it, thank you.",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n53eekj7ic2z",
+      "publishedAtMs": 1797746961386,
+      "archivedAtMs": 1797892667063
+    },
+    {
+      "id": "vip-willison-willisonnet2026Dec19maciej-ceglowski",
+      "title": "Quoting Maciej Cegłowski",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "publishedAtMs": 1797717204000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "A quote from Maciej Cegłowski Simon Willison’s Weblog Newsletter Sponsored by: Coder — Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist. 19th December 2026 There was a sharp divide between…"
+    },
+    {
       "id": "x-fx-2134403535123231102",
       "title": "ollama run muse-glimmer-1.5 apache 2.0 license.",
       "source": "XBridge",
@@ -101,6 +241,17 @@
       "publishedAtMs": 1797633017000,
       "archivedAtMs": 1797865842342,
       "verbatimExcerpt": "in 28 hours, on their custom chip architecture, which was outside our training data. These early results demonstrate how AI can accelerate development for new hardware and help improve the performance of the infrastructure used to run AI…"
+    },
+    {
+      "id": "ghrel-claude-code-thubcom2008Repository937253475v21353",
+      "title": "Claude Code v2.1.353",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "claude-code Release",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "publishedAtMs": 1797626095000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "## What's changed - Skills from MCP servers are now generally available - Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn - Added `ctrl+x d` to deny a…"
     },
     {
       "id": "x-fx-2134018486599102683",
@@ -166,6 +317,17 @@
       "publishedAtMs": 1797616796000,
       "archivedAtMs": 1797865842342,
       "verbatimExcerpt": "says it is. It’s up to 30x more efficient, can prove that safeguards were applied, and can keep model architecture private."
+    },
+    {
+      "id": "vip-swyx-6f8e767a-abd8-4f2a-bcab-3fefd730f7a9",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Swyx · Latent Space",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "publishedAtMs": 1797616740000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "This week Databricks announced the open-sourcing of Unity Ontology, a context layer for data that was previously known as Genie Ontology. This follows on from last month’s release of a new version of Genie, the company’s “always-on…"
     },
     {
       "id": "x-fx-2133972242383986873",
@@ -256,6 +418,89 @@
       "verbatimExcerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time. A new voice model that can listen, speak, and see—all at the same time We’re introducing…"
     },
     {
+      "id": "hf-2612.30467",
+      "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.30467",
+      "publishedAtMs": 1797552000000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retention asymmetry…",
+      "verifiedMetrics": [
+        {
+          "value": "29–47%",
+          "label": "Reported drop",
+          "quote": "Across controlled and real merges, we uncover pervasive Silent Exclusive-Fact Loss: equal-weight averaging retains only 29-47% of branch-exclusive facts in MergeWorld, a selective drop that aggregate storing-parent loss cannot quantify or localize, whereas thresholded per-fact ΔNLL screens individual lost facts."
+        },
+        {
+          "value": "+32 percentage points",
+          "label": "Percentage-point lead",
+          "quote": "Fixed-setting TIES fails to rescue concentrated facts post hoc, yet pre-merge training obeys an Allocation Law: splitting a fixed per-fact exposure budget equally across branches lifts MergeWorld retention from 23-29% to 69-98% and OLMo-2-1B retention by +28 to +32 percentage points.",
+          "context": "Comparative evaluation",
+          "subject": "Fixed-setting"
+        },
+        {
+          "value": "33–49%",
+          "label": "Baseline accuracy",
+          "quote": "We investigate this retention asymmetry, where flat loss barriers and strong overall scores mask selective forgetting: a merged Llama-3-8B checkpoint beats both parents on aggregate candidate-strip accuracy while losing 33-49% of parent-exclusive items.",
+          "subject": "Llama-3",
+          "isFeatured": false
+        }
+      ]
+    },
+    {
+      "id": "lab-anthropic-newsexpanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Anthropic News",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "publishedAtMs": 1797552000000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development. By Sam McCandlish, Co-Founder and…"
+    },
+    {
+      "id": "hf-2612.30317",
+      "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.30317",
+      "publishedAtMs": 1797552000000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise. Separating genuine gains from seed noise hinges on three sequential…"
+    },
+    {
+      "id": "hf-2612.04365",
+      "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.04365",
+      "publishedAtMs": 1797552000000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "Synthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-hop deduction problems and solutions written by a short program, which are correct by construction and contain no world…",
+      "verifiedMetrics": [
+        {
+          "value": "5–40%",
+          "label": "Source-reported percentage",
+          "quote": "Replacing 5-40% of an instruction-tuning mixture with such documents raises the accuracy of Qwen2.5-7B on ProofWriter at"
+        }
+      ]
+    },
+    {
+      "id": "hf-2612.31328",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.31328",
+      "publishedAtMs": 1797552000000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for…"
+    },
+    {
       "id": "rd-street-1yn9an0",
       "title": "AtomicChat/NemoChonk-Nano-95B-A7B-Preview-GGUF · Hugging Face",
       "source": "Reddit",
@@ -265,6 +510,17 @@
       "publishedAtMs": 1797530840000,
       "archivedAtMs": 1797865842342,
       "verbatimExcerpt": "These builds require [llama.cpp PR #35028 by ngxson]( |Variant|Size| |:-|:-| |MXFP4\\_MOE|53.38 GB| |Q4\\_K\\_M|59.05 GB| |Uncensored-MXFP4\\_MOE|53.38 GB| **Start with MXFP4\\_MOE** to keep the original packed expert weights. The remaining…"
+    },
+    {
+      "id": "rd-street-1yn9785",
+      "title": "Your biometric ID please, are you using unaligned inference in that laptop for thoughtcrimes!?",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yn9785/your_biometric_id_please_are_you_using_unaligned/",
+      "publishedAtMs": 1797530616000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "Are y'all watching what Congress is trying to do in bipartisan bills? You think that's going to work out?"
     },
     {
       "id": "rd-street-1yn94lo",
@@ -334,6 +590,17 @@
       ]
     },
     {
+      "id": "rd-street-1yn90lq",
+      "title": "GPT-6.3 Astra wrote 6,100 lines of C++ from scratch to render this Game of Thrones intro for Pune, India.",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yn90lq/gpt63_astra_wrote_6100_lines_of_c_from_scratch_to/",
+      "publishedAtMs": 1797530191000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "This is actually not my original idea, somebody posted GOT-themed intro for [Hyderabad]( (another Indian city). That guy built it using Blender, and it took him 13 Hours. I was exploring this model's generalization capabilities, so I…"
+    },
+    {
       "id": "rd-street-1yn8xr1",
       "title": "I built a zero-dependency local CLI to see how much Claude Code / Codex prompt cache I was wasting (plus A800 80GB vLLM benchmarks)",
       "source": "Reddit",
@@ -342,6 +609,37 @@
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1yn8xr1/i_built_a_zerodependency_local_cli_to_see_how/",
       "publishedAtMs": 1797530009000,
       "archivedAtMs": 1797865842342
+    },
+    {
+      "id": "rd-street-1yn8eht",
+      "title": "Mistral 5 Nano (95B-A9B, 35.7 AAII) and Flash (422B-A22B, 40.4 AAII)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yn8eht/mistral_5_nano_95ba9b_357_aaii_and_flash_422ba22b/",
+      "publishedAtMs": 1797528708000,
+      "archivedAtMs": 1797892667063
+    },
+    {
+      "id": "rd-street-1yn845m",
+      "title": "Anthropic's AI agents make tens of thousands of possible biology breakthroughs",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yn845m/anthropics_ai_agents_make_tens_of_thousands_of/",
+      "publishedAtMs": 1797528013000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): Anthropic's AI agents make tens of thousands of possible biology breakthroughs"
+    },
+    {
+      "id": "rd-street-1yn82kt",
+      "title": "Gorgeous and genuinely good horror anime short film made by Claude Fable 5.2 hooked up with Higgsfield. (Directed by human prompt, credit: Shakhnazar Borboev)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yn82kt/gorgeous_and_genuinely_good_horror_anime_short/",
+      "publishedAtMs": 1797527901000,
+      "archivedAtMs": 1797892667063
     },
     {
       "id": "rd-street-1yn7q1p",
@@ -353,6 +651,37 @@
       "publishedAtMs": 1797527063000,
       "archivedAtMs": 1797865842342,
       "verbatimExcerpt": "Most of the data I need lives in admin panels and internal tools with no API. I kept writing scraping code and skills for each one, so I built nightskill: you point it at a web app, agents explore it in a real browser, and it writes an…"
+    },
+    {
+      "id": "lab-google-ai-echnologyhealthembeddinggemma-biomed",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "publishedAtMs": 1797526800000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
+    },
+    {
+      "id": "rd-street-1yn7iix",
+      "title": "I tracked 2,900+ channel prices for the same LLMs. The spread is not what most price-comparison tables suggest.",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ChatGPTCoding",
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yn7iix/i_tracked_2900_channel_prices_for_the_same_llms/",
+      "publishedAtMs": 1797526578000,
+      "archivedAtMs": 1797892667063
+    },
+    {
+      "id": "rd-street-1yn34vg",
+      "title": "We built Thencee: open source sharing of Claude Code and Codex memories, skills, plans and sessions across a team (alpha)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ChatGPTCoding",
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yn34vg/we_built_thencee_open_source_sharing_of_claude/",
+      "publishedAtMs": 1797515475000,
+      "archivedAtMs": 1797892667063
     },
     {
       "id": "hn-50934336",
@@ -641,6 +970,17 @@
       "publishedAtMs": 1797465600000,
       "archivedAtMs": 1797865842342,
       "verbatimExcerpt": "Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres, and images do not say where things…"
+    },
+    {
+      "id": "lab-anthropic-httpswwwanthropiccomconjectures",
+      "title": "Introducing Claude Conjectures",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Anthropic News",
+      "url": "https://www.anthropic.com/conjectures",
+      "publishedAtMs": 1797465600000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them. Our scientists have been working with Claude to search public scientific data for…"
     },
     {
       "id": "vip-willison-sonnet2026Dec16datasette-enrichments",
@@ -1224,6 +1564,17 @@
       ]
     },
     {
+      "id": "hf-2612.25872",
+      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.25872",
+      "publishedAtMs": 1797379200000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for…"
+    },
+    {
       "id": "vip-swyx-01a27bac-5d03-7344-8dac-17249e984ae7",
       "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
       "source": "VIPBlog",
@@ -1608,6 +1959,17 @@
           "isFeatured": true
         }
       ]
+    },
+    {
+      "id": "lab-meta-ai-httpsengineeringfbcomp25265",
+      "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Meta AI Eng",
+      "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+      "publishedAtMs": 1797267641000,
+      "archivedAtMs": 1797892667063,
+      "verbatimExcerpt": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large…"
     },
     {
       "id": "ghrel-langchain-ository552661142langchain-openai1810",
@@ -12918,14 +13280,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
