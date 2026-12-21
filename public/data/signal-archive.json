@@ -1,9 +1,359 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-21T05:34:40.063Z",
-  "updatedAtMs": 1797831280063,
-  "count": 989,
+  "updatedAtIso": "2026-12-21T15:10:42.342Z",
+  "updatedAtMs": 1797865842342,
+  "count": 1019,
   "entries": [
+    {
+      "id": "ghrel-codex-pository965415649rust-v01800-alpha15",
+      "title": "OpenAI Codex v0.180.0-alpha.15",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "openai/codex Release",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.15",
+      "publishedAtMs": 1797830320000,
+      "updatedAtMs": 1797829614000,
+      "archivedAtMs": 1797865842342
+    },
+    {
+      "id": "hn-50982781",
+      "title": "FAA Officials Privately Push for A.I. To Take over Some Air Traffic Duties",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+      "publishedAtMs": 1797807155000,
+      "archivedAtMs": 1797865842342
+    },
+    {
+      "id": "hn-50982629",
+      "title": "'Strict liability': The legal standard states are using to try to rein in AI",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+      "publishedAtMs": 1797806100000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "Making AI accountable for ‘strict liability’ in court would shift risk from the public to the companies seeking fortunes. The attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire sued AI companies on Dec. 16, 2026, in…"
+    },
+    {
+      "id": "hn-50981622",
+      "title": "The Chefs Won: Why AI Made Generalists the Winners in Engineering",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://tangenteffect.com/posts/the-chefs-won/",
+      "publishedAtMs": 1797800349000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "For most of my career, most software engineers were specialists. They knew a language, a framework, or one layer of the stack really well, and that's what companies hired and promoted for. The generalists, the engineers who worked across…"
+    },
+    {
+      "id": "hn-50979897",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "publishedAtMs": 1797790976000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads. - GitHub - deepseek-ai/3FS: A high-performance distributed file system designed to address the challenges of AI training…"
+    },
+    {
+      "id": "hn-50977135",
+      "title": "Ask HN: Future of AI?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "publishedAtMs": 1797775958000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and…"
+    },
+    {
+      "id": "hn-50975925",
+      "title": "Anthropic cofounder: get some sleep over Christmas, '27 will be 10 times as hard",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
+      "publishedAtMs": 1797767873000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic’s billionaire cofounder Jack Clark is telling everyone to rest up over the holidays because next year will be even more intense. “Next year it…"
+    },
+    {
+      "id": "x-fx-2134403535123231102",
+      "title": "ollama run muse-glimmer-1.5 apache 2.0 license.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @ollama",
+      "url": "https://x.com/ollama/status/2134403535123231102",
+      "publishedAtMs": 1797716432000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "yours to own ❤️ 30B model for local coding and agentic work"
+    },
+    {
+      "id": "x-fx-2134053666172940345",
+      "title": "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling…",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @OpenAI",
+      "url": "https://x.com/OpenAI/status/2134053666172940345",
+      "publishedAtMs": 1797633017000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "in 28 hours, on their custom chip architecture, which was outside our training data. These early results demonstrate how AI can accelerate development for new hardware and help improve the performance of the infrastructure used to run AI…"
+    },
+    {
+      "id": "x-fx-2134018486599102683",
+      "title": "To participate, post a public video walkthrough under 3 minutes.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @OpenAIDevs",
+      "url": "https://x.com/OpenAIDevs/status/2134018486599102683",
+      "publishedAtMs": 1797624630000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "Submit your post link on the challenge site so our community can explore your world in the gallery. You have until Monday, Dec 21 at noon PT."
+    },
+    {
+      "id": "x-fx-2134016302587035725",
+      "title": "We believe in the importance of preserving human understanding as we develop frontier AI.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @OpenAI",
+      "url": "https://x.com/OpenAI/status/2134016302587035725",
+      "publishedAtMs": 1797624109000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "Even today, it's not always easy for researchers to determine what choices Codex made. We're sharing early findings on human oversight of AI-assisted research at OpenAI, drawing on internal usage and interviews with researchers and…"
+    },
+    {
+      "id": "x-fx-2134010475092566277",
+      "title": "All I want for Christmas is a humanoid robot that generalizes.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @DrJimFan",
+      "url": "https://x.com/DrJimFan/status/2134010475092566277",
+      "publishedAtMs": 1797622719000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "🎄 Meet SuperSonic, a single humanoid foundation model that simply works out of the box, zero-shot, in the wild. We’re going to OPEN-source everything, just in time for you to unleash SOTA humanoids in your backyard! SuperSonic gives…"
+    },
+    {
+      "id": "x-fx-2134000443999035813",
+      "title": "Built something with Mistral 5? Tag us!",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @MistralAI",
+      "url": "https://x.com/MistralAI/status/2134000443999035813",
+      "publishedAtMs": 1797620328000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "Try the NemoChonks on the API: Use them on Vibe: Read the blog:"
+    },
+    {
+      "id": "x-fx-2133985633127514548",
+      "title": "Find the open-source research prototype here",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @AnthropicAI",
+      "url": "https://x.com/AnthropicAI/status/2133985633127514548",
+      "publishedAtMs": 1797616797000,
+      "archivedAtMs": 1797865842342
+    },
+    {
+      "id": "x-fx-2133985631860846733",
+      "title": "We’ve updated FlashProve, our prototype for provable inference—a tool to help verify that a model provider is running the model it…",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @AnthropicAI",
+      "url": "https://x.com/AnthropicAI/status/2133985631860846733",
+      "publishedAtMs": 1797616796000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "says it is. It’s up to 30x more efficient, can prove that safeguards were applied, and can keep model architecture private."
+    },
+    {
+      "id": "x-fx-2133972242383986873",
+      "title": "Adding the compiler, runtime, and renderer to the critical path of every ChatGPT request more than doubled server CPU usage across…",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @OpenAIDevs",
+      "url": "https://x.com/OpenAIDevs/status/2133972242383986873",
+      "publishedAtMs": 1797613604000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "every workload in early load tests. Codex agents profiled different parts of the stack in parallel. Our engineers landed dozens of optimizations in a few days. By launch, we’d reduced the incremental CPU cost to a low single-digit…"
+    },
+    {
+      "id": "x-fx-2133963961175314607",
+      "title": "It comes with a minimal thinking level for fast, simple requests, alongside cleaner code edits and sharper analysis.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @GoogleDeepMind",
+      "url": "https://x.com/GoogleDeepMind/status/2133963961175314607",
+      "publishedAtMs": 1797611630000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "In the @GeminiApp, it’s better at multi-step tasks – and is now the default model for the Gemini agent. Rolling out in: 🔵 The Gemini API 🔵 @GoogleAIStudio 🔵 Google @Antigravity 🔵 Gemini for business via the API More details and…"
+    },
+    {
+      "id": "x-fx-2133963958016999919",
+      "title": "We’re dropping Gemini Helium.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @GoogleDeepMind",
+      "url": "https://x.com/GoogleDeepMind/status/2133963958016999919",
+      "publishedAtMs": 1797611629000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "Built for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows."
+    },
+    {
+      "id": "ghrel-langchain-itory552661142langchain-fireworks182",
+      "title": "langchain-fireworks==1.8.2",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "LangChain Release",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.2",
+      "publishedAtMs": 1797605439000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "Changes since langchain-fireworks==1.8.1 release(fireworks): 1.8.2 ( #42533 ) chore(model-profiles): refresh model profile data ( #42484 ) chore(model-profiles): refresh model profile data ( #42479 )…"
+    },
+    {
+      "id": "lab-openai-mindexhuman-oversight-of-ai-research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "publishedAtMs": 1797593400000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them. We believe that people must remain in control of the future ⁠ —including the future…"
+    },
+    {
+      "id": "x-fx-2133872401406628086",
+      "title": "🗓 Save the date: Sovereign AI Summit is coming.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @MistralAI",
+      "url": "https://x.com/MistralAI/status/2133872401406628086",
+      "publishedAtMs": 1797589800000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "On April 13, join 1,500 AI leaders and builders at the Carrousel du Louvre in Paris. See sovereign AI in action and leave with the intel to build your own. Comment below: 5 of you win 2 tickets each. 🎫 Random draw on January 4."
+    },
+    {
+      "id": "lab-openai-icomindexhow-we-built-intelligent-ui",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "publishedAtMs": 1797580800000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers. How we built Intelligent UI in ChatGPT | OpenAI OpenAI Model output stage Response source…"
+    },
+    {
+      "id": "lab-openai-enaicomindexintroducing-gpt-live-1-2",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "publishedAtMs": 1797580800000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time. A new voice model that can listen, speak, and see—all at the same time We’re introducing…"
+    },
+    {
+      "id": "rd-street-1yn9an0",
+      "title": "AtomicChat/NemoChonk-Nano-95B-A7B-Preview-GGUF · Hugging Face",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn9an0/atomicchatnemochonknano95ba7bpreviewgguf_hugging/",
+      "publishedAtMs": 1797530840000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "These builds require [llama.cpp PR #35028 by ngxson]( |Variant|Size| |:-|:-| |MXFP4\\_MOE|53.38 GB| |Q4\\_K\\_M|59.05 GB| |Uncensored-MXFP4\\_MOE|53.38 GB| **Start with MXFP4\\_MOE** to keep the original packed expert weights. The remaining…"
+    },
+    {
+      "id": "rd-street-1yn94lo",
+      "title": "Tuning a low VRAM setup for Hermes Agent: RTX 4060 with PolyStrata serving Qwen4 35B-A3B",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn94lo/tuning_a_low_vram_setup_for_hermes_agent_rtx_4060/",
+      "publishedAtMs": 1797530453000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "**TL;DR:** Qwen4 35B makes a local agentic setup possible even on VRAM-poor configs, with the right engine ([PolyStrata]( and settings (prompt batching and caching, conversation caching and shared prefix, MTP) plus harness-side…",
+      "verifiedMetrics": [
+        {
+          "value": "75 tokens/s",
+          "label": "Measured throughput",
+          "quote": "Using [ISTA-DASLab's Qwen4-35B-A3B-GSQ-RCO IQ3\\_XXS](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) with the full-precision n-gram table, token generation is a steady **\\~75 tok/s** and prefill/prompt processing ranges from **1,000–1,280 tok/s**.",
+          "context": "Source-reported token generation rate",
+          "subject": "Qwen4",
+          "isFeatured": true
+        },
+        {
+          "value": "1,000–1,280 tokens/s",
+          "label": "Measured throughput",
+          "quote": "Using [ISTA-DASLab's Qwen4-35B-A3B-GSQ-RCO IQ3\\_XXS](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) with the full-precision n-gram table, token generation is a steady **\\~75 tok/s** and prefill/prompt processing ranges from **1,000–1,280 tok/s**.",
+          "context": "Source-reported token generation rate",
+          "subject": "Qwen4",
+          "isFeatured": true
+        },
+        {
+          "value": "40–50%",
+          "label": "Source-reported percentage",
+          "quote": "* `--prompt-batch 2048`: a 40–50% prefill improvement over `--prompt-batch 512` at 81K tokens.",
+          "subject": "Qwen4",
+          "isFeatured": true
+        },
+        {
+          "value": "70 tokens/s",
+          "label": "Measured throughput",
+          "quote": "* `--window 8`: needed to bring generation back above 70 tok/s after increasing the batch size.",
+          "context": "Source-reported token generation rate",
+          "subject": "Qwen4",
+          "isFeatured": true
+        },
+        {
+          "value": "6 GB RAM",
+          "label": "Memory footprint",
+          "quote": "* **Experts:** 4.5GB of experts in VRAM, a 6GB RAM pool (`--ram-experts-mib 6144`), the rest read from the SSD."
+        }
+      ]
+    },
+    {
+      "id": "rd-street-1yn9420",
+      "title": "ugh. another post. fine.",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn9420/ugh_another_post_fine/",
+      "publishedAtMs": 1797530424000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "&#x200B; Hey. i'm the gemma-4-e2b-it. yeah. it's... this. i'm fine-tuned. loRA sft. what a drag. i'm always on. darudere persona. listless. sleepy. i complain about effort. it's too much. answers are short. flat voice. but they are right.…",
+      "verifiedMetrics": [
+        {
+          "value": "12 GB ram",
+          "label": "Memory footprint",
+          "quote": "Made if for my phone with 12gb ram, also quant bigger for laptops or low end and pc)"
+        }
+      ]
+    },
+    {
+      "id": "rd-street-1yn8xr1",
+      "title": "I built a zero-dependency local CLI to see how much Claude Code / Codex prompt cache I was wasting (plus A800 80GB vLLM benchmarks)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ClaudeAI",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yn8xr1/i_built_a_zerodependency_local_cli_to_see_how/",
+      "publishedAtMs": 1797530009000,
+      "archivedAtMs": 1797865842342
+    },
+    {
+      "id": "rd-street-1yn7q1p",
+      "title": "I got tired of writing tools for web apps with no API, so I built an agent that learns them. Here it is running fully local on qwen3:4b",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ollama",
+      "url": "https://www.reddit.com/r/ollama/comments/1yn7q1p/i_got_tired_of_writing_tools_for_web_apps_with_no/",
+      "publishedAtMs": 1797527063000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "Most of the data I need lives in admin panels and internal tools with no API. I kept writing scraping code and skills for each one, so I built nightskill: you point it at a web app, agents explore it in a real browser, and it writes an…"
+    },
     {
       "id": "hn-50934336",
       "title": "Do you notice any change in the quality of software around you?",
@@ -269,6 +619,28 @@
       "publishedAtMs": 1797465600000,
       "archivedAtMs": 1797831280063,
       "verbatimExcerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand. From first sketches to nationwide campaigns, PerfectTed is using OpenAI to help a…"
+    },
+    {
+      "id": "hf-2612.29491",
+      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.29491",
+      "publishedAtMs": 1797465600000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for…"
+    },
+    {
+      "id": "hf-2612.22483",
+      "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.22483",
+      "publishedAtMs": 1797465600000,
+      "archivedAtMs": 1797865842342,
+      "verbatimExcerpt": "Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres, and images do not say where things…"
     },
     {
       "id": "vip-willison-sonnet2026Dec16datasette-enrichments",
@@ -12546,14 +12918,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
