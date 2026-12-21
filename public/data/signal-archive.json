@@ -1,9 +1,49 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-17T12:58:56.094Z",
-  "updatedAtMs": 1797512336094,
-  "count": 948,
+  "updatedAtIso": "2026-12-21T05:34:40.063Z",
+  "updatedAtMs": 1797831280063,
+  "count": 989,
   "entries": [
+    {
+      "id": "hn-50934336",
+      "title": "Do you notice any change in the quality of software around you?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50934336",
+      "publishedAtMs": 1797507863000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "With such growth of AI tooling which, according to Jevons paradox advocates, shall increase the demand for the software and start resolve longstanding issues with average quality of software around us, do you notice any substantial…"
+    },
+    {
+      "id": "hn-50933107",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "publishedAtMs": 1797499092000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds…",
+      "verifiedMetrics": [
+        {
+          "value": "192 GB VRAM",
+          "label": "Memory footprint",
+          "quote": "192gb VRAM should be enough for alot of things."
+        }
+      ]
+    },
+    {
+      "id": "rd-street-1ymx4eh",
+      "title": "Hands-on Workshop: Building AI Research Agents with LangGraph — Planning, Tools & Memory (Dec 19)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ChatGPTCoding",
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ymx4eh/handson_workshop_building_ai_research_agents_with/",
+      "publishedAtMs": 1797493554000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "hey everyone! sharing this for developers interested in building more capable AI-powered applications. there's a big difference between using an LLM to generate code or answer questions and building an agent that can independently plan…"
+    },
     {
       "id": "rd-street-1ymv5ux",
       "title": "I built graphmd, a local-friendly graph database in plain markdown files",
@@ -79,6 +119,16 @@
       "verbatimExcerpt": "Active engineering thread in r/ollama (1 upvotes, 0 comments): I built an offline Windows voice & vision AI desktop operator (Faster-Whisper + OpenWakeWord + Win32 FastPath) — standalone v8.4.0 (408 MB zip, GNU GPLv3) running with…"
     },
     {
+      "id": "hn-50929977",
+      "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "publishedAtMs": 1797476378000,
+      "archivedAtMs": 1797831280063
+    },
+    {
       "id": "rd-street-1ymrvd7",
       "title": "GPT-6.3 Astra can be made 42% cheaper using nonhuman",
       "source": "Reddit",
@@ -104,6 +154,39 @@
           "isFeatured": true
         }
       ]
+    },
+    {
+      "id": "bsky-emollick.bsky.social-3n4th73waqk2h",
+      "title": "The \"data is the new oil\" phase of pre-LLM machine learning (back when we called that AI) really created a mental block in organizations I…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4th73waqk2h",
+      "publishedAtMs": 1797475121631,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "think a lot of companies continue believe their own data is a bigger source of competitive advantage than it actually is in the age of LLMs"
+    },
+    {
+      "id": "vip-swyx-01a281bc-e138-73a1-b0ea-caac4bda0caf",
+      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Swyx · Latent Space",
+      "url": "https://latent.space/p/dyno/",
+      "publishedAtMs": 1797474176000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent…"
+    },
+    {
+      "id": "ghrel-codex-pository965415649rust-v01790-alpha51",
+      "title": "OpenAI Codex v0.179.0-alpha.5.1",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "openai/codex Release",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
+      "publishedAtMs": 1797473113000,
+      "updatedAtMs": 1797397233000,
+      "archivedAtMs": 1797831280063
     },
     {
       "id": "rd-street-1ympifq",
@@ -166,6 +249,39 @@
       "archivedAtMs": 1797512336094
     },
     {
+      "id": "bsky-emollick.bsky.social-3n4t7fvmn5k2t",
+      "title": "It is increasingly clear that our conventional views of privacy are dead. Ubiquitous recording was already everywhere, but LLMs can sort…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4t7fvmn5k2t",
+      "publishedAtMs": 1797466759975,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "through it to find meaning. That includes voice, but also video (GPT-6.3 does lip reading) & finding online traces Not what anyone wanted, what is a path forward?"
+    },
+    {
+      "id": "lab-openai-ombusinesscustomer-storiesperfectted",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "publishedAtMs": 1797465600000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand. From first sketches to nationwide campaigns, PerfectTed is using OpenAI to help a…"
+    },
+    {
+      "id": "vip-willison-sonnet2026Dec16datasette-enrichments",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "publishedAtMs": 1797465255000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon 16th December 2026 - Link Blog Datasette Enrichments (Datasette Advent Day 16).…"
+    },
+    {
       "id": "rd-street-1ymo9h4",
       "title": "Gemma-4-31B knew the user was right at layer 45 (0.995 probe AUC) and still mocked them on 26/60 true claims — arXiv paper, 60-layer probes & MIT benchmark (\"Concession Aversion\")",
       "source": "Reddit",
@@ -174,6 +290,17 @@
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymo9h4/gemma431b_knew_the_user_was_right_at_layer_45/",
       "publishedAtMs": 1797464919000,
       "archivedAtMs": 1797486516951
+    },
+    {
+      "id": "hn-50927980",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "publishedAtMs": 1797464686000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without…"
     },
     {
       "id": "rd-street-1ymo28m",
@@ -302,6 +429,28 @@
       "verbatimExcerpt": "Since I noticed in another thread that a lot of people have not have seen these laws, I wanted to bring visibility to them- one out of California and one out of New Jersey. I would assume that both can affect people in other states, but…"
     },
     {
+      "id": "ghrel-claude-code-thubcom2008Repository937253475v21351",
+      "title": "Claude Code v2.1.351",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "claude-code Release",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "publishedAtMs": 1797462914000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "## What's changed - Bug fixes and reliability improvements"
+    },
+    {
+      "id": "hn-50927560",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://wisdomtable.ai/",
+      "publishedAtMs": 1797462145000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few…"
+    },
+    {
       "id": "rd-street-1ymn65v",
       "title": "GPT 6.3 Astra creates a more advanced physics than Teardown in 48h of work",
       "source": "Reddit",
@@ -335,6 +484,146 @@
       "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): Introducing Muse Video 2 and Muse Image 2"
     },
     {
+      "id": "vip-willison-t2026Dec16xkcd-3338-internet-friends",
+      "title": "xkcd 3338: Internet Friends",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "publishedAtMs": 1797459460000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon 16th December 2026 - Link Blog xkcd 3338: Internet Friends ( via ) Today's xkcd is…"
+    },
+    {
+      "id": "hn-50926021",
+      "title": "OpenCode – Degraded Performance",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://opencode.ai/status/",
+      "publishedAtMs": 1797454710000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Live status and incident history for OpenCode Console and hosted inference. OpenCode Console and hosted inference are running normally. Console API Dashboard, workspaces, and keys Operational Request logs Usage and request history…"
+    },
+    {
+      "id": "hn-50925648",
+      "title": "Muse Ember 1.1",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "publishedAtMs": 1797453113000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Muse Ember 1.1 is our smallest and most cost-efficient multimodal model, built to keep your agents moving at scale across high-volume agentic workflows. Muse Ember 1.1 is built for high-volume agent work. Run targeted code changes, tool…",
+      "verifiedMetrics": [
+        {
+          "value": "Up to 30% faster",
+          "label": "at the tail",
+          "quote": "Muse Ember ran up to 30% faster at the tail than the comparable model we tested, and it handled broad, multi-repo investigation tasks well.",
+          "subject": "Muse",
+          "isFeatured": true
+        },
+        {
+          "value": "36–48% faster",
+          "label": "Scoped workload",
+          "quote": "” “ Muse Ember completed every coding quest in our testing with the lowest latency of any model we tested: a p95 of 2.2 seconds, about 4x to 13x faster than leading open-weight models, and with 36–48% fewer output tokens."
+        },
+        {
+          "value": "4–13x",
+          "label": "Measured speedup",
+          "quote": "” “ Muse Ember completed every coding quest in our testing with the lowest latency of any model we tested: a p95 of 2.2 seconds, about 4x to 13x faster than leading open-weight models, and with 36–48% fewer output tokens."
+        }
+      ]
+    },
+    {
+      "id": "hn-50925606",
+      "title": "You have to be disagreeable to use AI well",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+      "publishedAtMs": 1797452937000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Like the palantir from The Lord of the Rings, using AI requires strength of will. If you master it, it can be a powerful tool, but if you’re not careful it will… Like the palantir 1 from The Lord of the Rings, using AI requires strength…"
+    },
+    {
+      "id": "hn-50925475",
+      "title": "Evaluating AI agents on open-ended computer architecture design",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://arxiv.org/abs/2612.21142",
+      "publishedAtMs": 1797452359000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Abstract page for arXiv paper 2612.21142: Evaluating AI Agents on Open-Ended Computer Architecture Design [Submitted on 13 Dec 2026] Title: Evaluating AI Agents on Open-Ended Computer Architecture Design Authors: Chenyu Wang, Zishen Wan…"
+    },
+    {
+      "id": "bsky-natolambert.bsky.social-3n4snx3gjrt2f",
+      "title": "We're at the early stage of our compounding journey. I'm very excited for 2027. I'm definitely hiring more skilled, mission-aligned…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @natolambert",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4snx3gjrt2f",
+      "publishedAtMs": 1797448008802,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "people. The open models movement needs you! blog.trilliumlabs.org/p/trillium-l..."
+    },
+    {
+      "id": "arxiv-httparxivorgabs261227231v1",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.27231v1",
+      "publishedAtMs": 1797447596000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261227227v1",
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.27227v1",
+      "publishedAtMs": 1797447574000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261227226v1",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.27226v1",
+      "publishedAtMs": 1797447571000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261227220v1",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.27220v1",
+      "publishedAtMs": 1797447540000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261227215v1",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.27215v1",
+      "publishedAtMs": 1797447490000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and…"
+    },
+    {
       "id": "hn-50923129",
       "title": "World leaders warn of AI-driven catastrophe within months, possibly weeks",
       "source": "HackerNews",
@@ -366,6 +655,28 @@
       "publishedAtMs": 1797438900000,
       "archivedAtMs": 1797486516951,
       "verbatimExcerpt": "Sighting: California Brown Pelican Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon 16th December 2026 It's bad news that we still have…"
+    },
+    {
+      "id": "hf-2612.26601",
+      "title": "Implicit Neural Tokenizers",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.26601",
+      "publishedAtMs": 1797429238000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as…"
+    },
+    {
+      "id": "ghrel-vllm-com2008Repository599547518proto-v070",
+      "title": "proto-v0.7.0: vllm-proto 0.7.0",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "vLLM Release",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+      "publishedAtMs": 1797407071000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Tested against vLLM main at 1735c38 ( #74864 ): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed)."
     },
     {
       "id": "vip-willison-pssimonwillisonnet2026Dec16datasette",
@@ -452,6 +763,17 @@
       "verbatimExcerpt": "impractical or impossible. Yet, paradoxically, more scientists say AI pushes them to safer rather than riskier research (likely because of the availability of data)."
     },
     {
+      "id": "bsky-simonwillison.net-3n4qw6gbmgk2j",
+      "title": "I used @fly.io's new Sprites 2.0 sandboxing platform to add sandboxed code execution to Datasette Agent - here's a video demo…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @simonwillison",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4qw6gbmgk2j",
+      "publishedAtMs": 1797388125850,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "datasette.io/videos/day-1..."
+    },
+    {
       "id": "hf-2612.26075",
       "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
       "source": "HuggingFace",
@@ -474,6 +796,62 @@
       "verbatimExcerpt": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for…"
     },
     {
+      "id": "lab-openai-customer-storiesdeutsche-telekom-iaw",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "publishedAtMs": 1797379200000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation. Deutsche Telekom uses OpenAI models and Codex to build Magenta AI…"
+    },
+    {
+      "id": "lab-openai-toriesbrex-daybreak-security-reviews",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "publishedAtMs": 1797379200000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews. Brex Head of Trust Eileen Filmus saw experienced engineers handle fewer false alarms and…"
+    },
+    {
+      "id": "lab-anthropic-iccomnewsmodel-hardware-standard-arm",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Anthropic News",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "publishedAtMs": 1797379200000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard. For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute…"
+    },
+    {
+      "id": "hf-2612.27224",
+      "title": "NanoRelive: Interactive Video Replay in Real Time",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.27224",
+      "publishedAtMs": 1797379200000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key…",
+      "verifiedMetrics": [
+        {
+          "value": "43%",
+          "label": "Source-reported percentage",
+          "quote": "Across static and dynamic tasks, NanoRelive synthesizes novel views at 43 FPS, with 20.9x the rendering throughput and 43% less peak GPU memory than InSpatio 1.5."
+        },
+        {
+          "value": "20.9x",
+          "label": "Measured speedup",
+          "quote": "Across static and dynamic tasks, NanoRelive synthesizes novel views at 43 FPS, with 20.9x the rendering throughput and 43% less peak GPU memory than InSpatio 1.5."
+        }
+      ]
+    },
+    {
       "id": "vip-swyx-01a27bac-5d03-7344-8dac-17249e984ae7",
       "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
       "source": "VIPBlog",
@@ -483,6 +861,28 @@
       "publishedAtMs": 1797371463000,
       "archivedAtMs": 1797486516951,
       "verbatimExcerpt": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Harbor Index contributor, pointed out that…"
+    },
+    {
+      "id": "bsky-natolambert.bsky.social-3n4qdx2pon62b",
+      "title": "I had a striking moment reckoning with AI progress this week. A collaborator was telling me about their recent research project, which was…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @natolambert",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4qdx2pon62b",
+      "publishedAtMs": 1797368551478,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "incredibly clean on the back of just getting the right prompt. It was sort of, tell the model the sort of results you want, and then you got it."
+    },
+    {
+      "id": "bsky-natolambert.bsky.social-3n4qdrbwyl72b",
+      "title": "There's some deep synergy between Muse - runs in the cloud, simple, clean, gets stuck on auth & ai blocks - and Skydive/Codex - handles…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @natolambert",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4qdrbwyl72b",
+      "publishedAtMs": 1797368357729,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "complex, local, work, hard to use at the same time as yourself. I regularly hand off between them, big opportunity for 1 product to do both"
     },
     {
       "id": "bsky-emollick.bsky.social-3n4qce2qpn22d",
@@ -505,6 +905,39 @@
       "publishedAtMs": 1797357600000,
       "archivedAtMs": 1797512336094,
       "verbatimExcerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought. Driving a live heap corruption exploit with a reasoning model. By…"
+    },
+    {
+      "id": "lab-google-ai-google-labsgoogle-flow-agent-preview",
+      "title": "A more helpful creative agent in Google Flow",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "publishedAtMs": 1797357600000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Create 60-second multi-shot videos with the new Google Flow agent preview. Plan shots, generate visuals, and mix music. Get the details."
+    },
+    {
+      "id": "bsky-clytaemnestra.bsky.social-3n4pxczjwvs2i",
+      "title": "Also from the episode: If you use Python, the @python.org annual fundraiser is on: donate.python.org. And the @pycon.us call for proposals…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @simonwillison",
+      "url": "https://bsky.app/profile/clytaemnestra.bsky.social/post/3n4pxczjwvs2i",
+      "publishedAtMs": 1797354994267,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "is open: us.pycon.org/2027/speaking/guidelines. Thanks @simonwillison.net for a great conversation!"
+    },
+    {
+      "id": "bsky-clytaemnestra.bsky.social-3n4pxbp57uk2i",
+      "title": "@simonwillison.net co-creator of Django, told me only about 5% of his code is handwritten now. Even tiny changes go through an agent…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @simonwillison",
+      "url": "https://bsky.app/profile/clytaemnestra.bsky.social/post/3n4pxbp57uk2i",
+      "publishedAtMs": 1797354949810,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": ", because it checks the docs and tests he'd skip by hand. And Python? He thinks readable languages may matter more now, not less. youtu.be/oWF_G5O8Z2I"
     },
     {
       "id": "rd-street-1ylehhk",
@@ -642,6 +1075,17 @@
       "verbatimExcerpt": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook…"
     },
     {
+      "id": "lab-anthropic-olicy-principles-embedded-evaluators",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Anthropic News",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "publishedAtMs": 1797292800000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action. As AI models grow more powerful, the public should not have to take…"
+    },
+    {
       "id": "vip-willison-llisonnet2026Dec14refactoring-tables",
       "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
       "source": "VIPBlog",
@@ -684,6 +1128,18 @@
       "publishedAtMs": 1797281324000,
       "archivedAtMs": 1797465720936,
       "verbatimExcerpt": "## What's Changed * docs: add 5 additional errors and improve context by @anra8571 in * mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in * docs: add missing fields to ChatStreamEvent in…"
+    },
+    {
+      "id": "ghrel-ollama-thubcom2008Repository658928958v04023",
+      "title": "Ollama v0.40.23",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "ollama Release",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+      "publishedAtMs": 1797281324000,
+      "updatedAtMs": 1797481536000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "## Nemotron 3.5 Decision 8B NVIDIA's [nemotron-3.5-decision]( is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply.…"
     },
     {
       "id": "lab-openai-penaicomindexnorad-tracks-santa-2026",
@@ -782,6 +1238,17 @@
       ]
     },
     {
+      "id": "ghrel-langchain-ository552661142langchain-openai1810",
+      "title": "langchain-openai==1.8.10",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "LangChain Release",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10",
+      "publishedAtMs": 1797266254000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Changes since langchain-openai==1.8.9 release(openai): 1.8.10 ( #42470 ) feat(openai): add OpenAIPromptCachingMiddleware ( #42415 ) chore(model-profiles): refresh model profile data ( #42440 )"
+    },
+    {
       "id": "bsky-natolambert.bsky.social-3n4n3lpspbm2k",
       "title": "Monthly open model roundup on Interconnects. Reflections on: 1. The SAFE AI and TRACE Acts in DC which would heavily impact open models.…",
       "source": "Bluesky",
@@ -802,6 +1269,17 @@
       "publishedAtMs": 1797256206000,
       "archivedAtMs": 1797336053074,
       "verbatimExcerpt": "\\*Some exceptions apply regarding the title."
+    },
+    {
+      "id": "vip-lambert-atest-open-artifacts-26-new-deepseek",
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Nathan Lambert",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "publishedAtMs": 1797255963000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "155 days after I (Nathan) wrote my warning for coming regulatory attacks on the prospects of an open model economy, called 6 months to live for open models, we're seeing the biggest wave of anti-open source AI regulation in the last few…"
     },
     {
       "id": "rd-street-1ykn8o5",
@@ -1866,6 +2344,17 @@
       "publishedAtMs": 1796947200000,
       "archivedAtMs": 1797465720936,
       "verbatimExcerpt": "Wearable assistants and embodied robots must answer spatial questions from continuous video streams, including questions about objects and places no longer in view. Processing the entire observation history for each query is impractical…"
+    },
+    {
+      "id": "hf-2612.19034",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.19034",
+      "publishedAtMs": 1796947200000,
+      "archivedAtMs": 1797831280063,
+      "verbatimExcerpt": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot…"
     },
     {
       "id": "bsky-simonwillison.net-3n4e2xk72rk2l",
@@ -12057,14 +12546,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
