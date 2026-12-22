@@ -1,9 +1,117 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-21T22:37:47.063Z",
-  "updatedAtMs": 1797892667063,
-  "count": 1048,
+  "updatedAtIso": "2026-12-22T16:43:48.718Z",
+  "updatedAtMs": 1797957828718,
+  "count": 1075,
   "entries": [
+    {
+      "id": "hn-50997945",
+      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+      "publishedAtMs": 1797889594000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "Opening a folder in Cursor and other AI IDEs can run attacker code. VS Code fixed it a month ago, but the forks never pulled in the fix."
+    },
+    {
+      "id": "ghrel-codex-pository965415649rust-v01800-alpha19",
+      "title": "OpenAI Codex v0.180.0-alpha.19",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "openai/codex Release",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.19",
+      "publishedAtMs": 1797886642000,
+      "updatedAtMs": 1797887202000,
+      "archivedAtMs": 1797957828718
+    },
+    {
+      "id": "hn-50996897",
+      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+      "publishedAtMs": 1797885349000,
+      "archivedAtMs": 1797957828718
+    },
+    {
+      "id": "bsky-emollick.bsky.social-3n57c6jhk4c2r",
+      "title": "I had a chance to try Opus 5.6 before release & the takeoff in AI ability is now obvious. I have many things to share. In this post alone…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57c6jhk4c2r",
+      "publishedAtMs": 1797882050429,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "novel video games, a movie, 30 years of human research done in a prompt and a language model made of brass & gears. open.substack.com/pub/oneusefu..."
+    },
+    {
+      "id": "ghrel-claude-code-thubcom2008Repository937253475v21354",
+      "title": "Claude Code v2.1.354",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "claude-code Release",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "publishedAtMs": 1797881706000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "## What's changed - Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok - Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most…"
+    },
+    {
+      "id": "hn-50995188",
+      "title": "The Verge seemingly leaks Opus and Sonnet 5.6",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "publishedAtMs": 1797880080000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes. On Monday, Anthropic introduced two new models — Claude Opus 5.6 and Claude Sonnet 5.6 — and described them as “smarter models for everyday coding and…"
+    },
+    {
+      "id": "hn-50993690",
+      "title": "Ask HN: So, where is all the improvement?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50993690",
+      "publishedAtMs": 1797874046000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of…"
+    },
+    {
+      "id": "hn-50993159",
+      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "publishedAtMs": 1797871761000,
+      "archivedAtMs": 1797957828718
+    },
+    {
+      "id": "hn-50991354",
+      "title": "The psychological operation of sentient artificial intelligence",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/",
+      "publishedAtMs": 1797864479000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "In 2022, Blake Lemoine was a Google software engineer who claimed that their LaMDA (Language Model for Dualogue Applications) was sentient 1. This was in the early days of the large language model (LLM) era, not long after OpenAI had…"
+    },
+    {
+      "id": "hn-50989626",
+      "title": "I am not afraid for the future of mathematics",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+      "publishedAtMs": 1797855903000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "What's new Updates on my research and expository papers, discussion of open problems, and other maths-related topics. By Terence Tao 20 December, 2026 in guest blog | Tags: Adam Larios, AI | by Terence Tao [This is a guest post by Adam…"
+    },
     {
       "id": "ghrel-codex-pository965415649rust-v01800-alpha17",
       "title": "OpenAI Codex v0.180.0-alpha.17",
@@ -14,6 +122,50 @@
       "publishedAtMs": 1797852326000,
       "updatedAtMs": 1797849108000,
       "archivedAtMs": 1797892667063
+    },
+    {
+      "id": "hn-50988148",
+      "title": "Epic Games Prohibits AI Models to Train on Their Content",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://legal.epicgames.com/epicgames/tos/preview",
+      "publishedAtMs": 1797845893000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "Please read the Epic Games Terms of Service carefully before you start to use the Licensed Products. By using the Licensed Products, you accept and agree to be bound by our terms. Epic Games Terms of Service Preview - Epic Games…"
+    },
+    {
+      "id": "ghrel-langchain-tory552661142langchain-openrouter031",
+      "title": "langchain-openrouter==0.3.1",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "LangChain Release",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1",
+      "publishedAtMs": 1797836276000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "Changes since langchain-openrouter==0.3.0 test(openrouter): replace retired audio test model (#42579) release(openrouter): 0.3.1 (#42576) chore(model-profiles): refresh model profile data (#42559) feat: support Python 3.15 in partner…"
+    },
+    {
+      "id": "hn-50986393",
+      "title": "I believe Anna's Archive did a planned exit",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://nonograph.com/i-believe-annas-archive-did-a-planned-exit-after-revenue-from-ai-labs-dried-up-12-21-2026",
+      "publishedAtMs": 1797832874000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "after revenue from AI labs dried up. Anonymous · December 21, 2026 Anna's Archive started prioritizing AI companies over regular users and making the experience worse (slow downloads slower) for the average non-paying person around mid…"
+    },
+    {
+      "id": "lab-openai-ndexnext-generation-game-development",
+      "title": "The next generation of game development",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "publishedAtMs": 1797831840000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch. The time and cost of building a game often determine which ideas get explored and which features get…"
     },
     {
       "id": "ghrel-codex-pository965415649rust-v01800-alpha15",
@@ -35,6 +187,16 @@
       "url": "https://bsky.app/profile/emollick.bsky.social/post/3n55ni2zeg22r",
       "publishedAtMs": 1797825462512,
       "archivedAtMs": 1797892667063
+    },
+    {
+      "id": "hn-50985192",
+      "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
+      "publishedAtMs": 1797824245000,
+      "archivedAtMs": 1797957828718
     },
     {
       "id": "hn-50984235",
@@ -100,6 +262,17 @@
       "publishedAtMs": 1797813677000,
       "archivedAtMs": 1797892667063,
       "verbatimExcerpt": "Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography Read Anthropic's last six months of announcements together and a picture shows up: laws, auditors and cryptography that decide who gets to build advanced AI. I…"
+    },
+    {
+      "id": "lab-anthropic-piccomclaude-opus-5-6-and-sonnet-5-6",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Anthropic News",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "publishedAtMs": 1797811200000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes. Introducing…"
     },
     {
       "id": "hn-50982847",
@@ -232,6 +405,17 @@
       "verbatimExcerpt": "yours to own ❤️ 30B model for local coding and agentic work"
     },
     {
+      "id": "bsky-simonwillison.net-3n4y5bkymss27",
+      "title": "Two new plugins for today's Datasette video - datasette-import-from-url lets you import CSV/JSON from a URL to create a table, and…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @simonwillison",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4y5bkymss27",
+      "publishedAtMs": 1797636265823,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "datasette-open-data-search provides search over government open data portals to find URLs to import! datasette.io/videos/day-1..."
+    },
+    {
       "id": "x-fx-2134053666172940345",
       "title": "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling…",
       "source": "XBridge",
@@ -287,6 +471,28 @@
       "verbatimExcerpt": "🎄 Meet SuperSonic, a single humanoid foundation model that simply works out of the box, zero-shot, in the wild. We’re going to OPEN-source everything, just in time for you to unleash SOTA humanoids in your backyard! SuperSonic gives…"
     },
     {
+      "id": "arxiv-httparxivorgabs261231361v1",
+      "title": "CaRP: Confidence and Reliability in Parsing",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.31361v1",
+      "publishedAtMs": 1797620387000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261231360v1",
+      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.31360v1",
+      "publishedAtMs": 1797620371000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images…"
+    },
+    {
       "id": "x-fx-2134000443999035813",
       "title": "Built something with Mistral 5? Tag us!",
       "source": "XBridge",
@@ -296,6 +502,39 @@
       "publishedAtMs": 1797620328000,
       "archivedAtMs": 1797865842342,
       "verbatimExcerpt": "Try the NemoChonks on the API: Use them on Vibe: Read the blog:"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261231356v1",
+      "title": "Optimal Sequential Calibration",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.31356v1",
+      "publishedAtMs": 1797620293000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261231348v1",
+      "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.31348v1",
+      "publishedAtMs": 1797620055000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261231345v1",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.31345v1",
+      "publishedAtMs": 1797620017000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA…"
     },
     {
       "id": "x-fx-2133985633127514548",
@@ -499,6 +738,17 @@
       "publishedAtMs": 1797552000000,
       "archivedAtMs": 1797892667063,
       "verbatimExcerpt": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for…"
+    },
+    {
+      "id": "hf-2612.31221",
+      "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.31221",
+      "publishedAtMs": 1797552000000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning…"
     },
     {
       "id": "rd-street-1yn9an0",
@@ -981,6 +1231,41 @@
       "publishedAtMs": 1797465600000,
       "archivedAtMs": 1797892667063,
       "verbatimExcerpt": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them. Our scientists have been working with Claude to search public scientific data for…"
+    },
+    {
+      "id": "hf-2612.29781",
+      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.29781",
+      "publishedAtMs": 1797465600000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across…",
+      "verifiedMetrics": [
+        {
+          "value": "98.11%",
+          "label": "Source-reported percentage",
+          "quote": "Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, r = +0.0081).",
+          "context": "vs. 98.34% at 100k to 200k"
+        },
+        {
+          "value": "32.4%",
+          "label": "Reported reduction",
+          "quote": "Past 200k transcript characters, one untested reduction stop cuts subsequent tool calls by 32.4%, and auto-compaction copies dead coordinate choices and unproved impossibility claims into every restart."
+        }
+      ]
+    },
+    {
+      "id": "hf-2612.29654",
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.29654",
+      "publishedAtMs": 1797465600000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms…"
     },
     {
       "id": "vip-willison-sonnet2026Dec16datasette-enrichments",
@@ -1619,6 +1904,17 @@
       "verbatimExcerpt": "everything, much of which no living person has ever read, and it is all locked away."
     },
     {
+      "id": "lab-deepmind--music-generation-into-co-production",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Google DeepMind",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "publishedAtMs": 1797357690000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "Google introduces Lyria 4, a new music AI model offering stem editing and studio-grade audio for co-production. See what's new."
+    },
+    {
       "id": "lab-openai-dexdynamic-weird-machine-programming",
       "title": "Dynamic Weird Machine Programming",
       "source": "LabRelease",
@@ -1661,6 +1957,17 @@
       "publishedAtMs": 1797354949810,
       "archivedAtMs": 1797831280063,
       "verbatimExcerpt": ", because it checks the docs and tests he'd skip by hand. And Python? He thinks readable languages may matter more now, not less. youtu.be/oWF_G5O8Z2I"
+    },
+    {
+      "id": "vip-lambert-can-you-trust-hugging-face-downloads",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Nathan Lambert",
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "publishedAtMs": 1797336171000,
+      "archivedAtMs": 1797957828718,
+      "verbatimExcerpt": "This is part of my new series researching the open model economy & ecosystem. More writing in the series is here (paywalled) and the data is here (freely available). These visuals-heavy posts do not have a voiceover. So-called \"downloads\"…"
     },
     {
       "id": "rd-street-1ylehhk",
@@ -13280,14 +13587,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
