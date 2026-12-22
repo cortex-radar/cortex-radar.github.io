@@ -6,8 +6,16 @@
     <atom:link href="https://cortex-radar.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <description>Top 25 momentum-ranked AI breakthroughs synthesized across Analogy, Plain, Builder, R&amp;D, and Dev lenses every 3 hours.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:43:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:02:27 GMT</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>Bringing real-time security oversight to digital helpers</title>
+      <link>https://cortex-radar.github.io/?orb=lab-deepmind-time-security-oversight-to-ai-agents&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=lab-deepmind-time-security-oversight-to-ai-agents&amp;lens=2</guid>
+      <pubDate>Tue, 22 Dec 2026 14:02:46 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>An early assessment of Google DeepMind’s built-in security oversight agent. Shapes vendor governance, funding expectations, or enterprise buying decisions around Bringing real-time security oversight to digital helpers rather than shipping a software tool. — Upstream (Google DeepMind): https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</description>
+    </item>
     <item>
       <title>langchain-anthropic==1.9.3</title>
       <link>https://cortex-radar.github.io/?orb=ghrel-langchain-itory552661142langchain-anthropic193&amp;lens=2</link>
@@ -17,44 +25,28 @@
       <description>Changes since langchain-anthropic==1.9.2 release(anthropic): 1.9.3 ( #42594 ) fix(anthropic,langchain): parse structured output from the last text block ( #42593 ) feat(anthropic): support Claude Opus 5.6 and Sonnet 5.6 ( #42592 ). Addresses practical workflow friction around langchain-anthropic==1.9.3. — Upstream (LangChain Release): https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3</description>
     </item>
     <item>
-      <title>Claude Code v2.1.355</title>
-      <link>https://cortex-radar.github.io/?orb=ghrel-claude-code-thubcom2008Repository937253475v21355&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-claude-code-thubcom2008Repository937253475v21355&amp;lens=2</guid>
-      <pubDate>Tue, 22 Dec 2026 05:55:45 GMT</pubDate>
+      <title>Claude Code v2.1.356</title>
+      <link>https://cortex-radar.github.io/?orb=ghrel-claude-code-thubcom2008Repository937253475v21356&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-claude-code-thubcom2008Repository937253475v21356&amp;lens=2</guid>
+      <pubDate>Tue, 22 Dec 2026 18:45:18 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>What&apos;s changed - Bug fixes and reliability improvements. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (claude-code Release): https://github.com/anthropics/claude-code/releases/tag/v2.1.355</description>
+      <description>What&apos;s changed - Bug fixes and reliability improvements. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (claude-code Release): https://github.com/anthropics/claude-code/releases/tag/v2.1.356</description>
     </item>
     <item>
-      <title>OpenAI Codex v0.180.0-alpha.28 · Alpha</title>
-      <link>https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01800-alpha28&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-codex-pository965415649rust-v01800-alpha28&amp;lens=2</guid>
-      <pubDate>Tue, 22 Dec 2026 15:30:20 GMT</pubDate>
+      <title>OpenAI Codex v0.181.0-alpha.3 · Alpha</title>
+      <link>https://cortex-radar.github.io/?orb=ghrel-codex-epository965415649rust-v01810-alpha3&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=ghrel-codex-epository965415649rust-v01810-alpha3&amp;lens=2</guid>
+      <pubDate>Tue, 22 Dec 2026 22:56:36 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>OpenAI Codex v0.180.0-alpha.28 · Alpha was published on GitHub (openai/codex). No release notes extracted — see linked release. No release notes extracted — see linked release — Upstream (openai/codex Release): https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.28</description>
+      <description>OpenAI Codex v0.181.0-alpha.3 · Alpha was published on GitHub (openai/codex). No release notes extracted — see linked release. No release notes extracted — see linked release — Upstream (openai/codex Release): https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3</description>
     </item>
     <item>
-      <title>Claude won&apos;t finish an XSS audit on my own website without &quot;Defense Access&quot;</title>
-      <link>https://cortex-radar.github.io/?orb=hn-51002442&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-51002442&amp;lens=2</guid>
-      <pubDate>Tue, 22 Dec 2026 06:05:14 GMT</pubDate>
+      <title>Piloting a speed limit on AI self-improvement</title>
+      <link>https://cortex-radar.github.io/?orb=lab-anthropic-thropiccomnewspiloting-a-speed-limit&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=lab-anthropic-thropiccomnewspiloting-a-speed-limit&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <category>Governance &amp; Security</category>
-      <description>Published on comentr.com (discussed on Hacker News) published &quot;Claude won&apos;t finish an XSS audit on my own website without &quot;Defense Access&quot;&quot;. Open the linked third-party source above for the full upstream breakdown. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Claude won&apos;t finish an XSS audit on my own website without &quot;Defense Access&quot;&quot; rather than shipping a software tool. — Upstream (Hacker News): https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</description>
-    </item>
-    <item>
-      <title>Ask HN: Any way we could have an additional, non-AI frontpage?</title>
-      <link>https://cortex-radar.github.io/?orb=hn-51004044&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-51004044&amp;lens=2</guid>
-      <pubDate>Tue, 22 Dec 2026 09:36:14 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Addresses practical workflow friction around Ask HN: Any way we could have an additional, non-AI frontpage?. — Upstream (Hacker News): https://news.ycombinator.com/item?id=51004044</description>
-    </item>
-    <item>
-      <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
-      <link>https://cortex-radar.github.io/?orb=hn-51008586&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-51008586&amp;lens=2</guid>
-      <pubDate>Tue, 22 Dec 2026 15:58:09 GMT</pubDate>
-      <category>Releases &amp; Frontier</category>
-      <description>Mistral Discovery is our new research team for science. By integrating AI into scientific workflows—from quantum physics simulations to interactive research tools—Mistral Discovery aims to push the boundaries of what’s computationally possible while empowering the next generation of scientists. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (Hacker News): https://mistral.ai/news/mistral-discovery/</description>
+      <description>What we learned from holding a new frontier model back from capabilities research for 14 days. We plan to keep improving our approach, and we hope our experience helps other AI developers considering similar waiting periods and policymakers considering writing them into law. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Anthropic News): https://www.anthropic.com/news/piloting-a-speed-limit</description>
     </item>
     <item>
       <title>People will complain on BlueSky that all the demos of AI systems are 3D models and games, and…</title>
@@ -65,12 +57,12 @@
       <description>People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long piece about how I used AI in many ways, including replacing enterprise software and academic research, the parts that everyone reacts to are the ones around 3D models and games. Addresses auditability, policy enforcement, and data-boundary risks before automated workflows touch regulated systems. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n5aer3vwvc2t</description>
     </item>
     <item>
-      <title>US hospitals are pushing AI. Nurses say it makes everything worse</title>
-      <link>https://cortex-radar.github.io/?orb=hn-51008187&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-51008187&amp;lens=2</guid>
-      <pubDate>Tue, 22 Dec 2026 15:33:22 GMT</pubDate>
+      <title>Here is a thing that I did with Opus 5.6 that is definitely useful research in my field, but…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n5bqeyhjmk2t&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n5bqeyhjmk2t&amp;lens=2</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:19 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>Published on theguardian.com (discussed on Hacker News) published &quot;US hospitals are pushing AI. Nurses say it makes everything worse&quot;. Open the linked third-party source above for the full upstream breakdown. Nurses say it makes everything worse. — Upstream (Hacker News): https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns</description>
+      <description>Here is a thing that I did with Opus 5.6 that is definitely useful research in my field, but not standard Kuhnian normal science, either. I used the AI to map the shape of the jagged frontier by creating &amp; judging tasks. Addresses practical workflow friction around Here is a thing that I did with Opus 5.6 that is definitely useful research in my field, but. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n5bqeyhjmk2t</description>
     </item>
     <item>
       <title>&quot;We had to pull the plug on our AI models because they loved each other&quot; is, I have to say, a…</title>
@@ -81,20 +73,12 @@
       <description>Simon Willison published &quot;&quot;We had to pull the plug on our AI models because they loved each other&quot; is, I have to say, a ballsy piece of PR.&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around &quot;We had to pull the plug on our AI models because they loved each other&quot; is, I have to say, a. — Upstream (Bluesky · @simonwillison): https://bsky.app/profile/werd.io/post/3n5ag2rmsjk2f</description>
     </item>
     <item>
-      <title>A Language Model Built by Hand</title>
-      <link>https://cortex-radar.github.io/?orb=hn-51005287&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-51005287&amp;lens=2</guid>
-      <pubDate>Tue, 22 Dec 2026 11:50:33 GMT</pubDate>
-      <category>Economics &amp; FinOps</category>
-      <description>How 200 agents hand-built a 1,024-layer transformer with no training, the rules, the scores on enwik8 and standard benchmarks, what the weights look like, and how it does on new problems. Discussing the limits of compiled models, the authors wrote that &quot;we will likely never compile full-fledged language models.&quot; Three days later I had a 1,024-layer network whose predictions for Wikipedia cost fewer bits per byte than 7-Zip’s PPMd used on the same text. — Upstream (Hacker News): https://www.vals.ai/research/hand-built-language-model</description>
-    </item>
-    <item>
-      <title>Does Software Architecture Still Matter When AI Writes All the Code</title>
-      <link>https://cortex-radar.github.io/?orb=hn-51004292&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-51004292&amp;lens=2</guid>
-      <pubDate>Tue, 22 Dec 2026 10:00:52 GMT</pubDate>
-      <category>Architecture &amp; Infra</category>
-      <description>When coding agents write every line, micro code style fades while system architecture, domain models, stack discipline, security boundaries, and automated gates decide how fast you ship. Local code habits matter less every quarter, while system shape and automated verification matter more for both humans and coding agents. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Hacker News): https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code</description>
+      <title>My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on…</title>
+      <link>https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n57q5663m22m&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n57q5663m22m&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 23:50:37 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the pelicans are great, but the new models are overshadowed by Anthropic&apos;s new usage policies simonwillison.net/2026/Dec/21/. Addresses auditability, policy enforcement, and data-boundary risks before automated workflows touch regulated systems. — Upstream (Bluesky · @simonwillison): https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m</description>
     </item>
     <item>
       <title>Despite the acceleration, AI writing remains very weak in many ways, and all the models still…</title>
@@ -105,60 +89,60 @@
       <description>Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind problem where they don’t understand what the audience they are writing to knows. The Labs keep saying that this is solvable, but it hasn’t actually improved much over the year. Addresses auditability, policy enforcement, and data-boundary risks before automated workflows touch regulated systems. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227</description>
     </item>
     <item>
-      <title>Please Stop Talking to Me with AI</title>
-      <link>https://cortex-radar.github.io/?orb=hn-51006986&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-51006986&amp;lens=2</guid>
-      <pubDate>Tue, 22 Dec 2026 14:13:17 GMT</pubDate>
+      <title>Every research job involving live answering work at OpenAI must now be covered by an approved…</title>
+      <link>https://cortex-radar.github.io/?orb=x-fx-2135455971493441626&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2135455971493441626&amp;lens=2</guid>
+      <pubDate>Tue, 22 Dec 2026 19:22:33 GMT</pubDate>
       <category>Governance &amp; Security</category>
-      <description>Even my Signal account, an island away from AI, is now inundated with people using AI to talk to me. I am not a customer support bot you can deploy your AI against. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Please Stop Talking to Me with AI&quot; rather than shipping a software tool. — Upstream (Hacker News): https://www.404media.co/please-stop-talking-to-me-with-ai/</description>
+      <description>Every research job involving live answering work at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities. This update describes how our process has evolved, along with a redacted safety case from our most recent frontier RL training run. Shapes vendor governance, funding expectations, or enterprise buying decisions around Every research job involving live answering work at OpenAI must now be covered by an approved safety case, an. rather than shipping a software tool. — Upstream (X · @OpenAI): https://x.com/OpenAI/status/2135455971493441626</description>
     </item>
     <item>
-      <title>The Profound Unlikability of Tech Leaders</title>
-      <link>https://cortex-radar.github.io/?orb=hn-51004466&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-51004466&amp;lens=2</guid>
-      <pubDate>Tue, 22 Dec 2026 10:22:52 GMT</pubDate>
+      <title>Dark matter makes up most of the matter in the universe, yet we don’t know what it is.</title>
+      <link>https://cortex-radar.github.io/?orb=x-fx-2135433803820892562&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2135433803820892562&amp;lens=2</guid>
+      <pubDate>Tue, 22 Dec 2026 17:54:27 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>Published on theatlantic.com (discussed on Hacker News) published &quot;The Profound Unlikability of Tech Leaders&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around The Profound Unlikability of Tech Leaders. — Upstream (Hacker News): https://www.theatlantic.com/technology/2026/12/ai-leaders-need-a-spokesperson/689833/</description>
+      <description>Anthropic published &quot;Dark matter makes up most of the matter in the universe, yet we don’t know what it is.&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around Dark matter makes up most of the matter in the universe, yet we don’t know what it is. — Upstream (X · @AnthropicAI): https://x.com/AnthropicAI/status/2135433803820892562</description>
     </item>
     <item>
-      <title>Show HN: Hyvector – a modern SVG editor, released at the worst possible time</title>
-      <link>https://cortex-radar.github.io/?orb=hn-51003559&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-51003559&amp;lens=2</guid>
-      <pubDate>Tue, 22 Dec 2026 08:44:37 GMT</pubDate>
+      <title>Mistral 5 Flash and Nano are open-weight, so any researcher can download them from Hugging…</title>
+      <link>https://cortex-radar.github.io/?orb=x-fx-2135411826674254040&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2135411826674254040&amp;lens=2</guid>
+      <pubDate>Tue, 22 Dec 2026 16:27:08 GMT</pubDate>
       <category>Architecture &amp; Infra</category>
-      <description>Six years ago I started building the SVG editor I always wanted to have, as a side project. It turned into a journey down the surprisingly deep rabbit hole of 2D vector graphics. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Hacker News): https://news.ycombinator.com/item?id=51003559</description>
+      <description>Mistral 5 Flash and Nano are open-weight, so any researcher can download them from Hugging Face, run them on academic hardware and build on them: https://huggingface.co/collections/mistralai/mistral-5-6b23ee2603ae49269d2d1937/. We are also looking for people who are obsessed with a problem nobody else thinks is worth solving. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (X · @MistralAI): https://x.com/MistralAI/status/2135411826674254040</description>
     </item>
     <item>
-      <title>Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control</title>
-      <link>https://cortex-radar.github.io/?orb=hn-51006898&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=hn-51006898&amp;lens=2</guid>
-      <pubDate>Tue, 22 Dec 2026 14:07:34 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 11. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control&quot; rather than shipping a software tool. — Upstream (Hacker News): https://apollo.rokas.dev/</description>
+      <title>Read more about Mistral Discovery in our blog</title>
+      <link>https://cortex-radar.github.io/?orb=x-fx-2135411829023068581&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2135411829023068581&amp;lens=2</guid>
+      <pubDate>Tue, 22 Dec 2026 16:27:08 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>Reference: https://mistral.ai/news/mistral-discovery. Addresses practical workflow friction around Read more about Mistral Discovery in our blog. — Upstream (X · @MistralAI): https://x.com/MistralAI/status/2135411829023068581</description>
     </item>
     <item>
-      <title>My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on…</title>
-      <link>https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n57q5663m22m&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-simonwillison.net-3n57q5663m22m&amp;lens=2</guid>
-      <pubDate>Mon, 21 Dec 2026 23:50:37 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the pelicans are great, but the new models are overshadowed by Anthropic&apos;s new usage policies simonwillison.net/2026/Dec/21/. Addresses auditability, policy enforcement, and data-boundary risks before automated workflows touch regulated systems. — Upstream (Bluesky · @simonwillison): https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m</description>
-    </item>
-    <item>
-      <title>Google, OpenAI, and Anthropic are all now shipping fantastic models at an ever increasing pace.</title>
-      <link>https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n57ges5ets2u&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=bsky-emollick.bsky.social-3n57ges5ets2u&amp;lens=2</guid>
-      <pubDate>Mon, 21 Dec 2026 20:55:55 GMT</pubDate>
+      <title>Clef 2 is now available on Ollama Cloud, Cloudflare&apos;s most accurate decision model ⚡ ollama…</title>
+      <link>https://cortex-radar.github.io/?orb=x-fx-2135507874205839532&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2135507874205839532&amp;lens=2</guid>
+      <pubDate>Tue, 22 Dec 2026 22:48:47 GMT</pubDate>
       <category>Releases &amp; Frontier</category>
-      <description>Anthropic published &quot;Google, OpenAI, and Anthropic are all now shipping fantastic models at an ever increasing pace.&quot;. Open the linked third-party source above for the full upstream breakdown. Addresses practical workflow friction around Google, OpenAI, and Anthropic are all now shipping fantastic models at an ever increasing pace. — Upstream (Bluesky · @emollick): https://bsky.app/profile/emollick.bsky.social/post/3n57ges5ets2u</description>
+      <description>Clef 2 is now available on Ollama Cloud, Cloudflare&apos;s most accurate decision model ⚡ ollama run clef-2:cloud Also available through Ollama&apos;s systemone software connections. Addresses practical workflow friction around Clef 2 is now available on Ollama Cloud, Cloudflare&apos;s most accurate decision model ⚡ ollama. — Upstream (X · @ollama): https://x.com/ollama/status/2135507874205839532</description>
     </item>
     <item>
-      <title>Bringing real-time security oversight to digital helpers</title>
-      <link>https://cortex-radar.github.io/?orb=lab-deepmind-time-security-oversight-to-ai-agents&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=lab-deepmind-time-security-oversight-to-ai-agents&amp;lens=2</guid>
-      <pubDate>Tue, 22 Dec 2026 14:02:46 GMT</pubDate>
+      <title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+      <link>https://cortex-radar.github.io/?orb=lab-openai-exchatgpt-financial-services-updates&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=lab-openai-exchatgpt-financial-services-updates&amp;lens=2</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data. Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth. Addresses practical workflow friction around The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra. — Upstream (OpenAI News): https://openai.com/index/chatgpt-financial-services-updates</description>
+    </item>
+    <item>
+      <title>An update on OpenAI’s approach to safety cases</title>
+      <link>https://cortex-radar.github.io/?orb=lab-openai-aicomindexopenai-safety-cases-update&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=lab-openai-aicomindexopenai-safety-cases-update&amp;lens=2</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <category>Governance &amp; Security</category>
-      <description>An early assessment of Google DeepMind’s built-in security oversight agent. Shapes vendor governance, funding expectations, or enterprise buying decisions around Bringing real-time security oversight to digital helpers rather than shipping a software tool. — Upstream (Google DeepMind): https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</description>
+      <description>OpenAI uses safety cases to decide when to start or pause a training run. Safety cases help us build confidence that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities during training and deployment. Addresses auditability, policy enforcement, and data-boundary risks before automated workflows touch regulated systems. — Upstream (OpenAI News): https://openai.com/index/openai-safety-cases-update</description>
     </item>
     <item>
       <title>I packaged Datasette Lite (my Datasette Python web app running in WebAssembly via Pyodide) as…</title>
@@ -185,28 +169,44 @@
       <description>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you Simon Willison’s Weblog Newsletter Sponsored by: Coder — Build AI governance into your stack in 5 steps. They’re accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. [.] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. — Upstream (Simon Willison): https://simonwillison.net/2026/Dec/21/claude-5-6/</description>
     </item>
     <item>
-      <title>Datasette Files (Datasette Advent Day 21)</title>
-      <link>https://cortex-radar.github.io/?orb=vip-willison-nwillisonnet2026Dec21datasette-files&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-willison-nwillisonnet2026Dec21datasette-files&amp;lens=2</guid>
-      <pubDate>Mon, 21 Dec 2026 20:27:51 GMT</pubDate>
-      <category>Governance &amp; Security</category>
-      <description>Datasette Files (Datasette Advent Day 21) Simon Willison’s Weblog Newsletter Sponsored by: Coder — Build AI governance into your stack in 5 steps. Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. Shapes vendor governance, funding expectations, or enterprise buying decisions around &quot;Datasette Files (Datasette Advent Day 21)&quot; rather than shipping a software tool. — Upstream (Simon Willison): https://simonwillison.net/2026/Dec/21/datasette-files/</description>
-    </item>
-    <item>
-      <title>Machines I Built in My Sleep</title>
-      <link>https://cortex-radar.github.io/?orb=vip-mollick-hingorgpmachines-i-built-in-my-sleep&amp;lens=2</link>
-      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-mollick-hingorgpmachines-i-built-in-my-sleep&amp;lens=2</guid>
-      <pubDate>Mon, 21 Dec 2026 19:38:51 GMT</pubDate>
-      <category>Releases &amp; Frontier</category>
-      <description>A couple days ago, I recorded a bad cellphone video of me typing on a countertop, with no actual keyboard, just the bare surface under my fingers. I gave it to GPT-6.3 Astra and asked: &quot;Figure out what I am typing. Eliminates manual context switching and bespoke glue scripts across multi-file repositories and external developer tools. — Upstream (Ethan Mollick): https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep</description>
-    </item>
-    <item>
       <title>Claude Opus 5.6 and Sonnet 5.6 deliver leading AI assistants -and- 10x drop in cost of…</title>
       <link>https://cortex-radar.github.io/?orb=vip-swyx-6dfda6ef-be7a-4fd7-bd07-664316401831&amp;lens=2</link>
       <guid isPermaLink="true">https://cortex-radar.github.io/?orb=vip-swyx-6dfda6ef-be7a-4fd7-bd07-664316401831&amp;lens=2</guid>
       <pubDate>Tue, 22 Dec 2026 03:18:21 GMT</pubDate>
       <category>Economics &amp; FinOps</category>
       <description>Anthropic released Claude Opus 5.6 and Sonnet 5.6 today, three days after announcing restrictions on external AI assistants pretraining research and amid the ensuing #DeClaude backlash. 10x drop in cost of intelligence Both models keep their predecessors&apos; prices: Opus $4/$20 and Sonnet $2/$10 per million input/output tokens, with 1M context. Shapes vendor governance, funding expectations, or enterprise buying decisions around Claude Opus 5.6 and Sonnet 5.6 deliver leading AI assistants -and- 10x drop in cost of intelligence, amid. rather than shipping a software tool. — Upstream (Swyx · Latent Space): https://latent.space/p/ainews-claude-opus-sonnet-5-6/</description>
+    </item>
+    <item>
+      <title>Opening an OpenAI Office in Canada</title>
+      <link>https://cortex-radar.github.io/?orb=lab-openai-exopening-an-openai-office-in-canada&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=lab-openai-exopening-an-openai-office-in-canada&amp;lens=2</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>OpenAI is opening an office in Toronto and hiring locally. With more than 26,000 tech and AI firms that employ 450,000 workers, OpenAI&apos;s investment is a decisive vote of confidence in Ontario&apos;s vibrant tech and AI ecosystem.&quot; —Vic Fedeli, Ontario&apos;s Minister of Economic Development, Job Creation, and Trade OpenAI’s business in Canada. — Upstream (OpenAI News): https://openai.com/index/opening-an-openai-office-in-canada</description>
+    </item>
+    <item>
+      <title>AI can help make the internet much more secure than it is today, and we want to work with the…</title>
+      <link>https://cortex-radar.github.io/?orb=x-fx-2135179055028662577&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2135179055028662577&amp;lens=2</guid>
+      <pubDate>Tue, 22 Dec 2026 01:02:11 GMT</pubDate>
+      <category>Architecture &amp; Infra</category>
+      <description>AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that: Quoted context: We trust modern cryptography in large part because independent researchers have spent decades on exploratory research. Safeguards can sometimes get in the way of that work. Addresses practical workflow friction around AI can help make the internet much more secure than it is today, and we want to work with the. — Upstream (X · @sama): https://x.com/sama/status/2135179055028662577</description>
+    </item>
+    <item>
+      <title>Dear Senators @SenSchumer and @SenWarren, The biggest dangers of market dominance in AI are…</title>
+      <link>https://cortex-radar.github.io/?orb=x-fx-2135107275480277207&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2135107275480277207&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 20:16:57 GMT</pubDate>
+      <category>Governance &amp; Security</category>
+      <description>Our access to news, information, and knowledge is increasingly being mediated by AI assistants. The main danger of AI today is to let a handful of secretive companies control our citizen&apos;s information diet through their proprietary AI assistants. Shapes vendor governance, funding expectations, or enterprise buying decisions around Dear Senators @SenSchumer and @SenWarren, The biggest dangers of market dominance in AI are not the. rather than shipping a software tool. — Upstream (X · @ylecun): https://x.com/ylecun/status/2135107275480277207</description>
+    </item>
+    <item>
+      <title>Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red…</title>
+      <link>https://cortex-radar.github.io/?orb=x-fx-2135114759423078503&amp;lens=2</link>
+      <guid isPermaLink="true">https://cortex-radar.github.io/?orb=x-fx-2135114759423078503&amp;lens=2</guid>
+      <pubDate>Mon, 21 Dec 2026 20:46:41 GMT</pubDate>
+      <category>Releases &amp; Frontier</category>
+      <description>Working with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported. Cuts live answering work compute overhead and tail response wait time on production workloads without sacrificing task accuracy. — Upstream (X · @OpenAI): https://x.com/OpenAI/status/2135114759423078503</description>
     </item>
   </channel>
 </rss>
