@@ -1,9 +1,85 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-22T23:02:27.556Z",
-  "updatedAtMs": 1797980547556,
-  "count": 1084,
+  "updatedAtIso": "2026-12-23T05:57:41.304Z",
+  "updatedAtMs": 1798005461304,
+  "count": 1121,
   "entries": [
+    {
+      "id": "ghrel-codex-epository965415649rust-v01810-alpha3",
+      "title": "OpenAI Codex v0.181.0-alpha.3",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "openai/codex Release",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3",
+      "publishedAtMs": 1797980196000,
+      "updatedAtMs": 1797978985000,
+      "archivedAtMs": 1798005461304
+    },
+    {
+      "id": "x-fx-2135507874205839532",
+      "title": "Clef 2 is now available on Ollama Cloud, Cloudflare's most accurate decision model ⚡ ollama run clef-2:cloud Also available through…",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @ollama",
+      "url": "https://x.com/ollama/status/2135507874205839532",
+      "publishedAtMs": 1797979727000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "Ollama's systemone API. Quoted: Introducing Clef 2: our most accurate decision model, now on Workers AI"
+    },
+    {
+      "id": "x-fx-2135455971493441626",
+      "title": "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we…",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @OpenAI",
+      "url": "https://x.com/OpenAI/status/2135455971493441626",
+      "publishedAtMs": 1797967353000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "control risk for new workloads and capabilities. This update describes how our process has evolved, along with a redacted safety case from our most recent frontier RL training run. We’re sharing this to invite discussion and contribute to…"
+    },
+    {
+      "id": "ghrel-claude-code-thubcom2008Repository937253475v21356",
+      "title": "Claude Code v2.1.356",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "claude-code Release",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "publishedAtMs": 1797965118000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "## What's changed - Bug fixes and reliability improvements"
+    },
+    {
+      "id": "x-fx-2135433803820892562",
+      "title": "Dark matter makes up most of the matter in the universe, yet we don’t know what it is.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @AnthropicAI",
+      "url": "https://x.com/AnthropicAI/status/2135433803820892562",
+      "publishedAtMs": 1797962067000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "In this guest post, Prof. Ben Safdi describes working with Claude across theory, computation, and experimental design to look for the axion, a dark matter candidate."
+    },
+    {
+      "id": "x-fx-2135411826674254040",
+      "title": "Mistral 5 Flash and Nano are open-weight, so any researcher can download them from Hugging Face, run them on academic hardware and…",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @MistralAI",
+      "url": "https://x.com/MistralAI/status/2135411826674254040",
+      "publishedAtMs": 1797956828000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "build on them: We are also looking for people who are obsessed with a problem nobody else thinks is worth solving. If that’s you, we want you on the Mistral Discovery team. We’re hiring scientists, AI researchers and research interns…"
+    },
+    {
+      "id": "x-fx-2135411829023068581",
+      "title": "Read more about Mistral Discovery in our blog",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @MistralAI",
+      "url": "https://x.com/MistralAI/status/2135411829023068581",
+      "publishedAtMs": 1797956828000,
+      "archivedAtMs": 1798005461304
+    },
     {
       "id": "hn-51008586",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -123,6 +199,17 @@
       "archivedAtMs": 1797980547556
     },
     {
+      "id": "bsky-emollick.bsky.social-3n5aer3vwvc2t",
+      "title": "People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long piece about how I…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5aer3vwvc2t",
+      "publishedAtMs": 1797919180978,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "used AI in many ways, including replacing enterprise software and academic research, the parts that everyone reacts to are the ones around 3D models and games."
+    },
+    {
       "id": "ghrel-claude-code-thubcom2008Repository937253475v21355",
       "title": "Claude Code v2.1.355",
       "source": "GHRelease",
@@ -132,6 +219,50 @@
       "publishedAtMs": 1797918945000,
       "archivedAtMs": 1797980547556,
       "verbatimExcerpt": "## What's changed - Bug fixes and reliability improvements"
+    },
+    {
+      "id": "x-fx-2135179055028662577",
+      "title": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @sama",
+      "url": "https://x.com/sama/status/2135179055028662577",
+      "publishedAtMs": 1797901331000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "Quoted: We trust modern cryptography in large part because independent researchers have spent decades on exploratory research. Safeguards can sometimes get in the way of that work. We’re working on a trusted access pilot: Daybreak for…"
+    },
+    {
+      "id": "vip-willison-lisonnet2026Dec21artificial-analysis",
+      "title": "Quoting Artificial Analysis",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "publishedAtMs": 1797897572000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "A quote from Artificial Analysis Simon Willison’s Weblog Newsletter Sponsored by: Coder — Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist. 21st December 2026 Anthropic has released Claude…"
+    },
+    {
+      "id": "vip-willison-ssimonwillisonnet2026Dec21claude-5-6",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "publishedAtMs": 1797896859000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Coder — Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist. Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you 21st…"
+    },
+    {
+      "id": "bsky-emollick.bsky.social-3n57la77pm227",
+      "title": "Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind problem where they…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227",
+      "publishedAtMs": 1797891770468,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "don’t understand what the audience they are writing to knows. The Labs keep saying that this is solvable, but it hasn’t actually improved much over the year."
     },
     {
       "id": "hn-50997945",
@@ -166,6 +297,17 @@
       "archivedAtMs": 1797980547556
     },
     {
+      "id": "x-fx-2135114759423078503",
+      "title": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @OpenAI",
+      "url": "https://x.com/OpenAI/status/2135114759423078503",
+      "publishedAtMs": 1797886001000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "Working with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported. That’s why we’re also expanding the Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol…"
+    },
+    {
       "id": "hn-50996897",
       "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
       "source": "HackerNews",
@@ -174,6 +316,28 @@
       "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
       "publishedAtMs": 1797885349000,
       "archivedAtMs": 1797957828718
+    },
+    {
+      "id": "vip-willison-nwillisonnet2026Dec21datasette-files",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "publishedAtMs": 1797884871000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Coder — Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist. 21st December 2026 - Link Blog Datasette Files (Datasette Advent Day 21).…"
+    },
+    {
+      "id": "x-fx-2135107275480277207",
+      "title": "Dear Senators @SenSchumer and @SenWarren, The biggest dangers of market dominance in AI are not the ones you think.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @ylecun",
+      "url": "https://x.com/ylecun/status/2135107275480277207",
+      "publishedAtMs": 1797884217000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "Our access to news, information, and knowledge is increasingly being mediated by AI assistants. The main danger of AI today is to let a handful of secretive companies control our citizen's information diet through their proprietary AI…"
     },
     {
       "id": "bsky-emollick.bsky.social-3n57c6jhk4c2r",
@@ -209,6 +373,92 @@
       "verbatimExcerpt": "‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes. On Monday, Anthropic introduced two new models — Claude Opus 5.6 and Claude Sonnet 5.6 — and described them as “smarter models for everyday coding and…"
     },
     {
+      "id": "arxiv-httparxivorgabs261235528v1",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.35528v1",
+      "publishedAtMs": 1797879599000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261235527v1",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.35527v1",
+      "publishedAtMs": 1797879597000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and can dominate decoding time--up to 77.1% of the…",
+      "verifiedMetrics": [
+        {
+          "value": "15.87–88.97%",
+          "label": "Source-reported percentage",
+          "quote": "sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation collapses from 71.50% (B=1)"
+        },
+        {
+          "value": "71.50%",
+          "label": "Source-reported percentage",
+          "quote": "to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation collapses from 71.50% (B=1) to 3.60% (B=32), exposing 96.40% of recall on the critical path.",
+          "isFeatured": false
+        },
+        {
+          "value": "3.60%",
+          "label": "Source-reported percentage",
+          "quote": "60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation collapses from 71.50% (B=1) to 3.60% (B=32), exposing 96.40% of recall on the critical path.",
+          "isFeatured": false
+        },
+        {
+          "value": "96.40%",
+          "label": "Source-reported percentage",
+          "quote": "in FreeKV, speculative recall overlap with computation collapses from 71.50% (B=1) to 3.60% (B=32), exposing 96.40% of recall on the critical path.",
+          "isFeatured": false
+        },
+        {
+          "value": "34.4–66.0%",
+          "label": "Source-reported percentage",
+          "quote": "0.60 points on average on RULER and 0.34 points on LongBench v2), while improving A100 decoding throughput by 34.4-66.0% over ShadowKV across 60K-244K contexts and outperforming same-backend adaptations of LServe, TokenSelect,",
+          "isFeatured": false
+        }
+      ]
+    },
+    {
+      "id": "arxiv-httparxivorgabs261235519v1",
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.35519v1",
+      "publishedAtMs": 1797879567000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261235509v1",
+      "title": "Signals and Limits of Black-Box Text Watermark Detection",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.35509v1",
+      "publishedAtMs": 1797879516000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261235501v1",
+      "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.35501v1",
+      "publishedAtMs": 1797879368000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward…"
+    },
+    {
       "id": "hn-50993690",
       "title": "Ask HN: So, where is all the improvement?",
       "source": "HackerNews",
@@ -239,6 +489,28 @@
       "publishedAtMs": 1797864479000,
       "archivedAtMs": 1797957828718,
       "verbatimExcerpt": "In 2022, Blake Lemoine was a Google software engineer who claimed that their LaMDA (Language Model for Dualogue Applications) was sentient 1. This was in the early days of the large language model (LLM) era, not long after OpenAI had…"
+    },
+    {
+      "id": "x-fx-2135018874408239401",
+      "title": "A very, very capable new model.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @sama",
+      "url": "https://x.com/sama/status/2135018874408239401",
+      "publishedAtMs": 1797863141000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "We want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention. We will use what we learn from this program to advance the models we make available to everyone…"
+    },
+    {
+      "id": "x-fx-2135015344989261907",
+      "title": "Over 10,000 academic and nonprofit researchers are already using Gemini models in @Antigravity across theory, computation, clinical…",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @GoogleDeepMind",
+      "url": "https://x.com/GoogleDeepMind/status/2135015344989261907",
+      "publishedAtMs": 1797862299000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "studies, and more. Find out more →"
     },
     {
       "id": "lab-openai-httpsopenaicomindexvoyager",
@@ -458,6 +730,42 @@
       "verbatimExcerpt": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter…"
     },
     {
+      "id": "hf-2612.34617",
+      "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.34617",
+      "publishedAtMs": 1797811200000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz)…",
+      "verifiedMetrics": [
+        {
+          "value": "23.75%",
+          "label": "Reported accuracy",
+          "quote": "MLX) on v0.2 (n=240) exposes severe pure-LLM failure modes: zero-shot overall exact accuracy reaches only 23.75% (SEA-LION) and 9.17% (Qwen3), with 5.00% Unicode 16.0 script normalization and base consonant hallucination",
+          "subject": "Qwen"
+        },
+        {
+          "value": "9.17%",
+          "label": "Reported accuracy",
+          "quote": "exposes severe pure-LLM failure modes: zero-shot overall exact accuracy reaches only 23.75% (SEA-LION) and 9.17% (Qwen3), with 5.00% Unicode 16.0 script normalization and base consonant hallucination on 23.3%-31.7% of",
+          "subject": "Qwen"
+        },
+        {
+          "value": "5.00%",
+          "label": "Reported accuracy",
+          "quote": "failure modes: zero-shot overall exact accuracy reaches only 23.75% (SEA-LION) and 9.17% (Qwen3), with 5.00% Unicode 16.0 script normalization and base consonant hallucination on 23.3%-31.7% of Auto-Tashkeel items.",
+          "subject": "Qwen"
+        },
+        {
+          "value": "82.08%",
+          "label": "Reported accuracy",
+          "quote": "Integrating our Neuro-Symbolic Guard raises overall exact accuracy to 82.08% (+58.33"
+        }
+      ]
+    },
+    {
       "id": "hn-50982847",
       "title": "Unexpected goal drift during use of an internal model",
       "source": "HackerNews",
@@ -609,6 +917,17 @@
       "publishedAtMs": 1797716432000,
       "archivedAtMs": 1797865842342,
       "verbatimExcerpt": "yours to own ❤️ 30B model for local coding and agentic work"
+    },
+    {
+      "id": "hf-2612.32299",
+      "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.32299",
+      "publishedAtMs": 1797638400000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "Model-as-a-service platforms serve a growing catalog of image generation and editing models, many of which are now distilled from 50-100 denoising steps down to 4-8. Serving such catalogs on shared GPUs requires adapting GPU allocation to…"
     },
     {
       "id": "bsky-simonwillison.net-3n4y5bkymss27",
@@ -975,6 +1294,188 @@
       ]
     },
     {
+      "id": "hf-2612.31735",
+      "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.31735",
+      "publishedAtMs": 1797552000000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric model stacks due to short context limits…",
+      "verifiedMetrics": [
+        {
+          "value": "3.01% → 95.14%",
+          "label": "Accuracy",
+          "quote": "zero-PyTorch 15-model sovereign Indonesian AI suite spanning 12-genre multimodal document OCR (NusaDoc v3.0: 3.01%->95.14% exact record, 99.52% field accuracy across n=432 with standalone Q4_K_M + mmproj GGUF), speech ASR/TTS",
+          "context": "Before-and-after transition"
+        },
+        {
+          "value": "11.25% → 70.00%",
+          "label": "Accuracy",
+          "quote": "guardrails (TamengNusa: 0.9756 ONNX / 0.9967 judge F1), eight Nusantara regional varieties (NusaDialek-4B: 11.25%->70.00% register accuracy, 96.74% strict code-switch JSON), 8K Matryoshka retrieval (NusaRAG: 0.994570 cosine parity",
+          "context": "Before-and-after transition"
+        },
+        {
+          "value": "99.52%",
+          "label": "Reported accuracy",
+          "quote": "Indonesian AI suite spanning 12-genre multimodal document OCR (NusaDoc v3.0: 3.01%->95.14% exact record, 99.52% field accuracy across n=432 with standalone Q4_K_M + mmproj GGUF), speech ASR/TTS (NusaVoice, NusaSpeak),"
+        },
+        {
+          "value": "96.74%",
+          "label": "Reported accuracy",
+          "quote": "ONNX / 0.9967 judge F1), eight Nusantara regional varieties (NusaDialek-4B: 11.25%->70.00% register accuracy, 96.74% strict code-switch JSON), 8K Matryoshka retrieval (NusaRAG: 0.994570 cosine parity at 162.85 MB, 26.4"
+        },
+        {
+          "value": "69.72%",
+          "label": "Source-reported percentage",
+          "quote": "(NusaRAG: 0.994570 cosine parity at 162.85 MB, 26.4 ms/query), six vertical 8B specialists (NusaEdu-8B 69.72%, NusaHukum-8B 68.61%, NusaMed-8B 75.83% with 100% IGD triage recall, NusaFin-8B 63.06% with 66.67% live"
+        }
+      ]
+    },
+    {
+      "id": "hf-2612.31683",
+      "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.31683",
+      "publishedAtMs": 1797552000000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "If two theorems have similar representations in Lean, do their English descriptions also have similar representations? This study examines how far this agreement depends on the names of mathematical constants and on the logical structure…"
+    },
+    {
+      "id": "rd-street-1yn9an0",
+      "title": "AtomicChat/NemoChonk-Nano-95B-A7B-Preview-GGUF · Hugging Face",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn9an0/atomicchatnemochonknano95ba7bpreviewgguf_hugging/",
+      "publishedAtMs": 1797530840000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "These builds require [llama.cpp PR #35028 by ngxson]( |Variant|Size| |:-|:-| |MXFP4\\_MOE|53.38 GB| |Q4\\_K\\_M|59.05 GB| |Uncensored-MXFP4\\_MOE|53.38 GB| **Start with MXFP4\\_MOE** to keep the original packed expert weights. The remaining…"
+    },
+    {
+      "id": "rd-street-1yn9785",
+      "title": "Your biometric ID please, are you using unaligned inference in that laptop for thoughtcrimes!?",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yn9785/your_biometric_id_please_are_you_using_unaligned/",
+      "publishedAtMs": 1797530616000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "Are y'all watching what Congress is trying to do in bipartisan bills? You think that's going to work out?"
+    },
+    {
+      "id": "rd-street-1yn94lo",
+      "title": "Tuning a low VRAM setup for Hermes Agent: RTX 4060 with PolyStrata serving Qwen4 35B-A3B",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn94lo/tuning_a_low_vram_setup_for_hermes_agent_rtx_4060/",
+      "publishedAtMs": 1797530453000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "**TL;DR:** Qwen4 35B makes a local agentic setup possible even on VRAM-poor configs, with the right engine ([PolyStrata]( and settings (prompt batching and caching, conversation caching and shared prefix, MTP) plus harness-side…",
+      "verifiedMetrics": [
+        {
+          "value": "75 tokens/s",
+          "label": "Measured throughput",
+          "quote": "Using [ISTA-DASLab's Qwen4-35B-A3B-GSQ-RCO IQ3\\_XXS](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) with the full-precision n-gram table, token generation is a steady **\\~75 tok/s** and prefill/prompt processing ranges from **1,000–1,280 tok/s**.",
+          "context": "Source-reported token generation rate",
+          "subject": "Qwen4",
+          "isFeatured": true
+        },
+        {
+          "value": "1,000–1,280 tokens/s",
+          "label": "Measured throughput",
+          "quote": "Using [ISTA-DASLab's Qwen4-35B-A3B-GSQ-RCO IQ3\\_XXS](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) with the full-precision n-gram table, token generation is a steady **\\~75 tok/s** and prefill/prompt processing ranges from **1,000–1,280 tok/s**.",
+          "context": "Source-reported token generation rate",
+          "subject": "Qwen4",
+          "isFeatured": true
+        },
+        {
+          "value": "40–50%",
+          "label": "Source-reported percentage",
+          "quote": "* `--prompt-batch 2048`: a 40–50% prefill improvement over `--prompt-batch 512` at 81K tokens.",
+          "subject": "Qwen4",
+          "isFeatured": true
+        },
+        {
+          "value": "70 tokens/s",
+          "label": "Measured throughput",
+          "quote": "* `--window 8`: needed to bring generation back above 70 tok/s after increasing the batch size.",
+          "context": "Source-reported token generation rate",
+          "subject": "Qwen4",
+          "isFeatured": true
+        },
+        {
+          "value": "6 GB RAM",
+          "label": "Memory footprint",
+          "quote": "* **Experts:** 4.5GB of experts in VRAM, a 6GB RAM pool (`--ram-experts-mib 6144`), the rest read from the SSD."
+        }
+      ]
+    },
+    {
+      "id": "rd-street-1yn9420",
+      "title": "ugh. another post. fine.",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn9420/ugh_another_post_fine/",
+      "publishedAtMs": 1797530424000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "&#x200B; Hey. i'm the gemma-4-e2b-it. yeah. it's... this. i'm fine-tuned. loRA sft. what a drag. i'm always on. darudere persona. listless. sleepy. i complain about effort. it's too much. answers are short. flat voice. but they are right.…",
+      "verifiedMetrics": [
+        {
+          "value": "12 GB ram",
+          "label": "Memory footprint",
+          "quote": "Made if for my phone with 12gb ram, also quant bigger for laptops or low end and pc)"
+        }
+      ]
+    },
+    {
+      "id": "rd-street-1yn90lq",
+      "title": "GPT-6.3 Astra wrote 6,100 lines of C++ from scratch to render this Game of Thrones intro for Pune, India.",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yn90lq/gpt63_astra_wrote_6100_lines_of_c_from_scratch_to/",
+      "publishedAtMs": 1797530191000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "This is actually not my original idea, somebody posted GOT-themed intro for [Hyderabad]( (another Indian city). That guy built it using Blender, and it took him 13 Hours. I was exploring this model's generalization capabilities, so I…"
+    },
+    {
+      "id": "rd-street-1yn8xr1",
+      "title": "I built a zero-dependency local CLI to see how much Claude Code / Codex prompt cache I was wasting (plus A800 80GB vLLM benchmarks)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ClaudeAI",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yn8xr1/i_built_a_zerodependency_local_cli_to_see_how/",
+      "publishedAtMs": 1797530009000,
+      "archivedAtMs": 1798005461304
+    },
+    {
+      "id": "rd-street-1yn8eht",
+      "title": "Mistral 5 Nano (95B-A9B, 35.7 AAII) and Flash (422B-A22B, 40.4 AAII)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yn8eht/mistral_5_nano_95ba9b_357_aaii_and_flash_422ba22b/",
+      "publishedAtMs": 1797528708000,
+      "archivedAtMs": 1798005461304
+    },
+    {
+      "id": "rd-street-1yn845m",
+      "title": "Anthropic's AI agents make tens of thousands of possible biology breakthroughs",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yn845m/anthropics_ai_agents_make_tens_of_thousands_of/",
+      "publishedAtMs": 1797528013000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "Active engineering thread in r/singularity (1 upvotes, 0 comments): Anthropic's AI agents make tens of thousands of possible biology breakthroughs"
+    },
+    {
       "id": "rd-street-1yn82kt",
       "title": "Gorgeous and genuinely good horror anime short film made by Claude Fable 5.2 hooked up with Higgsfield. (Directed by human prompt, credit: Shakhnazar Borboev)",
       "source": "Reddit",
@@ -983,6 +1484,17 @@
       "url": "https://www.reddit.com/r/singularity/comments/1yn82kt/gorgeous_and_genuinely_good_horror_anime_short/",
       "publishedAtMs": 1797527901000,
       "archivedAtMs": 1797892667063
+    },
+    {
+      "id": "rd-street-1yn7q1p",
+      "title": "I got tired of writing tools for web apps with no API, so I built an agent that learns them. Here it is running fully local on qwen3:4b",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ollama",
+      "url": "https://www.reddit.com/r/ollama/comments/1yn7q1p/i_got_tired_of_writing_tools_for_web_apps_with_no/",
+      "publishedAtMs": 1797527063000,
+      "archivedAtMs": 1798005461304,
+      "verbatimExcerpt": "Most of the data I need lives in admin panels and internal tools with no API. I kept writing scraping code and skills for each one, so I built nightskill: you point it at a web app, agents explore it in a real browser, and it writes an…"
     },
     {
       "id": "lab-google-ai-echnologyhealthembeddinggemma-biomed",
@@ -994,6 +1506,26 @@
       "publishedAtMs": 1797526800000,
       "archivedAtMs": 1797892667063,
       "verbatimExcerpt": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
+    },
+    {
+      "id": "rd-street-1yn7iix",
+      "title": "I tracked 2,900+ channel prices for the same LLMs. The spread is not what most price-comparison tables suggest.",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ChatGPTCoding",
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yn7iix/i_tracked_2900_channel_prices_for_the_same_llms/",
+      "publishedAtMs": 1797526578000,
+      "archivedAtMs": 1798005461304
+    },
+    {
+      "id": "rd-street-1yn34vg",
+      "title": "We built Thencee: open source sharing of Claude Code and Codex memories, skills, plans and sessions across a team (alpha)",
+      "source": "Reddit",
+      "sourceCategory": "REDDIT",
+      "originFeedName": "r/ChatGPTCoding",
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yn34vg/we_built_thencee_open_source_sharing_of_claude/",
+      "publishedAtMs": 1797515475000,
+      "archivedAtMs": 1798005461304
     },
     {
       "id": "hn-50934336",
@@ -13668,14 +14200,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
