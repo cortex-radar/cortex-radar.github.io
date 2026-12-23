@@ -1,9 +1,75 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-23T05:57:41.304Z",
-  "updatedAtMs": 1798005461304,
-  "count": 1121,
+  "updatedAtIso": "2026-12-23T20:39:44.673Z",
+  "updatedAtMs": 1798058384673,
+  "count": 1140,
   "entries": [
+    {
+      "id": "ghrel-codex-epository965415649rust-v01810-alpha6",
+      "title": "OpenAI Codex v0.181.0-alpha.6",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "openai/codex Release",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.6",
+      "publishedAtMs": 1798002858000,
+      "updatedAtMs": 1798001640000,
+      "archivedAtMs": 1798058384673
+    },
+    {
+      "id": "hn-51017768",
+      "title": "The bitter lesson is still upon us",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "publishedAtMs": 1797994749000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "in the last few weeks, the two foremost frontier labs in the US published their loss curves, a model edited another model's weights, and a Bash tool in a loop beat the harnesses built around frontier models. I don't think we know where…"
+    },
+    {
+      "id": "hn-51017485",
+      "title": "Ask HN: AI Labs, are there adults in the room?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51017485",
+      "publishedAtMs": 1797992766000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc... but worrying signals keep flashing. I'm not even talking about the constant barrage of massive hacks across the world, but i'm focusing on what…"
+    },
+    {
+      "id": "hn-51017363",
+      "title": "How long until CS professors start quitting?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51017363",
+      "publishedAtMs": 1797992153000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "I've got to imagine some of them are feeling futility? Or are they just refocusing their efforts to AI? I can't imagine teaching CS101 gives much satisfaction any longer, but how about it?"
+    },
+    {
+      "id": "hn-51016411",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "publishedAtMs": 1797985683000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. By December 15 (the next archive.org snapshot), that…"
+    },
+    {
+      "id": "vip-willison-monwillisonnet2026Dec22llm-anthropic",
+      "title": "llm-anthropic 0.32",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "publishedAtMs": 1797983589000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "LLM access to models by Anthropic, including the Claude series Release: llm-anthropic 0.32 Simon Willison’s Weblog Newsletter Sponsored by: Coder — Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer…"
+    },
     {
       "id": "ghrel-codex-epository965415649rust-v01810-alpha3",
       "title": "OpenAI Codex v0.181.0-alpha.3",
@@ -27,6 +93,70 @@
       "verbatimExcerpt": "Ollama's systemone API. Quoted: Introducing Clef 2: our most accurate decision model, now on Workers AI"
     },
     {
+      "id": "hn-51014633",
+      "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://silkcompute.com/",
+      "publishedAtMs": 1797977535000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "Silk Compute (silkcompute.com): abliterated AI API. Uncensored Kimi K3.1 Pro, Hy4, DeepSeek and GLM with no refusals. OpenAI and Anthropic compatible. Policies New rule Security research Security team Allow Allow security work, block what…"
+    },
+    {
+      "id": "hn-51014479",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://mistral.ai/pricing/",
+      "publishedAtMs": 1797976953000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "Free, Pro ($14.99/mo), Max ($74.99/mo), Team ($24.99/user/mo) and Enterprise Vibe plans with custom models and SSO. Full access to Vibe for all-day coding and long-running tasks. Subject to fair usage limits and Mistral's Terms of…"
+    },
+    {
+      "id": "hn-51014469",
+      "title": "Claude says this is the Ultimate Question (whose answer is 42)",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://claude.ai/share/66d9c163-5bb5-45ec-a6c8-743a9f95635d",
+      "publishedAtMs": 1797976933000,
+      "archivedAtMs": 1798058384673
+    },
+    {
+      "id": "hn-51013783",
+      "title": "Making AI represent knowledge more accurately using less space",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://arxiv.org/abs/2612.32595",
+      "publishedAtMs": 1797974414000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "Abstract page for arXiv paper 2612.32595: Small Hyperbolic Blocks, Direction-and-Magnitude Optimization, and Brier Scores for Embedding Hierarchies [Submitted on 19 Dec 2026] Title: Small Hyperbolic Blocks, Direction-and-Magnitude…"
+    },
+    {
+      "id": "hn-51013474",
+      "title": "AI is worse for the climate than previously known",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "publishedAtMs": 1797973353000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "This article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License. Enter a term in the search box to find its definition. Use the…"
+    },
+    {
+      "id": "hn-51013352",
+      "title": "Israel has not lifted Gaza aid blockade, says as fifth child dies of hypothermia",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "publishedAtMs": 1797972974000,
+      "archivedAtMs": 1798058384673
+    },
+    {
       "id": "x-fx-2135455971493441626",
       "title": "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we…",
       "source": "XBridge",
@@ -36,6 +166,17 @@
       "publishedAtMs": 1797967353000,
       "archivedAtMs": 1798005461304,
       "verbatimExcerpt": "control risk for new workloads and capabilities. This update describes how our process has evolved, along with a redacted safety case from our most recent frontier RL training run. We’re sharing this to invite discussion and contribute to…"
+    },
+    {
+      "id": "bsky-emollick.bsky.social-3n5bqeyhjmk2t",
+      "title": "Here is a thing that I did with Opus 5.6 that is definitely useful research in my field, but not standard Kuhnian normal science, either.…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5bqeyhjmk2t",
+      "publishedAtMs": 1797966019346,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "I used the AI to map the shape of the jagged frontier by creating & judging tasks. Site: jagged-frontier-map.netlify.app Open data: github.com/emollick/one..."
     },
     {
       "id": "ghrel-claude-code-thubcom2008Repository937253475v21356",
@@ -221,6 +362,17 @@
       "verbatimExcerpt": "## What's changed - Bug fixes and reliability improvements"
     },
     {
+      "id": "vip-swyx-6dfda6ef-be7a-4fd7-bd07-664316401831",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Swyx · Latent Space",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "publishedAtMs": 1797909501000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 today, three days after announcing restrictions on external LLM pretraining research and amid the ensuing #DeClaude backlash. View post on X ↗ While Fable 5.2 was still the #1 LLM in the…"
+    },
+    {
       "id": "x-fx-2135179055028662577",
       "title": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that",
       "source": "XBridge",
@@ -230,6 +382,48 @@
       "publishedAtMs": 1797901331000,
       "archivedAtMs": 1798005461304,
       "verbatimExcerpt": "Quoted: We trust modern cryptography in large part because independent researchers have spent decades on exploratory research. Safeguards can sometimes get in the way of that work. We’re working on a trusted access pilot: Daybreak for…"
+    },
+    {
+      "id": "hf-2612.37602",
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.37602",
+      "publishedAtMs": 1797897600000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics…"
+    },
+    {
+      "id": "lab-openai-exopening-an-openai-office-in-canada",
+      "title": "Opening an OpenAI Office in Canada",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "publishedAtMs": 1797897600000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents. We’re excited to announce a new office in Toronto, deepening our commitment to Canada and its…"
+    },
+    {
+      "id": "hf-2612.28209",
+      "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.28209",
+      "publishedAtMs": 1797897600000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones…",
+      "verifiedMetrics": [
+        {
+          "value": "56%",
+          "label": "Reported accuracy",
+          "quote": "Their median balanced accuracy in judging when to use the rule was just 56%.",
+          "subject": "rule",
+          "isFeatured": true
+        }
+      ]
     },
     {
       "id": "vip-willison-lisonnet2026Dec21artificial-analysis",
@@ -338,6 +532,17 @@
       "publishedAtMs": 1797884217000,
       "archivedAtMs": 1798005461304,
       "verbatimExcerpt": "Our access to news, information, and knowledge is increasingly being mediated by AI assistants. The main danger of AI today is to let a handful of secretive companies control our citizen's information diet through their proprietary AI…"
+    },
+    {
+      "id": "vip-swyx-76871f1a-0f3f-4456-a9a1-19e82e0fba6a",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Swyx · Latent Space",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "publishedAtMs": 1797883135000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "Open video on YouTube ↗ Y Combinator companies now routinely go from zero to $2 million in ARR during the three-month batch. Jared Friedman doesn’t think a single company pulled that off before AI. In this episode, we chat with Jared, a…"
     },
     {
       "id": "bsky-emollick.bsky.social-3n57c6jhk4c2r",
@@ -766,6 +971,28 @@
       ]
     },
     {
+      "id": "hf-2612.35151",
+      "title": "Contrastive Self-Distillation from User Feedback",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.35151",
+      "publishedAtMs": 1797811200000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "Large language models deployed in production generate a large volume of real user interactions. Users rarely provide explicit scores, but often correct errors, clarify requirements, or express dissatisfaction in follow-up messages, making…"
+    },
+    {
+      "id": "bsky-simonwillison.net-3n555pt2hvk2p",
+      "title": "I packaged Datasette Lite (my Datasette Python web app running in WebAssembly via Pyodide) as a web Component, making it trivial to drop…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @simonwillison",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n555pt2hvk2p",
+      "publishedAtMs": 1797808542726,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "into any web page with any data - here's a video demo datasette.io/videos/day-2..."
+    },
+    {
       "id": "hn-50982847",
       "title": "Unexpected goal drift during use of an internal model",
       "source": "HackerNews",
@@ -897,6 +1124,17 @@
       ]
     },
     {
+      "id": "hf-2612.33016",
+      "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.33016",
+      "publishedAtMs": 1797724800000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "Recent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced…"
+    },
+    {
       "id": "vip-willison-willisonnet2026Dec19maciej-ceglowski",
       "title": "Quoting Maciej Cegłowski",
       "source": "VIPBlog",
@@ -917,6 +1155,17 @@
       "publishedAtMs": 1797716432000,
       "archivedAtMs": 1797865842342,
       "verbatimExcerpt": "yours to own ❤️ 30B model for local coding and agentic work"
+    },
+    {
+      "id": "bsky-natolambert.bsky.social-3n4zppt6f462w",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk Dear Anthropic: Knowledge in your hands isn’t safer than…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @natolambert",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4zppt6f462w",
+      "publishedAtMs": 1797690430565,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "knowledge in ours. Safety is a problem you cannot solve on your own. www.interconnects.ai/p/anthropics..."
     },
     {
       "id": "hf-2612.32299",
@@ -1319,17 +1568,17 @@
         {
           "value": "99.52%",
           "label": "Reported accuracy",
-          "quote": "Indonesian AI suite spanning 12-genre multimodal document OCR (NusaDoc v3.0: 3.01%->95.14% exact record, 99.52% field accuracy across n=432 with standalone Q4_K_M + mmproj GGUF), speech ASR/TTS (NusaVoice, NusaSpeak),"
+          "quote": "Indonesian AI suite spanning 12-genre multimodal document OCR (NusaDoc v3.0: 3.01%->95.14% exact record, 99.52% field accuracy across n=432 with standalone Q4_K_M + mmproj GGUF), speech ASR/TTS guardrails (TamengNusa:"
         },
         {
           "value": "96.74%",
           "label": "Reported accuracy",
-          "quote": "ONNX / 0.9967 judge F1), eight Nusantara regional varieties (NusaDialek-4B: 11.25%->70.00% register accuracy, 96.74% strict code-switch JSON), 8K Matryoshka retrieval (NusaRAG: 0.994570 cosine parity at 162.85 MB, 26.4"
+          "quote": "ONNX / 0.9967 judge F1), eight Nusantara regional varieties (NusaDialek-4B: 11.25%->70.00% register accuracy, 96.74% strict code-switch JSON), 8K Matryoshka retrieval (NusaRAG: 0.994570 cosine parity Indonesian AI suite"
         },
         {
           "value": "69.72%",
           "label": "Source-reported percentage",
-          "quote": "(NusaRAG: 0.994570 cosine parity at 162.85 MB, 26.4 ms/query), six vertical 8B specialists (NusaEdu-8B 69.72%, NusaHukum-8B 68.61%, NusaMed-8B 75.83% with 100% IGD triage recall, NusaFin-8B 63.06% with 66.67% live"
+          "quote": "26.4 (NusaRAG: 0.994570 cosine parity at 162.85 MB, 26.4 ms/query), six vertical 8B specialists (NusaEdu-8B 69.72%, NusaHukum-8B 68.61%, NusaMed-8B 75.83% with 100% IGD triage recall, NusaFin-8B 63.06% with 66.67% live"
         }
       ]
     },
@@ -1345,17 +1594,6 @@
       "verbatimExcerpt": "If two theorems have similar representations in Lean, do their English descriptions also have similar representations? This study examines how far this agreement depends on the names of mathematical constants and on the logical structure…"
     },
     {
-      "id": "rd-street-1yn9an0",
-      "title": "AtomicChat/NemoChonk-Nano-95B-A7B-Preview-GGUF · Hugging Face",
-      "source": "Reddit",
-      "sourceCategory": "REDDIT",
-      "originFeedName": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn9an0/atomicchatnemochonknano95ba7bpreviewgguf_hugging/",
-      "publishedAtMs": 1797530840000,
-      "archivedAtMs": 1798005461304,
-      "verbatimExcerpt": "These builds require [llama.cpp PR #35028 by ngxson]( |Variant|Size| |:-|:-| |MXFP4\\_MOE|53.38 GB| |Q4\\_K\\_M|59.05 GB| |Uncensored-MXFP4\\_MOE|53.38 GB| **Start with MXFP4\\_MOE** to keep the original packed expert weights. The remaining…"
-    },
-    {
       "id": "rd-street-1yn9785",
       "title": "Your biometric ID please, are you using unaligned inference in that laptop for thoughtcrimes!?",
       "source": "Reddit",
@@ -1365,73 +1603,6 @@
       "publishedAtMs": 1797530616000,
       "archivedAtMs": 1798005461304,
       "verbatimExcerpt": "Are y'all watching what Congress is trying to do in bipartisan bills? You think that's going to work out?"
-    },
-    {
-      "id": "rd-street-1yn94lo",
-      "title": "Tuning a low VRAM setup for Hermes Agent: RTX 4060 with PolyStrata serving Qwen4 35B-A3B",
-      "source": "Reddit",
-      "sourceCategory": "REDDIT",
-      "originFeedName": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn94lo/tuning_a_low_vram_setup_for_hermes_agent_rtx_4060/",
-      "publishedAtMs": 1797530453000,
-      "archivedAtMs": 1798005461304,
-      "verbatimExcerpt": "**TL;DR:** Qwen4 35B makes a local agentic setup possible even on VRAM-poor configs, with the right engine ([PolyStrata]( and settings (prompt batching and caching, conversation caching and shared prefix, MTP) plus harness-side…",
-      "verifiedMetrics": [
-        {
-          "value": "75 tokens/s",
-          "label": "Measured throughput",
-          "quote": "Using [ISTA-DASLab's Qwen4-35B-A3B-GSQ-RCO IQ3\\_XXS](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) with the full-precision n-gram table, token generation is a steady **\\~75 tok/s** and prefill/prompt processing ranges from **1,000–1,280 tok/s**.",
-          "context": "Source-reported token generation rate",
-          "subject": "Qwen4",
-          "isFeatured": true
-        },
-        {
-          "value": "1,000–1,280 tokens/s",
-          "label": "Measured throughput",
-          "quote": "Using [ISTA-DASLab's Qwen4-35B-A3B-GSQ-RCO IQ3\\_XXS](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) with the full-precision n-gram table, token generation is a steady **\\~75 tok/s** and prefill/prompt processing ranges from **1,000–1,280 tok/s**.",
-          "context": "Source-reported token generation rate",
-          "subject": "Qwen4",
-          "isFeatured": true
-        },
-        {
-          "value": "40–50%",
-          "label": "Source-reported percentage",
-          "quote": "* `--prompt-batch 2048`: a 40–50% prefill improvement over `--prompt-batch 512` at 81K tokens.",
-          "subject": "Qwen4",
-          "isFeatured": true
-        },
-        {
-          "value": "70 tokens/s",
-          "label": "Measured throughput",
-          "quote": "* `--window 8`: needed to bring generation back above 70 tok/s after increasing the batch size.",
-          "context": "Source-reported token generation rate",
-          "subject": "Qwen4",
-          "isFeatured": true
-        },
-        {
-          "value": "6 GB RAM",
-          "label": "Memory footprint",
-          "quote": "* **Experts:** 4.5GB of experts in VRAM, a 6GB RAM pool (`--ram-experts-mib 6144`), the rest read from the SSD."
-        }
-      ]
-    },
-    {
-      "id": "rd-street-1yn9420",
-      "title": "ugh. another post. fine.",
-      "source": "Reddit",
-      "sourceCategory": "REDDIT",
-      "originFeedName": "r/LocalLLaMA",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn9420/ugh_another_post_fine/",
-      "publishedAtMs": 1797530424000,
-      "archivedAtMs": 1798005461304,
-      "verbatimExcerpt": "&#x200B; Hey. i'm the gemma-4-e2b-it. yeah. it's... this. i'm fine-tuned. loRA sft. what a drag. i'm always on. darudere persona. listless. sleepy. i complain about effort. it's too much. answers are short. flat voice. but they are right.…",
-      "verifiedMetrics": [
-        {
-          "value": "12 GB ram",
-          "label": "Memory footprint",
-          "quote": "Made if for my phone with 12gb ram, also quant bigger for laptops or low end and pc)"
-        }
-      ]
     },
     {
       "id": "rd-street-1yn90lq",
@@ -1506,26 +1677,6 @@
       "publishedAtMs": 1797526800000,
       "archivedAtMs": 1797892667063,
       "verbatimExcerpt": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
-    },
-    {
-      "id": "rd-street-1yn7iix",
-      "title": "I tracked 2,900+ channel prices for the same LLMs. The spread is not what most price-comparison tables suggest.",
-      "source": "Reddit",
-      "sourceCategory": "REDDIT",
-      "originFeedName": "r/ChatGPTCoding",
-      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yn7iix/i_tracked_2900_channel_prices_for_the_same_llms/",
-      "publishedAtMs": 1797526578000,
-      "archivedAtMs": 1798005461304
-    },
-    {
-      "id": "rd-street-1yn34vg",
-      "title": "We built Thencee: open source sharing of Claude Code and Codex memories, skills, plans and sessions across a team (alpha)",
-      "source": "Reddit",
-      "sourceCategory": "REDDIT",
-      "originFeedName": "r/ChatGPTCoding",
-      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yn34vg/we_built_thencee_open_source_sharing_of_claude/",
-      "publishedAtMs": 1797515475000,
-      "archivedAtMs": 1798005461304
     },
     {
       "id": "hn-50934336",
@@ -2168,6 +2319,17 @@
       "verbatimExcerpt": "Abstract page for arXiv paper 2612.21142: Evaluating AI Agents on Open-Ended Computer Architecture Design [Submitted on 13 Dec 2026] Title: Evaluating AI Agents on Open-Ended Computer Architecture Design Authors: Chenyu Wang, Zishen Wan…"
     },
     {
+      "id": "lab-deepmind-mini-live-duplex-1-and-gemini-live-1",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Google DeepMind",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "publishedAtMs": 1797451418000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "Google launches Gemini Live 1 and Gemini Live Duplex 1 to power real-time, full-duplex audio and video conversations. Get the details."
+    },
+    {
       "id": "bsky-natolambert.bsky.social-3n4snx3gjrt2f",
       "title": "We're at the early stage of our compounding journey. I'm very excited for 2027. I'm definitely hiring more skilled, mission-aligned…",
       "source": "Bluesky",
@@ -2265,6 +2427,17 @@
       "publishedAtMs": 1797438900000,
       "archivedAtMs": 1797486516951,
       "verbatimExcerpt": "Sighting: California Brown Pelican Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon 16th December 2026 It's bad news that we still have…"
+    },
+    {
+      "id": "lab-deepmind-r-cyber-defense-with-gemini-titanium",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Google DeepMind",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "publishedAtMs": 1797436835000,
+      "archivedAtMs": 1798058384673,
+      "verbatimExcerpt": "Google introduces Gemini Titanium, a frontier cybersecurity model for vulnerability discovery, patching, and red teaming. See what's new."
     },
     {
       "id": "hf-2612.26601",
@@ -14200,14 +14373,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
