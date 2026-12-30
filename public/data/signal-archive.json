@@ -1,9 +1,183 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-30T06:17:45.356Z",
-  "updatedAtMs": 1798611465356,
-  "count": 1219,
+  "updatedAtIso": "2026-12-30T16:59:06.920Z",
+  "updatedAtMs": 1798649946920,
+  "count": 1229,
   "entries": [
+    {
+      "id": "vip-willison-26Dec29advent-calendar-retrospective",
+      "title": "Datasette video advent calendar retrospective",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "publishedAtMs": 1798575875000,
+      "archivedAtMs": 1798649946920,
+      "verbatimExcerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Langfuse — Langfuse is the open source platform for agent tracing and evals – set up OTel-native tracing, evaluate and understand your AI agents. Self-host or try Langfuse Cloud Datasette…"
+    },
+    {
+      "id": "x-fx-2137989116163707147",
+      "title": "What does it take to make a virtual world sound real?",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @OpenAIDevs",
+      "url": "https://x.com/OpenAIDevs/status/2137989116163707147",
+      "publishedAtMs": 1798571301000,
+      "archivedAtMs": 1798649946920,
+      "verbatimExcerpt": "We used sound generation and GPT-6.3 Astra in Codex to build soundscapes for a gravity-defying swimming pool, a recreation of the International Space Station, and a wingsuit game in the Alps. Media"
+    },
+    {
+      "id": "x-fx-2137925136351101134",
+      "title": "Mes réponses sont rarement destinées aux auteurs.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @ylecun",
+      "url": "https://x.com/ylecun/status/2137925136351101134",
+      "publishedAtMs": 1798556047000,
+      "archivedAtMs": 1798649946920,
+      "verbatimExcerpt": "J'utilise leurs tweets pour tenter de corriger des malentendus répandus dans le public. En quelques sorte, j'utilise leur volonté d'exposer publiquement leur ignorance pour les transformer en idiots utiles, surtout si ils sont agressifs…"
+    },
+    {
+      "id": "vip-swyx-466a7d84-52c2-4272-bff5-069fb623ffea",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Swyx · Latent Space",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "publishedAtMs": 1798525640000,
+      "archivedAtMs": 1798649946920,
+      "verbatimExcerpt": "This is a weird headline to write with $ANT closing at $154 ($2.06T mkt cap, +50% from the Nov IPO ) and with Opus/Sonnet 5.6 being generally the undisputed SOTA LLMs (though Astra and Neon are still notably “good enough” frontier…"
+    },
+    {
+      "id": "hf-2612.47147",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.47147",
+      "publishedAtMs": 1798502400000,
+      "archivedAtMs": 1798649946920,
+      "verbatimExcerpt": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort…"
+    },
+    {
+      "id": "hf-2612.45943",
+      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.45943",
+      "publishedAtMs": 1798502400000,
+      "archivedAtMs": 1798649946920,
+      "verbatimExcerpt": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory…"
+    },
+    {
+      "id": "hf-2612.46308",
+      "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.46308",
+      "publishedAtMs": 1798502400000,
+      "archivedAtMs": 1798649946920,
+      "verbatimExcerpt": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces…",
+      "verifiedMetrics": [
+        {
+          "value": "rose from 13.3% to 46.3%",
+          "label": "Source-reported percentage",
+          "quote": "Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn.",
+          "context": "Before-and-after transition",
+          "subject": "Robota-PD-Fast"
+        },
+        {
+          "value": "from 17.7% to 29.3%",
+          "label": "Source-reported percentage",
+          "quote": "Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn.",
+          "context": "Before-and-after transition",
+          "subject": "Robota-PD-Fast"
+        }
+      ]
+    },
+    {
+      "id": "x-fx-2137619269257191865",
+      "title": "Previews support iPhone and iPad app development.",
+      "source": "XBridge",
+      "sourceCategory": "X_BRIDGE",
+      "originFeedName": "X · @OpenAIDevs",
+      "url": "https://x.com/OpenAIDevs/status/2137619269257191865",
+      "publishedAtMs": 1798483123000,
+      "archivedAtMs": 1798649946920,
+      "verbatimExcerpt": "On ChatGPT Plus, Pro, or Business plans, select a cloud environment in Codex and start building:"
+    },
+    {
+      "id": "hf-2612.44245",
+      "title": "When Agents Can Rewrite Model Weights",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.44245",
+      "publishedAtMs": 1798416000000,
+      "archivedAtMs": 1798649946920,
+      "verbatimExcerpt": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on…",
+      "verifiedMetrics": [
+        {
+          "value": "78.2%",
+          "label": "Source-reported percentage",
+          "quote": "GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script.",
+          "context": "vs. 23.5% for a fixed script",
+          "subject": "GPT-6.3"
+        },
+        {
+          "value": "23.5%",
+          "label": "Source-reported percentage",
+          "quote": "GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script.",
+          "context": "vs. 23.5% for a fixed script",
+          "subject": "GPT-6.3",
+          "isFeatured": false
+        }
+      ]
+    },
+    {
+      "id": "hf-2612.44936",
+      "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.44936",
+      "publishedAtMs": 1798416000000,
+      "archivedAtMs": 1798649946920,
+      "verbatimExcerpt": "Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-search framework that uses additional…",
+      "verifiedMetrics": [
+        {
+          "value": "64.9%",
+          "label": "Reported accuracy",
+          "quote": "SWE-Xplorer achieves this higher accuracy with 64.9% lower reported API cost and 32.2% lower average runtime than SWE-Search.",
+          "subject": "SWE-Xplorer",
+          "isFeatured": true
+        },
+        {
+          "value": "32.2%",
+          "label": "Reported accuracy",
+          "quote": "SWE-Xplorer achieves this higher accuracy with 64.9% lower reported API cost and 32.2% lower average runtime than SWE-Search.",
+          "subject": "SWE-Xplorer",
+          "isFeatured": true
+        },
+        {
+          "value": "improved from 54.2% to 54.8%",
+          "label": "Source-reported percentage",
+          "quote": "On SWE-bench Verified (gpt-5-mini), increasing from three to five iterations improves SWE-Xplorer from 54.6% to 61.4%, while the prior tree-search framework SWE-Search improves from 54.2% to 54.8%.",
+          "context": "Before-and-after transition",
+          "subject": "SWE-Search",
+          "isFeatured": false
+        },
+        {
+          "value": "improved from 54.6% to 61.4%",
+          "label": "Source-reported percentage",
+          "quote": "On SWE-bench Verified (gpt-5-mini), increasing from three to five iterations improves SWE-Xplorer from 54.6% to 61.4%, while the prior tree-search framework SWE-Search improves from 54.2% to 54.8%.",
+          "context": "Before-and-after transition",
+          "subject": "gpt-5"
+        }
+      ]
+    },
     {
       "id": "hn-51050975",
       "title": "AI Is an Anti-Tool",
@@ -15456,14 +15630,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
