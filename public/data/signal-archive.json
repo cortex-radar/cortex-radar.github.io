@@ -1,9 +1,117 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-30T16:59:06.920Z",
-  "updatedAtMs": 1798649946920,
-  "count": 1229,
+  "updatedAtIso": "2026-12-30T23:36:56.901Z",
+  "updatedAtMs": 1798673816901,
+  "count": 1244,
   "entries": [
+    {
+      "id": "hn-51120164",
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "publishedAtMs": 1798645371000,
+      "archivedAtMs": 1798673816901
+    },
+    {
+      "id": "hn-51117896",
+      "title": "Claude is refusing to do a ton of math now",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "publishedAtMs": 1798632602000,
+      "archivedAtMs": 1798673816901,
+      "verbatimExcerpt": "Mathematicians say Anthropic’s new AI safeguards are rendering Opus 5.6 and Sonnet 5.6 useless for some research. On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it…"
+    },
+    {
+      "id": "hn-51116077",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+      "publishedAtMs": 1798618958000,
+      "archivedAtMs": 1798673816901,
+      "verbatimExcerpt": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems. Image source, Getty Images By Osmond Chia Business reporter Published 30 December 2026, 01:21 GMT Google said on Tuesday, external…"
+    },
+    {
+      "id": "hn-51114987",
+      "title": "Anthropic refused $100k refund to AI researcher",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://twitter.com/VictorTaelin/status/2138069426578805175",
+      "publishedAtMs": 1798610045000,
+      "archivedAtMs": 1798673816901,
+      "verbatimExcerpt": "JavaScript is not available. We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center. Terms…"
+    },
+    {
+      "id": "hn-51113632",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "publishedAtMs": 1798598826000,
+      "archivedAtMs": 1798673816901,
+      "verbatimExcerpt": "The biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 14.3 million down to 4.9 million. Who fell furthest, who held on, and the one that grew. 14.3 million monthly listeners in June. 4.9…"
+    },
+    {
+      "id": "hn-51112390",
+      "title": "Meta's AI chief called humans 'stupid'",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "publishedAtMs": 1798589749000,
+      "archivedAtMs": 1798673816901,
+      "verbatimExcerpt": "The New York Times reports on a leaked recording of Meta AI chief Alexandr Wang saying AI would take over human jobs and reshape society. Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of…"
+    },
+    {
+      "id": "vip-swyx-01a2c1c0-c9e7-7c18-9c91-2cc637efba91",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Swyx · Latent Space",
+      "url": "https://latent.space/p/dailygram/",
+      "publishedAtMs": 1798581426000,
+      "archivedAtMs": 1798673816901,
+      "verbatimExcerpt": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at…"
+    },
+    {
+      "id": "hn-51109643",
+      "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51109643",
+      "publishedAtMs": 1798576852000,
+      "archivedAtMs": 1798673816901,
+      "verbatimExcerpt": "Top 10 trending stories on Hacker News in 24 hours are about AI, and 6 out of 10 are Anthropic and Claude. Conversation is not about AI innovation, but about privacy, surveillanc and censorship. * Time to DeClaude * Unauthorized…"
+    },
+    {
+      "id": "hn-51109563",
+      "title": "Opus 5.6 refuses to write Umber Finch",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829",
+      "publishedAtMs": 1798576494000,
+      "archivedAtMs": 1798673816901,
+      "verbatimExcerpt": "Shared via Claude, an AI assistant from Anthropic"
+    },
+    {
+      "id": "hn-51109415",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai",
+      "publishedAtMs": 1798575942000,
+      "archivedAtMs": 1798673816901
+    },
     {
       "id": "vip-willison-26Dec29advent-calendar-retrospective",
       "title": "Datasette video advent calendar retrospective",
@@ -14,6 +122,17 @@
       "publishedAtMs": 1798575875000,
       "archivedAtMs": 1798649946920,
       "verbatimExcerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Langfuse — Langfuse is the open source platform for agent tracing and evals – set up OTel-native tracing, evaluate and understand your AI agents. Self-host or try Langfuse Cloud Datasette…"
+    },
+    {
+      "id": "hn-51109385",
+      "title": "The Real AI Misalignment Problem Is Capitalism",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://jacobin.com/2026/11/ai-anthropic-openai-alignment-capitalism-exploitation",
+      "publishedAtMs": 1798575842000,
+      "archivedAtMs": 1798673816901,
+      "verbatimExcerpt": "Figures at top AI firms says that their frontier models are running out of control. It points to a problem Big Tech finds harder to admit: the rise of a predatory computational power driven solely by profit-seeking. Subscribe for just $20…"
     },
     {
       "id": "x-fx-2137989116163707147",
@@ -98,6 +217,17 @@
       ]
     },
     {
+      "id": "hf-2612.46632",
+      "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.46632",
+      "publishedAtMs": 1798502400000,
+      "archivedAtMs": 1798673816901,
+      "verbatimExcerpt": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite…"
+    },
+    {
       "id": "x-fx-2137619269257191865",
       "title": "Previews support iPhone and iPad app development.",
       "source": "XBridge",
@@ -177,6 +307,17 @@
           "subject": "gpt-5"
         }
       ]
+    },
+    {
+      "id": "bsky-mitsuhiko.at-3n5ni3zlyoc2a",
+      "title": "Looking back I was wrong about model capabilities this year. I thought we have seen all but we didn't. We're on a ride that will make us…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @simonwillison",
+      "url": "https://bsky.app/profile/mitsuhiko.at/post/3n5ni3zlyoc2a",
+      "publishedAtMs": 1798369445477,
+      "archivedAtMs": 1798673816901,
+      "verbatimExcerpt": "question everything. To my friends who opted out of AI: I would like you to come along. We need you. lucumr.pocoo.org/2026/12/27/e..."
     },
     {
       "id": "hn-51050975",
@@ -315,6 +456,17 @@
       "publishedAtMs": 1798172955000,
       "updatedAtMs": 1798173532000,
       "archivedAtMs": 1798611465356
+    },
+    {
+      "id": "hf-2612.42257",
+      "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.42257",
+      "publishedAtMs": 1798156800000,
+      "archivedAtMs": 1798673816901,
+      "verbatimExcerpt": "Feed-forward 3D reconstruction models estimate camera motion and scene geometry from RGB video, but typically lack persistent representations of individual objects. We present SLALOM, a streaming RGB-only system for joint camera…"
     },
     {
       "id": "bsky-simonwillison.net-3n5h7c2kvxk2u",
@@ -496,6 +648,17 @@
       "publishedAtMs": 1798070400000,
       "archivedAtMs": 1798611465356,
       "verbatimExcerpt": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In…"
+    },
+    {
+      "id": "hf-2612.41409",
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.41409",
+      "publishedAtMs": 1798070400000,
+      "archivedAtMs": 1798673816901,
+      "verbatimExcerpt": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to…"
     },
     {
       "id": "ghrel-codex-pository965415649rust-v01810-alpha12",
@@ -15630,14 +15793,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
