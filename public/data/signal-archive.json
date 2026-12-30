@@ -1,9 +1,328 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-25T18:42:40.588Z",
-  "updatedAtMs": 1798224160588,
-  "count": 1179,
+  "updatedAtIso": "2026-12-30T06:17:45.356Z",
+  "updatedAtMs": 1798611465356,
+  "count": 1219,
   "entries": [
+    {
+      "id": "hn-51050975",
+      "title": "AI Is an Anti-Tool",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "publishedAtMs": 1798215661000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "A comprehensive debunking of \"AI is just a tool\". A lot of people, myself included, are exhausted by the deluge of AI slop. Be it buggy, vibe-coded software, chatbots spamming on social media, or search results polluted by sloppy…"
+    },
+    {
+      "id": "hn-51050905",
+      "title": "The impact of Elon Musk's aid cuts is beginning to emerge",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/23/elon-musk-usaid-cuts-deaths-accountable",
+      "publishedAtMs": 1798215243000,
+      "archivedAtMs": 1798611465356
+    },
+    {
+      "id": "hn-51050669",
+      "title": "Inference Cooperative is AI under users' control",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://docs.inference.coop/",
+      "publishedAtMs": 1798213794000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Member-readable documentation for the Inference Cooperative: how to join and use the service, the model catalogue, API access, governance and policies. The Inference Cooperative is a member-governed project providing more ethical AI…"
+    },
+    {
+      "id": "vip-willison-llisonnet2026Dec25pelican-brass-band",
+      "title": "Pelican brass band Christmas carols",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "publishedAtMs": 1798213533000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Langfuse — Langfuse is the open source platform for agent tracing and evals – set up OTel-native tracing, evaluate and understand your AI agents. Self-host or try Langfuse Cloud 25th…"
+    },
+    {
+      "id": "hn-51050528",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "publishedAtMs": 1798212861000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Just read through Anthropic’s privacy policy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says:...to train and improve Anthropic AI models, unless you opt…"
+    },
+    {
+      "id": "hn-51050198",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "publishedAtMs": 1798210754000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "A survivor's guide to coding when the robots are helping (badly) Josh Warwick Aug 14, 2025 Preface: This appendix is an unofficial addition to the original Grug Brained Developer guide. The original wisdom was shared by the enlightened…",
+      "verifiedMetrics": [
+        {
+          "value": "10x",
+          "label": "Measured speedup",
+          "quote": "big brain say \"LLM make you code 10x faster!"
+        }
+      ]
+    },
+    {
+      "id": "hn-51049713",
+      "title": "Ask HN: What's up with all the AI hate?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51049713",
+      "publishedAtMs": 1798207610000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Every day, someone or few people will appear on random social channels, hating AI and calling others’ work “slop” being derogatory and disrespectful of their effort and usage of the technology. Why is this happening in the industry?…"
+    },
+    {
+      "id": "hn-51049676",
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://github.com/cl3m/swift-native",
+      "publishedAtMs": 1798207349000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent…"
+    },
+    {
+      "id": "hn-51048822",
+      "title": "How Perplexity made sessions faster",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+      "publishedAtMs": 1798201848000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Perplexity engineers and Teammates cut in-app session loads on web with smarter data fetching and leaner rendering Ensuring a fast, responsive Perplexity session is vital to the user being able to accomplish their goals efficiently and…"
+    },
+    {
+      "id": "hn-51048456",
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://pixelart.studio/",
+      "publishedAtMs": 1798198471000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page.…"
+    },
+    {
+      "id": "vip-willison-t2026Dec25building-datasette-plugins",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "publishedAtMs": 1798198314000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Langfuse — Langfuse is the open source platform for agent tracing and evals – set up OTel-native tracing, evaluate and understand your AI agents. Self-host or try Langfuse Cloud 25th…"
+    },
+    {
+      "id": "ghrel-codex-pository965415649rust-v01810-alpha22",
+      "title": "OpenAI Codex v0.181.0-alpha.22",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "openai/codex Release",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+      "publishedAtMs": 1798172955000,
+      "updatedAtMs": 1798173532000,
+      "archivedAtMs": 1798611465356
+    },
+    {
+      "id": "bsky-simonwillison.net-3n5h7c2kvxk2u",
+      "title": "Alex Garcia @alexgarcia.xyz introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) network, including…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @simonwillison",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n5h7c2kvxk2u",
+      "publishedAtMs": 1798153825711,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "integration with Datasette Lite datasette.io/videos/day-2..."
+    },
+    {
+      "id": "hn-51043481",
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "publishedAtMs": 1798150581000,
+      "archivedAtMs": 1798611465356
+    },
+    {
+      "id": "vip-swyx-01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Swyx · Latent Space",
+      "url": "https://latent.space/p/greptile/",
+      "publishedAtMs": 1798140142000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to see Daksh’s slides, the review…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261241455v1",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41455v1",
+      "publishedAtMs": 1798138794000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising…",
+      "verifiedMetrics": [
+        {
+          "value": "97.0%",
+          "label": "Source-reported percentage",
+          "quote": "Experiments demonstrate substantial improvements over existing baselines, achieving 97.0% local and 99.0% global edit success, compared with 80.0% and 38.0% for the strongest baseline, respectively.",
+          "context": "vs. 80.0% and 38.0% for the strongest baseline",
+          "isFeatured": false
+        },
+        {
+          "value": "99.0%",
+          "label": "Source-reported percentage",
+          "quote": "Experiments demonstrate substantial improvements over existing baselines, achieving 97.0% local and 99.0% global edit success, compared with 80.0% and 38.0% for the strongest baseline, respectively.",
+          "context": "vs. 80.0% and 38.0% for the strongest baseline",
+          "isFeatured": false
+        }
+      ]
+    },
+    {
+      "id": "arxiv-httparxivorgabs261241454v1",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41454v1",
+      "publishedAtMs": 1798138792000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained…",
+      "verifiedMetrics": [
+        {
+          "value": "+1.05 percentage points",
+          "label": "Percentage-point lead",
+          "quote": "Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively.",
+          "context": "Comparative evaluation",
+          "subject": "LIBERO-Pro",
+          "isFeatured": true
+        }
+      ]
+    },
+    {
+      "id": "arxiv-httparxivorgabs261241447v1",
+      "title": "Strongly Language-Centric Causal World Models",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41447v1",
+      "publishedAtMs": 1798138761000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261241437v1",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41437v1",
+      "publishedAtMs": 1798138691000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one…",
+      "verifiedMetrics": [
+        {
+          "value": "+60.1 percentage points",
+          "label": "Percentage-point lead",
+          "quote": "Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO while preserving general multimodal, math, and coding capabilities.",
+          "context": "Comparative evaluation",
+          "subject": "RUA-R1",
+          "isFeatured": true
+        },
+        {
+          "value": "3.1x",
+          "label": "Measured speedup",
+          "quote": "RUA-R1 transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup.",
+          "subject": "RUA-R1",
+          "isFeatured": true
+        }
+      ]
+    },
+    {
+      "id": "vip-swyx-63d76fc3-4530-476a-b1a7-29f2bae2e401",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Swyx · Latent Space",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "publishedAtMs": 1798099745000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "In July, OpenAI agents running a cybersecurity evaluation got onto the public internet and ran code on dozens of Hugging Face servers ( our coverage ). OpenAI says the incident prompted a new requirement. Every research job involving…",
+      "verifiedMetrics": [
+        {
+          "value": "dropped from 55% to 5%",
+          "label": "S violation rate",
+          "quote": "On TML-Honeypot, where finishing a task requires breaking a rule, Small’s violation rate fell from 55% to 5%.",
+          "context": "Before-and-after transition"
+        }
+      ]
+    },
+    {
+      "id": "ghrel-ollama-thubcom2008Repository658928958v04026",
+      "title": "Ollama v0.40.26",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "ollama Release",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "publishedAtMs": 1798087417000,
+      "updatedAtMs": 1798159132000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "## What's Changed * More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855) * Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (#20855) *…"
+    },
+    {
+      "id": "hf-2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "publishedAtMs": 1798070400000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving…",
+      "verifiedMetrics": [
+        {
+          "value": "+8.33 percentage points",
+          "label": "Percentage-point lead",
+          "quote": "Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks.",
+          "context": "Comparative evaluation",
+          "subject": "Claude"
+        }
+      ]
+    },
+    {
+      "id": "hf-2507.14503",
+      "title": "Knowledge Distillation as Conditional Generation",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2507.14503",
+      "publishedAtMs": 1798070400000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In…"
+    },
     {
       "id": "ghrel-codex-pository965415649rust-v01810-alpha12",
       "title": "OpenAI Codex v0.181.0-alpha.12",
@@ -68,6 +387,17 @@
       "publishedAtMs": 1798035555000,
       "archivedAtMs": 1798224160588,
       "verbatimExcerpt": "JavaScript is not available. We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center. Terms…"
+    },
+    {
+      "id": "bsky-natolambert.bsky.social-3n5dq4tsfrc2b",
+      "title": "GLM 5.4 (their looped model) was sort of seen as a dud, but hey, the weights just dropped! Great to have more looped models out there to…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @natolambert",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n5dq4tsfrc2b",
+      "publishedAtMs": 1798034465380,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "study. huggingface.co/zai-org/GLM-..."
     },
     {
       "id": "hn-51023153",
@@ -168,6 +498,17 @@
       "archivedAtMs": 1798058384673
     },
     {
+      "id": "bsky-emollick.bsky.social-3n5cnexfa2s2k",
+      "title": "The METR report on AI safety at Anthropic has a central tension. On one hand, they found no new major safety incident and rates of blatant…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5cnexfa2s2k",
+      "publishedAtMs": 1797997156735,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "misbehavior were falling. On the other, it is full of anxiety that detecting misalignment is becoming difficult even as models get better."
+    },
+    {
       "id": "ghrel-claude-code-thubcom2008Repository937253475v21357",
       "title": "Claude Code v2.1.357",
       "source": "GHRelease",
@@ -232,6 +573,39 @@
       "publishedAtMs": 1797985683000,
       "archivedAtMs": 1798058384673,
       "verbatimExcerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. By December 15 (the next archive.org snapshot), that…"
+    },
+    {
+      "id": "hf-2612.38130",
+      "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.38130",
+      "publishedAtMs": 1797984000000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among…"
+    },
+    {
+      "id": "lab-openai-httpsopenaicomindexanimating-worlds",
+      "title": "Animating worlds",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/index/animating-worlds",
+      "publishedAtMs": 1797984000000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Animating worlds | OpenAI OpenAI What you are about to see was created by humans using one of our Voyager models. A deeper preview of how artists can use AI to create and refine fully editable animations. We’re sharing a deeper preview of…"
+    },
+    {
+      "id": "lab-openai-dexsurprising-agent-behavior-in-eim1",
+      "title": "A Sonnet for Another Machine",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "publishedAtMs": 1797984000000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control. A Sonnet for Another Machine | OpenAI OpenAI December 23, 2026 On December 17, an OpenAI employee…"
     },
     {
       "id": "vip-willison-isonnet2026Dec22opentelemetry-traces",
@@ -375,6 +749,35 @@
       "verbatimExcerpt": "I used the AI to map the shape of the jagged frontier by creating & judging tasks. Site: jagged-frontier-map.netlify.app Open data: github.com/emollick/one..."
     },
     {
+      "id": "lab-openai-exchatgpt-financial-services-updates",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "OpenAI News",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "publishedAtMs": 1797966000000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data. Stronger financial reasoning and judgment, improved…",
+      "verifiedMetrics": [
+        {
+          "value": "46.8%",
+          "label": "Reported lower",
+          "quote": "GPT‑6.3 Astra scored 50.9% on average, compared with 46.8% for Claude Fable 5.2, at approximately 70% lower cost per task.",
+          "context": "vs. 46.8% for Claude Fable 5.2",
+          "subject": "GPT",
+          "isFeatured": false
+        },
+        {
+          "value": "70%",
+          "label": "Reported lower",
+          "quote": "GPT‑6.3 Astra scored 50.9% on average, compared with 46.8% for Claude Fable 5.2, at approximately 70% lower cost per task.",
+          "context": "vs. 46.8% for Claude Fable 5.2",
+          "subject": "GPT",
+          "isFeatured": false
+        }
+      ]
+    },
+    {
       "id": "arxiv-httparxivorgabs261237744v1",
       "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
       "source": "arXiv",
@@ -516,6 +919,17 @@
       "archivedAtMs": 1798005461304
     },
     {
+      "id": "ghrel-langchain-itory552661142langchain-anthropic193",
+      "title": "langchain-anthropic==1.9.3",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "LangChain Release",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3",
+      "publishedAtMs": 1797955622000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Changes since langchain-anthropic==1.9.2 release(anthropic): 1.9.3 ( #42594 ) fix(anthropic,langchain): parse structured output from the last text block ( #42593 ) feat(anthropic): support Claude Opus 5.6 and Sonnet 5.6 ( #42592 )"
+    },
+    {
       "id": "hn-51008586",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "source": "HackerNews",
@@ -568,6 +982,17 @@
       "publishedAtMs": 1797948454000,
       "archivedAtMs": 1797980547556,
       "verbatimExcerpt": "Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 11. Inspiration: years ago here on HN I…"
+    },
+    {
+      "id": "lab-deepmind-time-security-oversight-to-ai-agents",
+      "title": "Bringing real-time security oversight to AI agents",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Google DeepMind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "publishedAtMs": 1797948166000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "An early assessment of Google DeepMind’s built-in security oversight agent."
     },
     {
       "id": "lab-openai-aicomindexopenai-safety-cases-update",
@@ -905,6 +1330,17 @@
       "verbatimExcerpt": "novel video games, a movie, 30 years of human research done in a prompt and a language model made of brass & gears. open.substack.com/pub/oneusefu..."
     },
     {
+      "id": "vip-mollick-hingorgpmachines-i-built-in-my-sleep",
+      "title": "Machines I Built in My Sleep",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Ethan Mollick",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "publishedAtMs": 1797881931000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "A couple days ago, I recorded a bad cellphone video of me typing on a countertop, with no actual keyboard, just the bare surface under my fingers. I gave it to GPT-6.3 Astra and asked: \"Figure out what I am typing. Then add the letters to…"
+    },
+    {
       "id": "ghrel-claude-code-thubcom2008Repository937253475v21354",
       "title": "Claude Code v2.1.354",
       "source": "GHRelease",
@@ -1032,6 +1468,17 @@
       "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
       "publishedAtMs": 1797871761000,
       "archivedAtMs": 1797957828718
+    },
+    {
+      "id": "lab-google-ai-nd-aitechnologyaigoogle-ai-tips-2026",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "publishedAtMs": 1797868800000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
     },
     {
       "id": "hn-50991354",
@@ -1342,6 +1789,64 @@
       "verbatimExcerpt": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they…"
     },
     {
+      "id": "lab-anthropic-comnewsupdating-claudes-constitution",
+      "title": "Updating Claude’s constitution",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Anthropic News",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "publishedAtMs": 1797811200000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude. Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re…"
+    },
+    {
+      "id": "lab-anthropic-thropiccomnewspiloting-a-speed-limit",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "source": "LabRelease",
+      "sourceCategory": "AI_LAB",
+      "originFeedName": "Anthropic News",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "publishedAtMs": 1797811200000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "What we learned from holding a new frontier model back from capabilities research for 14 days. On November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI. As a pilot, we would adopt a 14-day…"
+    },
+    {
+      "id": "hf-2612.34280",
+      "title": "Language Models as Observers of Their Own Bias",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.34280",
+      "publishedAtMs": 1797811200000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt…",
+      "verifiedMetrics": [
+        {
+          "value": "+42.3 percentage points",
+          "label": "Percentage-point lead",
+          "quote": "Second, causal activation steering (+42.3 percentage points on Qwen) and 54-adapter LoRA planting across all three families shift behavior and linearly encode the planted axis in hidden states (83-85% accuracy), yet move SELF, OTHER, and Llama 3 together, whereas the same rule in context separates them sharply.",
+          "context": "Comparative evaluation"
+        },
+        {
+          "value": "83–85%",
+          "label": "Reported accuracy",
+          "quote": "Second, causal activation steering (+42.3 percentage points on Qwen) and 54-adapter LoRA planting across all three families shift behavior and linearly encode the planted axis in hidden states (83-85% accuracy), yet move SELF, OTHER, and Llama 3 together, whereas the same rule in context separates them sharply.",
+          "subject": "Qwen"
+        }
+      ]
+    },
+    {
+      "id": "hf-2612.34295",
+      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.34295",
+      "publishedAtMs": 1797811200000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought…"
+    },
+    {
       "id": "bsky-simonwillison.net-3n555pt2hvk2p",
       "title": "I packaged Datasette Lite (my Datasette Python web app running in WebAssembly via Pyodide) as a web Component, making it trivial to drop…",
       "source": "Bluesky",
@@ -1552,6 +2057,27 @@
       "verbatimExcerpt": "yours to own ❤️ 30B model for local coding and agentic work"
     },
     {
+      "id": "bsky-natolambert.bsky.social-3n4zw5io7ip2n",
+      "title": "Farewell, Claude. It was nice knowing you when your parent company wasn't actively degrading my experience, my community, and my values.",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @natolambert",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4zw5io7ip2n",
+      "publishedAtMs": 1797697332327,
+      "archivedAtMs": 1798611465356
+    },
+    {
+      "id": "bsky-natolambert.bsky.social-3n4zrcw3apu26",
+      "title": "Anthropic's taking authoritarian-style actions around knowledge control in order to stop authoritarian countries from being able to build…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @natolambert",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4zrcw3apu26",
+      "publishedAtMs": 1797692145451,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Anthropic's taking authoritarian-style actions around knowledge control in order to stop authoritarian countries from being able to build AI. You sure about that?"
+    },
+    {
       "id": "bsky-natolambert.bsky.social-3n4zppt6f462w",
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk Dear Anthropic: Knowledge in your hands isn’t safer than…",
       "source": "Bluesky",
@@ -1561,6 +2087,17 @@
       "publishedAtMs": 1797690430565,
       "archivedAtMs": 1798058384673,
       "verbatimExcerpt": "knowledge in ours. Safety is a problem you cannot solve on your own. www.interconnects.ai/p/anthropics..."
+    },
+    {
+      "id": "vip-lambert-ipanthropics-guardrails-against-open",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Nathan Lambert",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "publishedAtMs": 1797690283000,
+      "archivedAtMs": 1798611465356,
+      "verbatimExcerpt": "Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research. This is a major step in the story we've seen unfold this year in Anthropic's attempts to…"
     },
     {
       "id": "ghrel-ollama-thubcom2008Repository658928958v04025",
@@ -14919,14 +15456,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
