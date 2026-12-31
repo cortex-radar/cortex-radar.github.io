@@ -1,9 +1,62 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-31T14:33:57.885Z",
-  "updatedAtMs": 1798727637885,
-  "count": 1266,
+  "updatedAtIso": "2026-12-31T21:23:08.752Z",
+  "updatedAtMs": 1798752188752,
+  "count": 1275,
   "entries": [
+    {
+      "id": "hn-51125536",
+      "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
+      "publishedAtMs": 1798669935000,
+      "archivedAtMs": 1798752188752
+    },
+    {
+      "id": "hn-51125001",
+      "title": "AI is taking away my vacation",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
+      "publishedAtMs": 1798667723000,
+      "archivedAtMs": 1798752188752,
+      "verbatimExcerpt": "Months of PTO stay on hold until I catch up. Over the years, I've hoarded so much PTO that I could take a sabbatical. Shut down my laptop for the entire quarter and see what life is like outside of work. Just today, I caught myself…"
+    },
+    {
+      "id": "hn-51123829",
+      "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
+      "publishedAtMs": 1798662051000,
+      "archivedAtMs": 1798752188752
+    },
+    {
+      "id": "hn-51123733",
+      "title": "Nobody asked for this AI future",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "publishedAtMs": 1798661645000,
+      "archivedAtMs": 1798752188752,
+      "verbatimExcerpt": "Few people outside the bubble want the world the AI labs are promising, even if everything goes right. Expect 2027 to bring a massive backlash."
+    },
+    {
+      "id": "hn-51123267",
+      "title": "AI is going to kill us all",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51123267",
+      "publishedAtMs": 1798659843000,
+      "archivedAtMs": 1798752188752,
+      "verbatimExcerpt": "I am having trouble understanding the constant fear mongering coming out of the top companies in the segment. During the last several months it has felt almost like a concerted effort to destroy the industry. The doom-and-gloom messaging…"
+    },
     {
       "id": "hn-51122864",
       "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
@@ -166,6 +219,17 @@
       "verbatimExcerpt": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured…"
     },
     {
+      "id": "hf-2612.49053",
+      "title": "Image Generation Is Not Pixel Reconstruction",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.49053",
+      "publishedAtMs": 1798588800000,
+      "archivedAtMs": 1798752188752,
+      "verbatimExcerpt": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once…"
+    },
+    {
       "id": "vip-swyx-01a2c1c0-c9e7-7c18-9c91-2cc637efba91",
       "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
       "source": "VIPBlog",
@@ -297,6 +361,17 @@
       "verbatimExcerpt": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple…"
     },
     {
+      "id": "bsky-emollick.bsky.social-3n5szj2ztyk2y",
+      "title": "Less than four years later, I return to the most important question I ever asked an AI: how big does a gorilla need to be to throw a car…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5szj2ztyk2y",
+      "publishedAtMs": 1798559935486,
+      "archivedAtMs": 1798752188752,
+      "verbatimExcerpt": "into space? In 2023, I asked GPT-4 & it said 10.7 meters. Now, I asked Opus 5.6 and it created this movie entirely in code. AI has completed its true purpose."
+    },
+    {
       "id": "x-fx-2137925136351101134",
       "title": "Mes réponses sont rarement destinées aux auteurs.",
       "source": "XBridge",
@@ -426,15 +501,29 @@
         {
           "value": "from 95.8% to 95.1%",
           "label": "Reported drop",
-          "quote": "Including first visits, it achieves a 3.70x speedup over Fast-RUA* with only a slight drop in success from 95.8% to 95.1%.",
-          "context": "Before-and-after transition"
+          "quote": "Instant-RUA shifts the focus from faster reasoning to less… Including first visits, it achieves a 3.70x speedup over Fast-RUA* with only a slight drop in success from 95.8% to 95.1%.",
+          "context": "Before-and-after transition",
+          "subject": "Instant-RUA",
+          "isFeatured": true
         },
         {
           "value": "3.70x speedup",
           "label": "Benchmark multiplier",
-          "quote": "Including first visits, it achieves a 3.70x speedup over Fast-RUA* with only a slight drop in success from 95.8% to 95.1%."
+          "quote": "Instant-RUA shifts the focus from faster reasoning to less… Including first visits, it achieves a 3.70x speedup over Fast-RUA* with only a slight drop in success from 95.8% to 95.1%.",
+          "subject": "Instant-RUA",
+          "isFeatured": true
         }
       ]
+    },
+    {
+      "id": "bsky-natolambert.bsky.social-3n5r4ox2zq72p",
+      "title": "Working on a very big model. Very smart. Surely SOTA. 4000 parameters.",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @natolambert",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n5r4ox2zq72p",
+      "publishedAtMs": 1798494634234,
+      "archivedAtMs": 1798752188752
     },
     {
       "id": "x-fx-2137619269257191865",
@@ -593,6 +682,27 @@
           "label": "TTFT speedup",
           "quote": "Evaluation shows cross-process decoupling and global KV management retain 97.3%-99.8% of native SGLang throughput, while cross-node heterogeneous resharding achieves 5.0x-11.4x native bandwidth including packing overhead and up to 1.95x faster TTFT.",
           "isFeatured": false
+        }
+      ]
+    },
+    {
+      "id": "hf-2611.02440",
+      "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2611.02440",
+      "publishedAtMs": 1798243200000,
+      "archivedAtMs": 1798752188752,
+      "verbatimExcerpt": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records…",
+      "verifiedMetrics": [
+        {
+          "value": "39.3%",
+          "label": "Evaluation pass rate",
+          "quote": "Across 12 model-harness configurations on CropChat, even the strongest setup reaches only 39.3% Pass@1, with performance sensitive to harness choice and rollout variance.",
+          "context": "across 12 model-harness configurations",
+          "subject": "setup",
+          "isFeatured": true
         }
       ]
     },
@@ -16081,14 +16191,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
