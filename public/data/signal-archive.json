@@ -1,9 +1,52 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-31T06:14:58.693Z",
-  "updatedAtMs": 1798697698693,
-  "count": 1255,
+  "updatedAtIso": "2026-12-31T14:33:57.885Z",
+  "updatedAtMs": 1798727637885,
+  "count": 1266,
   "entries": [
+    {
+      "id": "hn-51122864",
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "publishedAtMs": 1798658195000,
+      "archivedAtMs": 1798727637885,
+      "verbatimExcerpt": "got tired of apple's native screen sharing and I already had a helper app I built for running local ci/cd over Tailscale so I added screen sharing to it. For context - I have a few Macs that I originally built strict to run CI on. ssh…"
+    },
+    {
+      "id": "hn-51122825",
+      "title": "Claude 5.6 now bans genealogical research?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://imgur.com/a/3YQon9a",
+      "publishedAtMs": 1798658032000,
+      "archivedAtMs": 1798727637885,
+      "verbatimExcerpt": "One area where AI agents have showed huge promise is in genealogy - specifically for investigating parental lineage and health traits. I've been playing around with these to investigate my ancestors and learn more about my heritage. To no…"
+    },
+    {
+      "id": "hn-51121955",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "publishedAtMs": 1798654174000,
+      "archivedAtMs": 1798727637885
+    },
+    {
+      "id": "hn-51121809",
+      "title": "The Big Sleep Theory: When to Sleep in the Era of AI?",
+      "source": "HackerNews",
+      "sourceCategory": "HN_COMMUNITY",
+      "originFeedName": "Hacker News",
+      "url": "https://arxiv.org/abs/2612.38354",
+      "publishedAtMs": 1798653433000,
+      "archivedAtMs": 1798727637885,
+      "verbatimExcerpt": "Abstract page for arXiv paper 2612.38354: The Big Sleep Theory: When to Sleep in the Era of AI? [Submitted on 23 Dec 2026] Title: The Big Sleep Theory: When to Sleep in the Era of AI? Authors: Zhiyang Liu, Rui Zheng View a PDF of the…"
+    },
     {
       "id": "hn-51120164",
       "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
@@ -24,6 +67,17 @@
       "publishedAtMs": 1798632602000,
       "archivedAtMs": 1798673816901,
       "verbatimExcerpt": "Mathematicians say Anthropic’s new AI safeguards are rendering Opus 5.6 and Sonnet 5.6 useless for some research. On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it…"
+    },
+    {
+      "id": "vip-swyx-2358d110-5bb0-4898-9987-b7b67860c1e8",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "source": "VIPBlog",
+      "sourceCategory": "VIP_VOICE",
+      "originFeedName": "Swyx · Latent Space",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "publishedAtMs": 1798627207000,
+      "archivedAtMs": 1798727637885,
+      "verbatimExcerpt": "While AINews usually focuses on making a browsable “first draft of history” on a daily basis, something I get do once per quarter is to round up the most important themes of the most recent few months, including some less “sexy” topics…"
     },
     {
       "id": "hn-51116077",
@@ -68,6 +122,48 @@
       "publishedAtMs": 1798589749000,
       "archivedAtMs": 1798673816901,
       "verbatimExcerpt": "The New York Times reports on a leaked recording of Meta AI chief Alexandr Wang saying AI would take over human jobs and reshape society. Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of…"
+    },
+    {
+      "id": "hf-2612.48994",
+      "title": "Omni Agents' Last Exam",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.48994",
+      "publishedAtMs": 1798588800000,
+      "archivedAtMs": 1798727637885,
+      "verbatimExcerpt": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely…"
+    },
+    {
+      "id": "hf-2612.48731",
+      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.48731",
+      "publishedAtMs": 1798588800000,
+      "archivedAtMs": 1798727637885,
+      "verbatimExcerpt": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical…",
+      "verifiedMetrics": [
+        {
+          "value": "+2.5 percentage points",
+          "label": "Percentage-point lead",
+          "quote": "distance by 37% and raising SigLIP2 to 0.922; lifting spatial QA on VSI-Bench and MMSI-Bench by 3.4 and 2.5 percentage points; and improving robotic manipulation on RoboTwin 2.0, RoboDojo, and RoboCasa365 by up to 5.2 points, with up",
+          "context": "Comparative evaluation",
+          "isFeatured": false
+        }
+      ]
+    },
+    {
+      "id": "hf-2612.48085",
+      "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.48085",
+      "publishedAtMs": 1798588800000,
+      "archivedAtMs": 1798727637885,
+      "verbatimExcerpt": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured…"
     },
     {
       "id": "vip-swyx-01a2c1c0-c9e7-7c18-9c91-2cc637efba91",
@@ -306,6 +402,41 @@
       ]
     },
     {
+      "id": "hf-2612.46912",
+      "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.46912",
+      "publishedAtMs": 1798502400000,
+      "archivedAtMs": 1798727637885,
+      "verbatimExcerpt": "Reference-to-video (R2V) generation renders user-specified subjects faithfully, but only within a short clip whose reference set is fixed before generation begins. In practice, however, subjects often enter or leave partway through a…"
+    },
+    {
+      "id": "hf-2612.46283",
+      "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.46283",
+      "publishedAtMs": 1798502400000,
+      "archivedAtMs": 1798727637885,
+      "verbatimExcerpt": "Robot-use agents (RUAs) reduce latency through speculative decoding or by overlapping inference with motion. Yet they may still plan the same task from scratch each time. Instant-RUA shifts the focus from faster reasoning to less…",
+      "verifiedMetrics": [
+        {
+          "value": "from 95.8% to 95.1%",
+          "label": "Reported drop",
+          "quote": "Including first visits, it achieves a 3.70x speedup over Fast-RUA* with only a slight drop in success from 95.8% to 95.1%.",
+          "context": "Before-and-after transition"
+        },
+        {
+          "value": "3.70x speedup",
+          "label": "Benchmark multiplier",
+          "quote": "Including first visits, it achieves a 3.70x speedup over Fast-RUA* with only a slight drop in success from 95.8% to 95.1%."
+        }
+      ]
+    },
+    {
       "id": "x-fx-2137619269257191865",
       "title": "Previews support iPhone and iPad app development.",
       "source": "XBridge",
@@ -315,6 +446,17 @@
       "publishedAtMs": 1798483123000,
       "archivedAtMs": 1798649946920,
       "verbatimExcerpt": "On ChatGPT Plus, Pro, or Business plans, select a cloud environment in Codex and start building:"
+    },
+    {
+      "id": "bsky-emollick.bsky.social-3n5qgtrz6dk2u",
+      "title": "Gartner put out this very weird Hype Cycle for AI. So I asked Astra to see if the Hype Cycle is real. It dug up 32 Gartner charts (1,061…",
+      "source": "Bluesky",
+      "sourceCategory": "SOCIAL_BLUESKY",
+      "originFeedName": "Bluesky · @emollick",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5qgtrz6dk2u",
+      "publishedAtMs": 1798471174555,
+      "archivedAtMs": 1798727637885,
+      "verbatimExcerpt": "dots!) & compared them to Hacker News coverage & UK job ads. Little pattern of predicting either And in 32 Hype Cycles, it couldn’t find a single complete cycle"
     },
     {
       "id": "hf-2612.44245",
@@ -15939,14 +16081,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
