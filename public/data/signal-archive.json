@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAtIso": "2026-12-30T23:36:56.901Z",
-  "updatedAtMs": 1798673816901,
-  "count": 1244,
+  "updatedAtIso": "2026-12-31T06:14:58.693Z",
+  "updatedAtMs": 1798697698693,
+  "count": 1255,
   "entries": [
     {
       "id": "hn-51120164",
@@ -146,6 +146,61 @@
       "verbatimExcerpt": "We used sound generation and GPT-6.3 Astra in Codex to build soundscapes for a gravity-defying swimming pool, a recreation of the International Space Station, and a wingsuit game in the Alps. Media"
     },
     {
+      "id": "arxiv-httparxivorgabs261247187v1",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.47187v1",
+      "publishedAtMs": 1798570777000,
+      "archivedAtMs": 1798697698693,
+      "verbatimExcerpt": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261247176v1",
+      "title": "Toner: Improving Muon and AdamW with Input Geometry",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.47176v1",
+      "publishedAtMs": 1798570538000,
+      "archivedAtMs": 1798697698693,
+      "verbatimExcerpt": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261247173v1",
+      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.47173v1",
+      "publishedAtMs": 1798570474000,
+      "archivedAtMs": 1798697698693,
+      "verbatimExcerpt": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261247170v1",
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.47170v1",
+      "publishedAtMs": 1798570424000,
+      "archivedAtMs": 1798697698693,
+      "verbatimExcerpt": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy…"
+    },
+    {
+      "id": "arxiv-httparxivorgabs261247169v1",
+      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+      "source": "arXiv",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.47169v1",
+      "publishedAtMs": 1798570411000,
+      "archivedAtMs": 1798697698693,
+      "verbatimExcerpt": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple…"
+    },
+    {
       "id": "x-fx-2137925136351101134",
       "title": "Mes réponses sont rarement destinées aux auteurs.",
       "source": "XBridge",
@@ -226,6 +281,29 @@
       "publishedAtMs": 1798502400000,
       "archivedAtMs": 1798673816901,
       "verbatimExcerpt": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite…"
+    },
+    {
+      "id": "hf-2612.46239",
+      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.46239",
+      "publishedAtMs": 1798502400000,
+      "archivedAtMs": 1798697698693,
+      "verbatimExcerpt": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their…",
+      "verifiedMetrics": [
+        {
+          "value": "Up to 44%",
+          "label": "Latency reduction",
+          "quote": "Across four multi-agent workflows, Cast reduces mean call latency by up to 44% and mean job completion time by up to 42% relative to Agentix."
+        },
+        {
+          "value": "Up to 42%",
+          "label": "Source-reported percentage",
+          "quote": "Across four multi-agent workflows, Cast reduces mean call latency by up to 44% and mean job completion time by up to 42% relative to Agentix."
+        }
+      ]
     },
     {
       "id": "x-fx-2137619269257191865",
@@ -309,6 +387,28 @@
       ]
     },
     {
+      "id": "hf-2612.45362",
+      "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.45362",
+      "publishedAtMs": 1798416000000,
+      "archivedAtMs": 1798697698693,
+      "verbatimExcerpt": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of…"
+    },
+    {
+      "id": "hf-2612.45578",
+      "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.45578",
+      "publishedAtMs": 1798416000000,
+      "archivedAtMs": 1798697698693,
+      "verbatimExcerpt": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named…"
+    },
+    {
       "id": "bsky-mitsuhiko.at-3n5ni3zlyoc2a",
       "title": "Looking back I was wrong about model capabilities this year. I thought we have seen all but we didn't. We're on a ride that will make us…",
       "source": "Bluesky",
@@ -318,6 +418,41 @@
       "publishedAtMs": 1798369445477,
       "archivedAtMs": 1798673816901,
       "verbatimExcerpt": "question everything. To my friends who opted out of AI: I would like you to come along. We need you. lucumr.pocoo.org/2026/12/27/e..."
+    },
+    {
+      "id": "hf-2612.43775",
+      "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2612.43775",
+      "publishedAtMs": 1798329600000,
+      "archivedAtMs": 1798697698693,
+      "verbatimExcerpt": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster…"
+    },
+    {
+      "id": "hf-2606.31093",
+      "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+      "source": "HuggingFace",
+      "sourceCategory": "RESEARCH",
+      "originFeedName": "HF Daily Papers",
+      "url": "https://huggingface.co/papers/2606.31093",
+      "publishedAtMs": 1798329600000,
+      "archivedAtMs": 1798697698693,
+      "verbatimExcerpt": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage…",
+      "verifiedMetrics": [
+        {
+          "value": "97.3–99.8%",
+          "label": "Source-reported percentage",
+          "quote": "Evaluation shows cross-process decoupling and global KV management retain 97.3%-99.8% of native SGLang throughput, while cross-node heterogeneous resharding achieves 5.0x-11.4x native bandwidth including packing overhead and up to 1.95x faster TTFT."
+        },
+        {
+          "value": "1.95x",
+          "label": "TTFT speedup",
+          "quote": "Evaluation shows cross-process decoupling and global KV management retain 97.3%-99.8% of native SGLang throughput, while cross-node heterogeneous resharding achieves 5.0x-11.4x native bandwidth including packing overhead and up to 1.95x faster TTFT.",
+          "isFeatured": false
+        }
+      ]
     },
     {
       "id": "hn-51050975",
@@ -617,6 +752,17 @@
       "updatedAtMs": 1798159132000,
       "archivedAtMs": 1798611465356,
       "verbatimExcerpt": "## What's Changed * More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855) * Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (#20855) *…"
+    },
+    {
+      "id": "ghrel-claude-code-thubcom2008Repository937253475v21358",
+      "title": "Claude Code v2.1.358",
+      "source": "GHRelease",
+      "sourceCategory": "GH_RELEASE",
+      "originFeedName": "claude-code Release",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "publishedAtMs": 1798084501000,
+      "archivedAtMs": 1798697698693,
+      "verbatimExcerpt": "## What's changed - Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing"
     },
     {
       "id": "hf-2612.41450",
@@ -15793,14 +15939,14 @@
         {
           "value": "from 7% to 70%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "context": "Before-and-after transition",
           "isFeatured": false
         },
         {
           "value": "83%",
           "label": "Baseline accuracy",
-          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
+          "quote": "A frontier model has been shown to edit the… A frontier model has been shown to edit the… A frontier model has been shown to edit the… weights; found on text math problems alone, the repair lifts the copy on six image benchmarks it never saw from 7% to 70% accuracy, 83% of the undamaged model's.",
           "isFeatured": false
         }
       ]
